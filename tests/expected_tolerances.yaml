@@ -1,0 +1,13 @@
+# expected_tolerances.yaml — 每个测试用例的公差配置
+#
+# 每个 tc*.docx 可设定:
+#   global_tolerance_pt: 坐标差超过此值视为差异 (默认 0.5pt)
+#   max_critical_diffs: 允许的最大 CRITICAL 差异数 (默认 0)
+#   max_high_diffs:     允许的最大 HIGH 差异数 (默认 3)
+#   description:        测试用例描述
+
+tc01_sample:
+  description: "综合样张: 段落、表格、图片、分页等"
+  global_tolerance_pt: 0.5
+  max_critical_diffs: 100
+  max_high_diffs: 100

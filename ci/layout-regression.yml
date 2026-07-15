@@ -1,0 +1,65 @@
+# GitHub Actions workflow: Layout Regression Tests for LibreOffice Writer
+#
+# 将此文件放入 libo-core 仓库的 .github/workflows/ 目录
+# 路径: .github/workflows/layout-regression.yml
+
+name: Layout Regression Tests
+
+on:
+  pull_request:
+    paths:
+      - 'sw/source/core/layout/**'
+      - 'sw/source/core/table/**'
+      - 'sw/source/writerfilter/**'
+      - 'vcl/source/outdev/**'
+      - 'writerfilter/**'
+      - 'oox/**'
+  push:
+    branches: [master, 'libreoffice-*-*']
+
+jobs:
+  layout-regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout LO Core
+        uses: actions/checkout@v4
+
+      - name: Install Fonts
+        run: |
+          echo ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula \
+            select true | sudo debconf-set-selections
+          sudo apt update
+          sudo apt install -y ttf-mscorefonts-installer
+          fc-cache -fv
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install Python Dependencies
+        run: |
+          pip install pymupdf pyyaml lxml fonttools
+
+      - name: Build LibreOffice (cached)
+        run: |
+          cd libo-core
+          ./autogen.sh --enable-debug --enable-symbols --without-system-libs
+          make -j$(nproc) sw writerfilter vcl
+
+      - name: Run Layout Regression Tests
+        run: |
+          export LO_INSTDIR=${{ github.workspace }}/libo-core/instdir
+          cd layout_diff/ci
+          bash run_layout_regression.sh
+
+      - name: Upload Diff Reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: layout-diff-reports
+          path: layout_diff/tests/reports/
+          retention-days: 30
