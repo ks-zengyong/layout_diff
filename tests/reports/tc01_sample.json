@@ -1,0 +1,2991 @@
+{
+  "baseline": "tests/baseline/tc01_sample_ms.pdf",
+  "candidate": "tests/lo_pdf/tc01_sample.pdf",
+  "tolerance_pt": 0.5,
+  "pages": {
+    "0": {
+      "page": 0,
+      "total_blocks_with_diffs": 15,
+      "blocks": [
+        {
+          "block_id": 0,
+          "page": 0,
+          "block_text": "WPS Office®",
+          "baseline_block_bbox": [
+            264.6000061035156,
+            37.321998596191406,
+            339.9960021972656,
+            51.81800079345703
+          ],
+          "candidate_block_bbox": [
+            264.79998779296875,
+            28.120744705200195,
+            340.1260070800781,
+            42.628746032714844
+          ],
+          "line_diffs": [
+            {
+              "line_text": "WPS Office®",
+              "baseline_bbox": [
+                264.6000061035156,
+                37.321998596191406,
+                339.9960021972656,
+                51.81800079345703
+              ],
+              "candidate_bbox": [
+                264.79998779296875,
+                28.120744705200195,
+                340.1260070800781,
+                42.628746032714844
+              ],
+              "differences": [
+                {
+                  "metric": "Y_OFFSET",
+                  "baseline": 37.322,
+                  "candidate": 28.121,
+                  "delta_pt": 9.201,
+                  "direction": "up"
+                }
+              ]
+            }
+          ],
+          "missing_lines": [],
+          "extra_lines": [],
+          "line_diff_count": 1,
+          "missing_count": 0,
+          "extra_count": 0,
+          "severity": "CRITICAL"
+        },
+        {
+          "block_id": 1,
+          "page": 0,
+          "block_text": "Welcome to WPS Office - Writer",
+          "baseline_block_bbox": [
+            34.08000183105469,
+            69.12199401855469,
+            560.9970703125,
+            131.18600463867188
+          ],
+          "candidate_block_bbox": [
+            34.25,
+            66.55675506591797,
+            560.7860717773438,
+            114.4007568359375
+          ],
+          "line_diffs": [
+            {
+              "line_text": "Welcome to WPS Office - Writer",
+              "baseline_bbox": [
+                34.08000183105469,
+                69.12199401855469,
+                560.9970703125,
+                131.18600463867188
+              ],
+              "candidate_bbox": [
+                34.25,
+                66.55675506591797,
+                560.7860717773438,
+                114.4007568359375
+              ],
+              "differences": [
+                {
+                  "metric": "Y_OFFSET",
+                  "baseline": 69.122,
+                  "candidate": 66.557,
+                  "delta_pt": 2.565,
+                  "direction": "up"
+                }
+              ]
+            }
+          ],
+          "missing_lines": [],
+          "extra_lines": [],
+          "line_diff_count": 1,
+          "missing_count": 0,
+          "extra_count": 0,
+          "severity": "HIGH"
+        },
+        {
+          "block_id": 2,
+          "page": 0,
+          "block_text": "WPS Office is a lightweight, feature-rich comprehensive office suite with high compatibility. As",
+          "baseline_block_bbox": [
+            41.159000396728516,
+            143.8820037841797,
+            538.8469848632812,
+            158.37799072265625
+          ],
+          "candidate_block_bbox": [
+            41.25,
+            127.03733825683594,
+            542.2260131835938,
+            139.03733825683594
+          ],
+          "line_diffs": [],
+          "missing_lines": [
+            {
+              "text": "WPS Office is a lightweight, feature-rich comprehensive office suite with high compatibility. As",
+              "bbox": [
+                41.159000396728516,
+                143.8820037841797,
+                538.8469848632812,
+                158.37799072265625
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "WPS Office is a lightweight, feature-rich comprehensive office suite with high compatibility. As ",
+              "bbox": [
+                41.25,
+                127.03733825683594,
+                542.2260131835938,
+                139.03733825683594
+              ]
+            }
+          ],
+          "line_diff_count": 0,
+          "missing_count": 1,
+          "extra_count": 1,
+          "severity": "LOW"
+        },
+        {
+          "block_id": 3,
+          "page": 0,
+          "block_text": "a handy and professional office software, WPS Office allows you to edit files in Writer,",
+          "baseline_block_bbox": [
+            64.31999969482422,
+            159.84100341796875,
+            515.5906372070312,
+            174.3369903564453
+          ],
+          "candidate_block_bbox": [
+            64.5,
+            139.88731384277344,
+            519.0260009765625,
+            151.88731384277344
+          ],
+          "line_diffs": [],
+          "missing_lines": [
+            {
+              "text": "a handy and professional office software, WPS Office allows you to edit files in Writer,",
+              "bbox": [
+                64.31999969482422,
+                159.84100341796875,
+                515.5906372070312,
+                174.3369903564453
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "a handy and professional office software, WPS Office allows you to edit files in Writer, ",
+              "bbox": [
+                64.5,
+                139.88731384277344,
+                519.0260009765625,
+                151.88731384277344
+              ]
+            }
+          ],
+          "line_diff_count": 0,
+          "missing_count": 1,
+          "extra_count": 1,
+          "severity": "LOW"
+        },
+        {
+          "block_id": 4,
+          "page": 0,
+          "block_text": "Presentation, Spreadsheet, and PDF to improve your work efficiency.",
+          "baseline_block_bbox": [
+            109.68000030517578,
+            175.802001953125,
+            470.2288513183594,
+            190.29798889160156
+          ],
+          "candidate_block_bbox": [
+            109.75,
+            152.7373504638672,
+            470.0379333496094,
+            164.7373504638672
+          ],
+          "line_diffs": [
+            {
+              "line_text": "Presentation, Spreadsheet, and PDF to improve your work efficiency.",
+              "baseline_bbox": [
+                109.68000030517578,
+                175.802001953125,
+                470.2288513183594,
+                190.29798889160156
+              ],
+              "candidate_bbox": [
+                109.75,
+                152.7373504638672,
+                470.0379333496094,
+                164.7373504638672
+              ],
+              "differences": [
+                {
+                  "metric": "Y_OFFSET",
+                  "baseline": 175.802,
+                  "candidate": 152.737,
+                  "delta_pt": 23.065,
+                  "direction": "up"
+                }
+              ]
+            }
+          ],
+          "missing_lines": [],
+          "extra_lines": [],
+          "line_diff_count": 1,
+          "missing_count": 0,
+          "extra_count": 0,
+          "severity": "CRITICAL"
+        },
+        {
+          "block_id": 5,
+          "page": 0,
+          "block_text": "Switch tabs to find different commands to process your document.",
+          "baseline_block_bbox": [
+            53.040000915527344,
+            227.7620086669922,
+            405.9097900390625,
+            242.25799560546875
+          ],
+          "candidate_block_bbox": [
+            53.099998474121094,
+            191.03733825683594,
+            405.61199951171875,
+            203.03733825683594
+          ],
+          "line_diffs": [
+            {
+              "line_text": "Switch tabs to find different commands to process your document.",
+              "baseline_bbox": [
+                53.040000915527344,
+                227.7620086669922,
+                405.9097900390625,
+                242.25799560546875
+              ],
+              "candidate_bbox": [
+                53.099998474121094,
+                191.03733825683594,
+                405.61199951171875,
+                203.03733825683594
+              ],
+              "differences": [
+                {
+                  "metric": "Y_OFFSET",
+                  "baseline": 227.762,
+                  "candidate": 191.037,
+                  "delta_pt": 36.725,
+                  "direction": "up"
+                }
+              ]
+            }
+          ],
+          "missing_lines": [],
+          "extra_lines": [],
+          "line_diff_count": 1,
+          "missing_count": 0,
+          "extra_count": 0,
+          "severity": "CRITICAL"
+        },
+        {
+          "block_id": 6,
+          "page": 0,
+          "block_text": "Share your documents with\\nothers.",
+          "baseline_block_bbox": [
+            429.9590148925781,
+            243.7220001220703,
+            574.73828125,
+            274.1780090332031
+          ],
+          "candidate_block_bbox": [
+            516.0999755859375,
+            203.93736267089844,
+            578.2841796875,
+            241.63731384277344
+          ],
+          "line_diffs": [],
+          "missing_lines": [
+            {
+              "text": "Share your documents with",
+              "bbox": [
+                429.9590148925781,
+                243.7220001220703,
+                574.73828125,
+                258.2179870605469
+              ]
+            },
+            {
+              "text": "others.",
+              "bbox": [
+                429.9590148925781,
+                259.6820068359375,
+                466.0299987792969,
+                274.1780090332031
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "Share your ",
+              "bbox": [
+                516.0999755859375,
+                203.93736267089844,
+                576.1121215820312,
+                215.93736267089844
+              ]
+            },
+            {
+              "text": "documents ",
+              "bbox": [
+                516.0999755859375,
+                216.78733825683594,
+                578.2841796875,
+                228.78733825683594
+              ]
+            },
+            {
+              "text": "with others.",
+              "bbox": [
+                516.0999755859375,
+                229.63731384277344,
+                577.780029296875,
+                241.63731384277344
+              ]
+            }
+          ],
+          "line_diff_count": 0,
+          "missing_count": 2,
+          "extra_count": 3,
+          "severity": "HIGH"
+        },
+        {
+          "block_id": 7,
+          "page": 0,
+          "block_text": "Find all of Writer's\\ncommands.",
+          "baseline_block_bbox": [
+            429.8399963378906,
+            304.0820007324219,
+            525.6461181640625,
+            332.13702392578125
+          ],
+          "candidate_block_bbox": [
+            510.70001220703125,
+            268.1372985839844,
+            556.8040161132812,
+            323.9373474121094
+          ],
+          "line_diffs": [],
+          "missing_lines": [
+            {
+              "text": "Find all of Writer's",
+              "bbox": [
+                429.8399963378906,
+                304.0820007324219,
+                525.6461181640625,
+                318.5780029296875
+              ]
+            },
+            {
+              "text": "commands.",
+              "bbox": [
+                429.8399963378906,
+                317.6410217285156,
+                490.74932861328125,
+                332.13702392578125
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "Find all ",
+              "bbox": [
+                510.70001220703125,
+                268.1372985839844,
+                551.7640991210938,
+                280.1372985839844
+              ]
+            },
+            {
+              "text": "of ",
+              "bbox": [
+                510.70001220703125,
+                279.0873107910156,
+                524.716064453125,
+                291.0873107910156
+              ]
+            },
+            {
+              "text": "Writer's ",
+              "bbox": [
+                510.70001220703125,
+                290.0373229980469,
+                554.595947265625,
+                302.0373229980469
+              ]
+            },
+            {
+              "text": "comman",
+              "bbox": [
+                510.70001220703125,
+                300.9873352050781,
+                556.8040161132812,
+                312.9873352050781
+              ]
+            },
+            {
+              "text": "ds.",
+              "bbox": [
+                510.70001220703125,
+                311.9373474121094,
+                525.4239501953125,
+                323.9373474121094
+              ]
+            }
+          ],
+          "line_diff_count": 0,
+          "missing_count": 2,
+          "extra_count": 5,
+          "severity": "HIGH"
+        },
+        {
+          "block_id": 8,
+          "page": 0,
+          "block_text": "Search the Help center for\\nanswers when you get stuck.",
+          "baseline_block_bbox": [
+            429.9590148925781,
+            351.60101318359375,
+            580.9899291992188,
+            379.65802001953125
+          ],
+          "candidate_block_bbox": [
+            430.1000061035156,
+            340.1373291015625,
+            580.8441162109375,
+            363.0873107910156
+          ],
+          "line_diffs": [
+            {
+              "line_text": "answers when you get stuck.",
+              "baseline_bbox": [
+                429.9590148925781,
+                365.1620178222656,
+                580.9899291992188,
+                379.65802001953125
+              ],
+              "candidate_bbox": [
+                430.1000061035156,
+                351.0873107910156,
+                580.8441162109375,
+                363.0873107910156
+              ],
+              "differences": [
+                {
+                  "metric": "Y_OFFSET",
+                  "baseline": 365.162,
+                  "candidate": 351.087,
+                  "delta_pt": 14.075,
+                  "direction": "up"
+                }
+              ]
+            }
+          ],
+          "missing_lines": [
+            {
+              "text": "Search the Help center for",
+              "bbox": [
+                429.9590148925781,
+                351.60101318359375,
+                568.4032592773438,
+                366.0970153808594
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "Search the Help center for ",
+              "bbox": [
+                430.1000061035156,
+                340.1373291015625,
+                571.592041015625,
+                352.1373291015625
+              ]
+            }
+          ],
+          "line_diff_count": 1,
+          "missing_count": 1,
+          "extra_count": 1,
+          "severity": "CRITICAL"
+        },
+        {
+          "block_id": 9,
+          "page": 0,
+          "block_text": "Quickly switch views and\\nadjust the scale of the\\npage display.",
+          "baseline_block_bbox": [
+            429.9590148925781,
+            399.12200927734375,
+            560.6153564453125,
+            440.73699951171875
+          ],
+          "candidate_block_bbox": [
+            430.1000061035156,
+            379.2873229980469,
+            563.81591796875,
+            413.18731689453125
+          ],
+          "line_diffs": [
+            {
+              "line_text": "page display.",
+              "baseline_bbox": [
+                429.9590148925781,
+                426.2409973144531,
+                499.1496276855469,
+                440.73699951171875
+              ],
+              "candidate_bbox": [
+                430.1000061035156,
+                401.18731689453125,
+                499.3400573730469,
+                413.18731689453125
+              ],
+              "differences": [
+                {
+                  "metric": "Y_OFFSET",
+                  "baseline": 426.241,
+                  "candidate": 401.187,
+                  "delta_pt": 25.054,
+                  "direction": "up"
+                }
+              ]
+            }
+          ],
+          "missing_lines": [
+            {
+              "text": "Quickly switch views and",
+              "bbox": [
+                429.9590148925781,
+                399.12200927734375,
+                560.6153564453125,
+                413.6180114746094
+              ]
+            },
+            {
+              "text": "adjust the scale of the",
+              "bbox": [
+                429.9590148925781,
+                412.6820068359375,
+                546.1425170898438,
+                427.1780090332031
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "Quickly switch views and ",
+              "bbox": [
+                430.1000061035156,
+                379.2873229980469,
+                563.81591796875,
+                391.2873229980469
+              ]
+            },
+            {
+              "text": "adjust the scale of the ",
+              "bbox": [
+                430.1000061035156,
+                390.2373352050781,
+                549.380126953125,
+                402.2373352050781
+              ]
+            }
+          ],
+          "line_diff_count": 1,
+          "missing_count": 2,
+          "extra_count": 2,
+          "severity": "CRITICAL"
+        },
+        {
+          "block_id": 10,
+          "page": 0,
+          "block_text": "Count the number of words and pages in your document in real time.",
+          "baseline_block_bbox": [
+            53.040000915527344,
+            501.60101318359375,
+            420.06982421875,
+            516.0969848632812
+          ],
+          "candidate_block_bbox": [
+            53.099998474121094,
+            463.1373291015625,
+            419.9039611816406,
+            475.1373291015625
+          ],
+          "line_diffs": [
+            {
+              "line_text": "Count the number of words and pages in your document in real time.",
+              "baseline_bbox": [
+                53.040000915527344,
+                501.60101318359375,
+                420.06982421875,
+                516.0969848632812
+              ],
+              "candidate_bbox": [
+                53.099998474121094,
+                463.1373291015625,
+                419.9039611816406,
+                475.1373291015625
+              ],
+              "differences": [
+                {
+                  "metric": "Y_OFFSET",
+                  "baseline": 501.601,
+                  "candidate": 463.137,
+                  "delta_pt": 38.464,
+                  "direction": "up"
+                }
+              ]
+            }
+          ],
+          "missing_lines": [],
+          "extra_lines": [],
+          "line_diff_count": 1,
+          "missing_count": 0,
+          "extra_count": 0,
+          "severity": "CRITICAL"
+        },
+        {
+          "block_id": 11,
+          "page": 0,
+          "block_text": "WPS AI+Writer",
+          "baseline_block_bbox": [
+            215.0399932861328,
+            546.8170166015625,
+            380.15667724609375,
+            588.1929931640625
+          ],
+          "candidate_block_bbox": [
+            215.14999389648438,
+            500.354736328125,
+            380.2700500488281,
+            532.250732421875
+          ],
+          "line_diffs": [
+            {
+              "line_text": "WPS AI+Writer",
+              "baseline_bbox": [
+                215.0399932861328,
+                546.8170166015625,
+                380.15667724609375,
+                588.1929931640625
+              ],
+              "candidate_bbox": [
+                215.14999389648438,
+                500.354736328125,
+                380.2700500488281,
+                532.250732421875
+              ],
+              "differences": [
+                {
+                  "metric": "Y_OFFSET",
+                  "baseline": 546.817,
+                  "candidate": 500.355,
+                  "delta_pt": 46.462,
+                  "direction": "up"
+                }
+              ]
+            }
+          ],
+          "missing_lines": [],
+          "extra_lines": [],
+          "line_diff_count": 1,
+          "missing_count": 0,
+          "extra_count": 0,
+          "severity": "CRITICAL"
+        },
+        {
+          "block_id": 12,
+          "page": 0,
+          "block_text": "WPS AI can help you create and enhance your inspiration in writing stuff. You can",
+          "baseline_block_bbox": [
+            45.95899963378906,
+            598.1458129882812,
+            547.9379272460938,
+            615.1182250976562
+          ],
+          "candidate_block_bbox": [
+            46.150001525878906,
+            544.7850952148438,
+            551.822021484375,
+            558.7850952148438
+          ],
+          "line_diffs": [],
+          "missing_lines": [
+            {
+              "text": "WPS AI can help you create and enhance your inspiration in writing stuff. You can",
+              "bbox": [
+                45.95899963378906,
+                598.1458129882812,
+                547.9379272460938,
+                615.1182250976562
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "WPS AI can help you create and enhance your inspiration in writing stuff. You can ",
+              "bbox": [
+                46.150001525878906,
+                544.7850952148438,
+                551.822021484375,
+                558.7850952148438
+              ]
+            }
+          ],
+          "line_diff_count": 0,
+          "missing_count": 1,
+          "extra_count": 1,
+          "severity": "LOW"
+        },
+        {
+          "block_id": 13,
+          "page": 0,
+          "block_text": "use WPS AI to help you write and understand your Word document.",
+          "baseline_block_bbox": [
+            98.15899658203125,
+            616.7457885742188,
+            517.4718017578125,
+            633.7182006835938
+          ],
+          "candidate_block_bbox": [
+            98.30000305175781,
+            559.7850952148438,
+            516.9141235351562,
+            573.7850952148438
+          ],
+          "line_diffs": [
+            {
+              "line_text": "use WPS AI to help you write and understand your Word document.",
+              "baseline_bbox": [
+                98.15899658203125,
+                616.7457885742188,
+                517.4718017578125,
+                633.7182006835938
+              ],
+              "candidate_bbox": [
+                98.30000305175781,
+                559.7850952148438,
+                516.9141235351562,
+                573.7850952148438
+              ],
+              "differences": [
+                {
+                  "metric": "Y_OFFSET",
+                  "baseline": 616.746,
+                  "candidate": 559.785,
+                  "delta_pt": 56.961,
+                  "direction": "up"
+                },
+                {
+                  "metric": "LINE_WIDTH",
+                  "baseline": 419.313,
+                  "candidate": 418.614,
+                  "delta_pt": 0.699
+                }
+              ]
+            }
+          ],
+          "missing_lines": [],
+          "extra_lines": [],
+          "line_diff_count": 1,
+          "missing_count": 0,
+          "extra_count": 0,
+          "severity": "CRITICAL"
+        },
+        {
+          "block_id": 14,
+          "page": 0,
+          "block_text": "WPS AI, fully embedded with ChatGPT",
+          "baseline_block_bbox": [
+            265.20001220703125,
+            694.322021484375,
+            467.0738830566406,
+            708.8179931640625
+          ],
+          "candidate_block_bbox": [
+            265.25,
+            636.2373657226562,
+            523.176025390625,
+            694.4373168945312
+          ],
+          "line_diffs": [],
+          "missing_lines": [
+            {
+              "text": "WPS AI, fully embedded with ChatGPT",
+              "bbox": [
+                265.20001220703125,
+                694.322021484375,
+                467.0738830566406,
+                708.8179931640625
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "WPS AI, fully embedded with ChatGPT ",
+              "bbox": [
+                265.25,
+                636.2373657226562,
+                470.2220153808594,
+                648.2373657226562
+              ]
+            },
+            {
+              "text": "capabilities, is coming soon. WPS Pro members ",
+              "bbox": [
+                265.25,
+                651.6373901367188,
+                517.5020141601562,
+                663.6373901367188
+              ]
+            },
+            {
+              "text": "have the opportunity to secure seats for internal ",
+              "bbox": [
+                265.25,
+                667.037353515625,
+                523.176025390625,
+                679.037353515625
+              ]
+            },
+            {
+              "text": "testing and enjoy a special discount.",
+              "bbox": [
+                265.25,
+                682.4373168945312,
+                456.362060546875,
+                694.4373168945312
+              ]
+            }
+          ],
+          "line_diff_count": 0,
+          "missing_count": 1,
+          "extra_count": 4,
+          "severity": "HIGH"
+        }
+      ],
+      "spatial_diffs": [
+        {
+          "type": "IMAGE_DIFF",
+          "element": "image",
+          "baseline_bbox": [
+            75.0,
+            707.280029296875,
+            107.27999877929688,
+            743.760009765625
+          ],
+          "candidate_bbox": [
+            75.0,
+            648.1007690429688,
+            107.19999694824219,
+            684.6007690429688
+          ],
+          "delta_y_pt": 59.179
+        },
+        {
+          "type": "IMAGE_DIFF",
+          "element": "image",
+          "baseline_bbox": [
+            121.68000030517578,
+            704.6400146484375,
+            174.72000122070312,
+            721.0800170898438
+          ],
+          "candidate_bbox": [
+            121.6500015258789,
+            645.4507446289062,
+            174.60000610351562,
+            661.8507690429688
+          ],
+          "delta_y_pt": 59.189
+        },
+        {
+          "type": "IMAGE_DIFF",
+          "element": "image",
+          "baseline_bbox": [
+            182.75999450683594,
+            705.0,
+            206.63999938964844,
+            720.8400268554688
+          ],
+          "candidate_bbox": [
+            182.6999969482422,
+            645.8507690429688,
+            206.5500030517578,
+            661.6507568359375
+          ],
+          "delta_y_pt": 59.149
+        },
+        {
+          "type": "IMAGE_DIFF",
+          "element": "image",
+          "baseline_bbox": [
+            123.0,
+            735.9599609375,
+            141.83999633789062,
+            752.1599731445312
+          ],
+          "candidate_bbox": [
+            123.05000305175781,
+            676.8507080078125,
+            141.85000610351562,
+            693.000732421875
+          ],
+          "delta_y_pt": 59.109
+        },
+        {
+          "type": "IMAGE_DIFF",
+          "element": "image",
+          "baseline_bbox": [
+            150.36000061035156,
+            740.1599731445312,
+            163.67999267578125,
+            752.1599731445312
+          ],
+          "candidate_bbox": [
+            150.39999389648438,
+            681.0507202148438,
+            163.6999969482422,
+            693.000732421875
+          ],
+          "delta_y_pt": 59.109
+        },
+        {
+          "type": "IMAGE_DIFF",
+          "element": "image",
+          "baseline_bbox": [
+            165.1199951171875,
+            735.9599609375,
+            236.27999877929688,
+            756.5999755859375
+          ],
+          "candidate_bbox": [
+            165.14999389648438,
+            676.850830078125,
+            236.29998779296875,
+            697.4508056640625
+          ],
+          "delta_y_pt": 59.109
+        },
+        {
+          "type": "DRAWING_DIFF",
+          "element": "drawing",
+          "baseline_rect": [
+            55.75,
+            682.5999755859375,
+            543.9500122070312,
+            770.2999877929688
+          ],
+          "candidate_rect": [
+            55.75,
+            623.500732421875,
+            543.9500122070312,
+            711.250732421875
+          ],
+          "delta_y_pt": 59.099
+        }
+      ],
+      "summary": {
+        "LINE_GEOMETRY_DIFF": 9,
+        "LINE_MISSING": 11,
+        "LINE_EXTRA": 18,
+        "severity": {
+          "CRITICAL": 8,
+          "HIGH": 4,
+          "MEDIUM": 0,
+          "LOW": 3
+        }
+      }
+    },
+    "1": {
+      "page": 1,
+      "total_blocks_with_diffs": 2,
+      "blocks": [
+        {
+          "block_id": 0,
+          "page": 1,
+          "block_text": "WPS AI-generated content",
+          "baseline_block_bbox": [
+            36.0,
+            32.125999450683594,
+            254.4162139892578,
+            63.15800094604492
+          ],
+          "candidate_block_bbox": [
+            36.099998474121094,
+            36.028743743896484,
+            553.6240844726562,
+            105.13512420654297
+          ],
+          "line_diffs": [
+            {
+              "line_text": "WPS AI-generated content",
+              "baseline_bbox": [
+                36.0,
+                32.125999450683594,
+                254.4162139892578,
+                63.15800094604492
+              ],
+              "candidate_bbox": [
+                36.099998474121094,
+                36.028743743896484,
+                254.2780303955078,
+                59.95074462890625
+              ],
+              "differences": [
+                {
+                  "metric": "Y_OFFSET",
+                  "baseline": 32.126,
+                  "candidate": 36.029,
+                  "delta_pt": -3.903,
+                  "direction": "down"
+                }
+              ]
+            }
+          ],
+          "missing_lines": [],
+          "extra_lines": [
+            {
+              "text": "Just @AI, input a prompt and it will instantly generate text content in a professional ",
+              "bbox": [
+                36.099998474121094,
+                61.13512420654297,
+                553.6240844726562,
+                75.13512420654297
+              ]
+            },
+            {
+              "text": "format, such as brainstorming, to-do lists, working emails, social media posts, and ",
+              "bbox": [
+                36.099998474121094,
+                76.13512420654297,
+                542.340087890625,
+                90.13512420654297
+              ]
+            },
+            {
+              "text": "more. The possibilities are endless.",
+              "bbox": [
+                36.099998474121094,
+                91.13512420654297,
+                249.0540008544922,
+                105.13512420654297
+              ]
+            }
+          ],
+          "line_diff_count": 1,
+          "missing_count": 0,
+          "extra_count": 3,
+          "severity": "HIGH"
+        },
+        {
+          "block_id": 1,
+          "page": 1,
+          "block_text": "Just @AI, input a prompt and it will instantly generate text content in a professional\\nformat, such as brainstorming, to-do lists, working emails, social media posts, and\\nmore. The possibilities are endless.",
+          "baseline_block_bbox": [
+            36.0,
+            73.50580596923828,
+            550.5966186523438,
+            127.6781997680664
+          ],
+          "candidate_block_bbox": [
+            36.099998474121094,
+            364.978759765625,
+            525.27392578125,
+            434.0851135253906
+          ],
+          "line_diffs": [],
+          "missing_lines": [
+            {
+              "text": "Just @AI, input a prompt and it will instantly generate text content in a professional",
+              "bbox": [
+                36.0,
+                73.50580596923828,
+                550.5966186523438,
+                90.47820281982422
+              ]
+            },
+            {
+              "text": "format, such as brainstorming, to-do lists, working emails, social media posts, and",
+              "bbox": [
+                36.0,
+                92.10580444335938,
+                539.2606811523438,
+                109.07820129394531
+              ]
+            },
+            {
+              "text": "more. The possibilities are endless.",
+              "bbox": [
+                36.0,
+                110.70580291748047,
+                249.3915557861328,
+                127.6781997680664
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "WPS AI-based content rewriting",
+              "bbox": [
+                36.099998474121094,
+                364.978759765625,
+                297.8919982910156,
+                388.9007568359375
+              ]
+            },
+            {
+              "text": "If you already have your text and content. WPS AI can also help you improve it. ",
+              "bbox": [
+                36.099998474121094,
+                390.0851135253906,
+                525.27392578125,
+                404.0851135253906
+              ]
+            },
+            {
+              "text": "Whether you need to make it shorter, longer, or change format, I've got you ",
+              "bbox": [
+                36.099998474121094,
+                405.0851135253906,
+                507.8999938964844,
+                419.0851135253906
+              ]
+            },
+            {
+              "text": "covered.",
+              "bbox": [
+                36.099998474121094,
+                420.0851135253906,
+                88.18000793457031,
+                434.0851135253906
+              ]
+            }
+          ],
+          "line_diff_count": 0,
+          "missing_count": 3,
+          "extra_count": 4,
+          "severity": "HIGH"
+        }
+      ],
+      "spatial_diffs": [
+        {
+          "type": "IMAGE_DIFF",
+          "element": "image",
+          "baseline_bbox": [
+            88.31999969482422,
+            148.9199981689453,
+            507.0,
+            371.1600036621094
+          ],
+          "candidate_bbox": [
+            87.94999694824219,
+            118.70077514648438,
+            507.4000244140625,
+            340.9507751464844
+          ],
+          "delta_y_pt": 30.219,
+          "delta_w_pt": -0.77
+        },
+        {
+          "type": "IMAGE_DIFF",
+          "element": "image",
+          "baseline_bbox": [
+            104.5199966430664,
+            489.47998046875,
+            490.1999816894531,
+            708.3599853515625
+          ],
+          "candidate_bbox": [
+            104.8499984741211,
+            447.50079345703125,
+            490.5,
+            666.7008056640625
+          ],
+          "delta_y_pt": 41.979
+        }
+      ],
+      "summary": {
+        "LINE_GEOMETRY_DIFF": 1,
+        "LINE_MISSING": 3,
+        "LINE_EXTRA": 7,
+        "severity": {
+          "CRITICAL": 0,
+          "HIGH": 2,
+          "MEDIUM": 0,
+          "LOW": 0
+        }
+      }
+    },
+    "2": {
+      "page": 2,
+      "total_blocks_with_diffs": 4,
+      "blocks": [
+        {
+          "block_id": 0,
+          "page": 2,
+          "block_text": "For all your document process needs",
+          "baseline_block_bbox": [
+            97.44000244140625,
+            30.697998046875,
+            497.7825012207031,
+            72.0739974975586
+          ],
+          "candidate_block_bbox": [
+            97.6500015258789,
+            36.004756927490234,
+            497.4899597167969,
+            67.9007568359375
+          ],
+          "line_diffs": [
+            {
+              "line_text": "For all your document process needs",
+              "baseline_bbox": [
+                97.44000244140625,
+                30.697998046875,
+                497.7825012207031,
+                72.0739974975586
+              ],
+              "candidate_bbox": [
+                97.6500015258789,
+                36.004756927490234,
+                497.4899597167969,
+                67.9007568359375
+              ],
+              "differences": [
+                {
+                  "metric": "Y_OFFSET",
+                  "baseline": 30.698,
+                  "candidate": 36.005,
+                  "delta_pt": -5.307,
+                  "direction": "down"
+                },
+                {
+                  "metric": "LINE_WIDTH",
+                  "baseline": 400.342,
+                  "candidate": 399.84,
+                  "delta_pt": 0.503
+                }
+              ]
+            }
+          ],
+          "missing_lines": [],
+          "extra_lines": [],
+          "line_diff_count": 1,
+          "missing_count": 0,
+          "extra_count": 0,
+          "severity": "CRITICAL"
+        },
+        {
+          "block_id": 1,
+          "page": 2,
+          "block_text": "Restrict Editing",
+          "baseline_block_bbox": [
+            36.0,
+            123.80599975585938,
+            159.6339111328125,
+            154.83799743652344
+          ],
+          "candidate_block_bbox": [
+            36.099998474121094,
+            115.8787841796875,
+            286.0840148925781,
+            259.985107421875
+          ],
+          "line_diffs": [
+            {
+              "line_text": "Restrict Editing",
+              "baseline_bbox": [
+                36.0,
+                123.80599975585938,
+                159.6339111328125,
+                154.83799743652344
+              ],
+              "candidate_bbox": [
+                36.099998474121094,
+                115.8787841796875,
+                159.7239990234375,
+                139.80078125
+              ],
+              "differences": [
+                {
+                  "metric": "Y_OFFSET",
+                  "baseline": 123.806,
+                  "candidate": 115.879,
+                  "delta_pt": 7.927,
+                  "direction": "up"
+                }
+              ]
+            }
+          ],
+          "missing_lines": [],
+          "extra_lines": [
+            {
+              "text": "Sometimes at work, you may need to ",
+              "bbox": [
+                36.099998474121094,
+                140.98509216308594,
+                268.73797607421875,
+                154.98509216308594
+              ]
+            },
+            {
+              "text": "send documents to colleagues but want ",
+              "bbox": [
+                36.099998474121094,
+                155.98509216308594,
+                286.0840148925781,
+                169.98509216308594
+              ]
+            },
+            {
+              "text": "to prevent unauthorized changes by ",
+              "bbox": [
+                36.099998474121094,
+                170.98509216308594,
+                262.9000244140625,
+                184.98509216308594
+              ]
+            },
+            {
+              "text": "others.",
+              "bbox": [
+                36.099998474121094,
+                185.98509216308594,
+                78.0300064086914,
+                199.98509216308594
+              ]
+            },
+            {
+              "text": "Click on Review > Restrict Editing to set ",
+              "bbox": [
+                36.099998474121094,
+                200.98509216308594,
+                283.9420166015625,
+                214.98509216308594
+              ]
+            },
+            {
+              "text": "permissions for editing, reading, ",
+              "bbox": [
+                36.099998474121094,
+                215.98509216308594,
+                238.1759796142578,
+                229.98509216308594
+              ]
+            },
+            {
+              "text": "commenting, and other actions to ",
+              "bbox": [
+                36.099998474121094,
+                230.98509216308594,
+                249.3620147705078,
+                244.98509216308594
+              ]
+            },
+            {
+              "text": "enhance document security.",
+              "bbox": [
+                36.099998474121094,
+                245.98509216308594,
+                208.85997009277344,
+                259.985107421875
+              ]
+            }
+          ],
+          "line_diff_count": 1,
+          "missing_count": 0,
+          "extra_count": 8,
+          "severity": "CRITICAL"
+        },
+        {
+          "block_id": 2,
+          "page": 2,
+          "block_text": "Sometimes at work, you may need to\\nsend documents to colleagues but want\\nto prevent unauthorized changes by\\nothers. \\nClick on Review > Restrict Editing to set\\npermissions for editing, reading,\\ncommenting, and other actions to\\nenhance document security.",
+          "baseline_block_bbox": [
+            36.0,
+            165.30580139160156,
+            282.5481872558594,
+            312.5971984863281
+          ],
+          "candidate_block_bbox": [
+            36.099998474121094,
+            485.6287841796875,
+            268.3459777832031,
+            584.735107421875
+          ],
+          "line_diffs": [],
+          "missing_lines": [
+            {
+              "text": "Sometimes at work, you may need to",
+              "bbox": [
+                36.0,
+                165.30580139160156,
+                265.2592468261719,
+                182.27821350097656
+              ]
+            },
+            {
+              "text": "send documents to colleagues but want",
+              "bbox": [
+                36.0,
+                183.90579223632812,
+                282.5481872558594,
+                200.87820434570312
+              ]
+            },
+            {
+              "text": "to prevent unauthorized changes by",
+              "bbox": [
+                36.0,
+                202.50579833984375,
+                259.2658386230469,
+                219.47821044921875
+              ]
+            },
+            {
+              "text": "others. ",
+              "bbox": [
+                36.0,
+                221.1057891845703,
+                78.04215240478516,
+                238.0782012939453
+              ]
+            },
+            {
+              "text": "Click on Review > Restrict Editing to set",
+              "bbox": [
+                36.0,
+                239.70579528808594,
+                280.5084533691406,
+                256.6781921386719
+              ]
+            },
+            {
+              "text": "permissions for editing, reading,",
+              "bbox": [
+                36.0,
+                258.3058166503906,
+                234.6319580078125,
+                275.2781982421875
+              ]
+            },
+            {
+              "text": "commenting, and other actions to",
+              "bbox": [
+                36.0,
+                277.0248107910156,
+                245.8192596435547,
+                293.9971923828125
+              ]
+            },
+            {
+              "text": "enhance document security.",
+              "bbox": [
+                36.0,
+                295.62481689453125,
+                209.0728759765625,
+                312.5971984863281
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "Co-Edit with Others",
+              "bbox": [
+                36.099998474121094,
+                485.6287841796875,
+                196.22799682617188,
+                509.55078125
+              ]
+            },
+            {
+              "text": "Share your work with others through ",
+              "bbox": [
+                36.099998474121094,
+                510.735107421875,
+                266.343994140625,
+                524.735107421875
+              ]
+            },
+            {
+              "text": "links, QR codes, emails, and more. ",
+              "bbox": [
+                36.099998474121094,
+                525.735107421875,
+                248.550048828125,
+                539.735107421875
+              ]
+            },
+            {
+              "text": "Everyone can simultaneously edit the ",
+              "bbox": [
+                36.099998474121094,
+                540.735107421875,
+                268.3459777832031,
+                554.735107421875
+              ]
+            },
+            {
+              "text": "same document, enabling seamless ",
+              "bbox": [
+                36.099998474121094,
+                555.735107421875,
+                258.0279846191406,
+                569.735107421875
+              ]
+            },
+            {
+              "text": "collaboration.",
+              "bbox": [
+                36.099998474121094,
+                570.735107421875,
+                120.3740005493164,
+                584.735107421875
+              ]
+            }
+          ],
+          "line_diff_count": 0,
+          "missing_count": 8,
+          "extra_count": 6,
+          "severity": "HIGH"
+        },
+        {
+          "block_id": 3,
+          "page": 2,
+          "block_text": "Co-Edit with Others",
+          "baseline_block_bbox": [
+            36.0,
+            617.2449951171875,
+            196.27650451660156,
+            648.2770385742188
+          ],
+          "candidate_block_bbox": [
+            308.3500061035156,
+            285.3787841796875,
+            548.3380126953125,
+            354.485107421875
+          ],
+          "line_diffs": [],
+          "missing_lines": [
+            {
+              "text": "Co-Edit with Others",
+              "bbox": [
+                36.0,
+                617.2449951171875,
+                196.27650451660156,
+                648.2770385742188
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "Format Conversion",
+              "bbox": [
+                308.3500061035156,
+                285.3787841796875,
+                462.9159851074219,
+                309.30078125
+              ]
+            },
+            {
+              "text": "Easily convert Word to PDF, PDF to ",
+              "bbox": [
+                308.3500061035156,
+                310.485107421875,
+                527.1139526367188,
+                324.485107421875
+              ]
+            },
+            {
+              "text": "Word, PNG, JPG, TXT, and more.",
+              "bbox": [
+                308.3500061035156,
+                325.485107421875,
+                505.8198547363281,
+                339.485107421875
+              ]
+            },
+            {
+              "text": "Effortlessly batch convert multiple files.",
+              "bbox": [
+                308.3500061035156,
+                340.485107421875,
+                548.3380126953125,
+                354.485107421875
+              ]
+            }
+          ],
+          "line_diff_count": 0,
+          "missing_count": 1,
+          "extra_count": 4,
+          "severity": "HIGH"
+        }
+      ],
+      "spatial_diffs": [
+        {
+          "type": "IMAGE_DIFF",
+          "element": "image",
+          "baseline_bbox": [
+            322.9200134277344,
+            122.28001403808594,
+            578.280029296875,
+            296.0400085449219
+          ],
+          "candidate_bbox": [
+            321.70001220703125,
+            107.55079650878906,
+            579.5,
+            281.25079345703125
+          ],
+          "delta_x_pt": 1.22,
+          "delta_y_pt": 14.729,
+          "delta_w_pt": -2.44
+        },
+        {
+          "type": "IMAGE_DIFF",
+          "element": "image",
+          "baseline_bbox": [
+            20.15999984741211,
+            357.1199951171875,
+            275.760009765625,
+            529.4400024414062
+          ],
+          "candidate_bbox": [
+            20.100000381469727,
+            289.45074462890625,
+            275.8500061035156,
+            461.750732421875
+          ],
+          "delta_y_pt": 67.669
+        },
+        {
+          "type": "IMAGE_MISSING",
+          "element": "image",
+          "baseline_bbox": [
+            305.8800048828125,
+            603.6000366210938,
+            561.8400268554688,
+            768.9600219726562
+          ]
+        }
+      ],
+      "summary": {
+        "LINE_GEOMETRY_DIFF": 2,
+        "LINE_MISSING": 9,
+        "LINE_EXTRA": 18,
+        "severity": {
+          "CRITICAL": 2,
+          "HIGH": 2,
+          "MEDIUM": 0,
+          "LOW": 0
+        }
+      }
+    },
+    "3": {
+      "page": 3,
+      "total_blocks_with_diffs": 4,
+      "blocks": [
+        {
+          "block_id": 0,
+          "page": 3,
+          "block_text": "Editing and typesetting",
+          "baseline_block_bbox": [
+            170.63999938964844,
+            62.49800109863281,
+            424.4853210449219,
+            103.8740005493164
+          ],
+          "candidate_block_bbox": [
+            170.75,
+            61.404781341552734,
+            424.5019836425781,
+            93.30078125
+          ],
+          "line_diffs": [
+            {
+              "line_text": "Editing and typesetting",
+              "baseline_bbox": [
+                170.63999938964844,
+                62.49800109863281,
+                424.4853210449219,
+                103.8740005493164
+              ],
+              "candidate_bbox": [
+                170.75,
+                61.404781341552734,
+                424.5019836425781,
+                93.30078125
+              ],
+              "differences": [
+                {
+                  "metric": "Y_OFFSET",
+                  "baseline": 62.498,
+                  "candidate": 61.405,
+                  "delta_pt": 1.093,
+                  "direction": "up"
+                }
+              ]
+            }
+          ],
+          "missing_lines": [],
+          "extra_lines": [],
+          "line_diff_count": 1,
+          "missing_count": 0,
+          "extra_count": 0,
+          "severity": "MEDIUM"
+        },
+        {
+          "block_id": 1,
+          "page": 3,
+          "block_text": "Find and Replace",
+          "baseline_block_bbox": [
+            36.0,
+            119.72599792480469,
+            175.39605712890625,
+            150.75799560546875
+          ],
+          "candidate_block_bbox": [
+            36.099998474121094,
+            112.6287841796875,
+            538.8541259765625,
+            196.73509216308594
+          ],
+          "line_diffs": [
+            {
+              "line_text": "Find and Replace",
+              "baseline_bbox": [
+                36.0,
+                119.72599792480469,
+                175.39605712890625,
+                150.75799560546875
+              ],
+              "candidate_bbox": [
+                36.099998474121094,
+                112.6287841796875,
+                175.38401794433594,
+                136.55078125
+              ],
+              "differences": [
+                {
+                  "metric": "Y_OFFSET",
+                  "baseline": 119.726,
+                  "candidate": 112.629,
+                  "delta_pt": 7.097,
+                  "direction": "up"
+                }
+              ]
+            }
+          ],
+          "missing_lines": [],
+          "extra_lines": [
+            {
+              "text": "Use the Find and Replace function to quickly modify text in your documents, ",
+              "bbox": [
+                36.099998474121094,
+                137.73509216308594,
+                510.25201416015625,
+                151.73509216308594
+              ]
+            },
+            {
+              "text": "enhancing productivity. You can also search for specific formats to meet complex ",
+              "bbox": [
+                36.099998474121094,
+                152.73509216308594,
+                538.8541259765625,
+                166.73509216308594
+              ]
+            },
+            {
+              "text": "requirements.",
+              "bbox": [
+                36.099998474121094,
+                167.73509216308594,
+                120.9120101928711,
+                181.73509216308594
+              ]
+            },
+            {
+              "text": "Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",
+              "bbox": [
+                36.099998474121094,
+                182.73509216308594,
+                468.7280578613281,
+                196.73509216308594
+              ]
+            }
+          ],
+          "line_diff_count": 1,
+          "missing_count": 0,
+          "extra_count": 4,
+          "severity": "CRITICAL"
+        },
+        {
+          "block_id": 2,
+          "page": 3,
+          "block_text": "Use the Find and Replace function to quickly modify text in your documents,\\nenhancing productivity. You can also search for specific formats to meet complex\\nrequirements.\\nClick on Home > Find and Replace, with the shortcut key being Ctrl+F.",
+          "baseline_block_bbox": [
+            36.0,
+            161.1057891845703,
+            535.6318969726562,
+            233.87820434570312
+          ],
+          "candidate_block_bbox": [
+            36.099998474121094,
+            424.228759765625,
+            543.4740600585938,
+            508.3351135253906
+          ],
+          "line_diffs": [],
+          "missing_lines": [
+            {
+              "text": "Use the Find and Replace function to quickly modify text in your documents,",
+              "bbox": [
+                36.0,
+                161.1057891845703,
+                507.1514587402344,
+                178.0782012939453
+              ]
+            },
+            {
+              "text": "enhancing productivity. You can also search for specific formats to meet complex",
+              "bbox": [
+                36.0,
+                179.70579528808594,
+                535.6318969726562,
+                196.67820739746094
+              ]
+            },
+            {
+              "text": "requirements.",
+              "bbox": [
+                36.0,
+                198.30580139160156,
+                120.99044036865234,
+                215.27821350097656
+              ]
+            },
+            {
+              "text": "Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",
+              "bbox": [
+                36.0,
+                216.90579223632812,
+                469.3524475097656,
+                233.87820434570312
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "Efficient Word Typesetting",
+              "bbox": [
+                36.099998474121094,
+                424.228759765625,
+                253.46800231933594,
+                448.1507568359375
+              ]
+            },
+            {
+              "text": "Using WPS saves time on document layout and leaves more room for creativity. ",
+              "bbox": [
+                36.099998474121094,
+                449.3351135253906,
+                529.9720458984375,
+                463.3351135253906
+              ]
+            },
+            {
+              "text": "Click on Home > Word Typesetting. With just one click, you can quickly adjust the ",
+              "bbox": [
+                36.099998474121094,
+                464.3351135253906,
+                543.4740600585938,
+                478.3351135253906
+              ]
+            },
+            {
+              "text": "document format and bulk delete document content such as blank pages, ",
+              "bbox": [
+                36.099998474121094,
+                479.3351135253906,
+                495.0340576171875,
+                493.3351135253906
+              ]
+            },
+            {
+              "text": "separators, text formatting, and objects.",
+              "bbox": [
+                36.099998474121094,
+                494.3351135253906,
+                280.988037109375,
+                508.3351135253906
+              ]
+            }
+          ],
+          "line_diff_count": 0,
+          "missing_count": 4,
+          "extra_count": 5,
+          "severity": "HIGH"
+        },
+        {
+          "block_id": 3,
+          "page": 3,
+          "block_text": "Efficient Word Typesetting",
+          "baseline_block_bbox": [
+            36.0,
+            466.7659912109375,
+            253.59347534179688,
+            497.7980041503906
+          ],
+          "candidate_block_bbox": [
+            36.099998474121094,
+            739.6787719726562,
+            559.6220092773438,
+            793.7850952148438
+          ],
+          "line_diffs": [],
+          "missing_lines": [
+            {
+              "text": "Efficient Word Typesetting",
+              "bbox": [
+                36.0,
+                466.7659912109375,
+                253.59347534179688,
+                497.7980041503906
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "Spell Check",
+              "bbox": [
+                36.099998474121094,
+                739.6787719726562,
+                129.64599609375,
+                763.6007690429688
+              ]
+            },
+            {
+              "text": "Finish and submit documents faster while ensuring they are free of spelling mistakes ",
+              "bbox": [
+                36.099998474121094,
+                764.7850952148438,
+                559.6220092773438,
+                778.7850952148438
+              ]
+            },
+            {
+              "text": "and grammatical errors. ",
+              "bbox": [
+                36.099998474121094,
+                779.7850952148438,
+                186.57200622558594,
+                793.7850952148438
+              ]
+            }
+          ],
+          "line_diff_count": 0,
+          "missing_count": 1,
+          "extra_count": 3,
+          "severity": "HIGH"
+        }
+      ],
+      "spatial_diffs": [
+        {
+          "type": "IMAGE_DIFF",
+          "element": "image",
+          "baseline_bbox": [
+            129.36000061035156,
+            255.24000549316406,
+            466.08001708984375,
+            446.760009765625
+          ],
+          "candidate_bbox": [
+            129.3000030517578,
+            213.4007568359375,
+            466.0,
+            404.9007568359375
+          ],
+          "delta_y_pt": 41.839
+        },
+        {
+          "type": "IMAGE_DIFF",
+          "element": "image",
+          "baseline_bbox": [
+            145.8000030517578,
+            602.280029296875,
+            449.03997802734375,
+            800.760009765625
+          ],
+          "candidate_bbox": [
+            146.0500030517578,
+            521.9007568359375,
+            449.29998779296875,
+            720.3507690429688
+          ],
+          "delta_y_pt": 80.379
+        },
+        {
+          "type": "IMAGE_EXTRA",
+          "element": "image",
+          "candidate_bbox": [
+            33.650001525878906,
+            169.70077514648438,
+            289.6000061035156,
+            335.30078125
+          ]
+        }
+      ],
+      "summary": {
+        "LINE_GEOMETRY_DIFF": 2,
+        "LINE_MISSING": 5,
+        "LINE_EXTRA": 12,
+        "severity": {
+          "CRITICAL": 1,
+          "HIGH": 2,
+          "MEDIUM": 1,
+          "LOW": 0
+        }
+      }
+    },
+    "4": {
+      "page": 4,
+      "total_blocks_with_diffs": 2,
+      "blocks": [
+        {
+          "block_id": 0,
+          "page": 4,
+          "block_text": "Spell Check",
+          "baseline_block_bbox": [
+            36.0,
+            56.006004333496094,
+            129.67080688476562,
+            87.03800201416016
+          ],
+          "candidate_block_bbox": [
+            36.099998474121094,
+            37.18511199951172,
+            537.3701782226562,
+            66.18511199951172
+          ],
+          "line_diffs": [],
+          "missing_lines": [
+            {
+              "text": "Spell Check",
+              "bbox": [
+                36.0,
+                56.006004333496094,
+                129.67080688476562,
+                87.03800201416016
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "Click on Review > Spell Check to receive suggestions for corrections. This feature ",
+              "bbox": [
+                36.099998474121094,
+                37.18511199951172,
+                537.3701782226562,
+                51.18510818481445
+              ]
+            },
+            {
+              "text": "supports multiple languages.",
+              "bbox": [
+                36.099998474121094,
+                52.18511199951172,
+                214.25,
+                66.18511199951172
+              ]
+            }
+          ],
+          "line_diff_count": 0,
+          "missing_count": 1,
+          "extra_count": 2,
+          "severity": "LOW"
+        },
+        {
+          "block_id": 1,
+          "page": 4,
+          "block_text": "Finish and submit documents faster while ensuring they are free of spelling mistakes\\nand grammatical errors.\\nClick on Review > Spell Check to receive suggestions for corrections. This feature\\nsupports multiple languages.",
+          "baseline_block_bbox": [
+            36.0,
+            97.38580322265625,
+            555.7948608398438,
+            170.27821350097656
+          ],
+          "candidate_block_bbox": [
+            36.099998474121094,
+            297.52874755859375,
+            558.0659790039062,
+            411.6351013183594
+          ],
+          "line_diffs": [],
+          "missing_lines": [
+            {
+              "text": "Finish and submit documents faster while ensuring they are free of spelling mistakes",
+              "bbox": [
+                36.0,
+                97.38580322265625,
+                555.7948608398438,
+                114.35820007324219
+              ]
+            },
+            {
+              "text": "and grammatical errors.",
+              "bbox": [
+                36.0,
+                116.10579681396484,
+                182.67361450195312,
+                133.0782012939453
+              ]
+            },
+            {
+              "text": "Click on Review > Spell Check to receive suggestions for corrections. This feature",
+              "bbox": [
+                36.0,
+                134.70579528808594,
+                534.2517700195312,
+                151.67820739746094
+              ]
+            },
+            {
+              "text": "supports multiple languages.",
+              "bbox": [
+                36.0,
+                153.30580139160156,
+                214.47164916992188,
+                170.27821350097656
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "Track Changes",
+              "bbox": [
+                36.099998474121094,
+                297.52874755859375,
+                154.5039825439453,
+                321.45074462890625
+              ]
+            },
+            {
+              "text": "Click on Review > Track Changes to assist the original author in identifying changes ",
+              "bbox": [
+                36.099998474121094,
+                322.6351013183594,
+                553.9320678710938,
+                336.6351013183594
+              ]
+            },
+            {
+              "text": "made during document editing. ",
+              "bbox": [
+                36.099998474121094,
+                337.6351013183594,
+                235.92201232910156,
+                351.6351013183594
+              ]
+            },
+            {
+              "text": "You can filter changes based on the date range or reviser, allowing you to focus on ",
+              "bbox": [
+                36.099998474121094,
+                352.6351013183594,
+                550.1099853515625,
+                366.6351013183594
+              ]
+            },
+            {
+              "text": "viewing revision records from specific individuals or time periods. ",
+              "bbox": [
+                36.099998474121094,
+                367.6351013183594,
+                441.9219970703125,
+                381.6351013183594
+              ]
+            },
+            {
+              "text": "Additionally, you can easily switch between the per-revision and post-revision states ",
+              "bbox": [
+                36.099998474121094,
+                382.6351013183594,
+                558.0659790039062,
+                396.6351013183594
+              ]
+            },
+            {
+              "text": "with a single click, facilitating easy comparison of changes.",
+              "bbox": [
+                36.099998474121094,
+                397.6351013183594,
+                395.8719787597656,
+                411.6351013183594
+              ]
+            }
+          ],
+          "line_diff_count": 0,
+          "missing_count": 4,
+          "extra_count": 7,
+          "severity": "HIGH"
+        }
+      ],
+      "spatial_diffs": [
+        {
+          "type": "IMAGE_DIFF",
+          "element": "image",
+          "baseline_bbox": [
+            148.8000030517578,
+            191.52000427246094,
+            446.280029296875,
+            390.0
+          ],
+          "candidate_bbox": [
+            148.9499969482422,
+            79.75074768066406,
+            446.4000244140625,
+            278.20074462890625
+          ],
+          "delta_y_pt": 111.769
+        },
+        {
+          "type": "IMAGE_DIFF",
+          "element": "image",
+          "baseline_bbox": [
+            120.5999984741211,
+            594.7200317382812,
+            474.6000061035156,
+            793.2000122070312
+          ],
+          "candidate_bbox": [
+            120.69999694824219,
+            425.20074462890625,
+            474.6500244140625,
+            623.6507568359375
+          ],
+          "delta_y_pt": 169.519
+        }
+      ],
+      "summary": {
+        "LINE_GEOMETRY_DIFF": 0,
+        "LINE_MISSING": 5,
+        "LINE_EXTRA": 9,
+        "severity": {
+          "CRITICAL": 0,
+          "HIGH": 1,
+          "MEDIUM": 0,
+          "LOW": 1
+        }
+      }
+    },
+    "5": {
+      "page": 5,
+      "total_blocks_with_diffs": 7,
+      "blocks": [
+        {
+          "block_id": 0,
+          "page": 5,
+          "block_text": "More Popular features",
+          "baseline_block_bbox": [
+            175.5590057373047,
+            30.697998046875,
+            419.5419006347656,
+            72.0739974975586
+          ],
+          "candidate_block_bbox": [
+            175.75,
+            36.004756927490234,
+            419.56597900390625,
+            67.9007568359375
+          ],
+          "line_diffs": [
+            {
+              "line_text": "More Popular features",
+              "baseline_bbox": [
+                175.5590057373047,
+                30.697998046875,
+                419.5419006347656,
+                72.0739974975586
+              ],
+              "candidate_bbox": [
+                175.75,
+                36.004756927490234,
+                419.56597900390625,
+                67.9007568359375
+              ],
+              "differences": [
+                {
+                  "metric": "Y_OFFSET",
+                  "baseline": 30.698,
+                  "candidate": 36.005,
+                  "delta_pt": -5.307,
+                  "direction": "down"
+                }
+              ]
+            }
+          ],
+          "missing_lines": [],
+          "extra_lines": [],
+          "line_diff_count": 1,
+          "missing_count": 0,
+          "extra_count": 0,
+          "severity": "CRITICAL"
+        },
+        {
+          "block_id": 1,
+          "page": 5,
+          "block_text": "Table of Contents",
+          "baseline_block_bbox": [
+            128.39999389648438,
+            111.56599426269531,
+            272.8350524902344,
+            142.59799194335938
+          ],
+          "candidate_block_bbox": [
+            128.4499969482422,
+            125.17877197265625,
+            550.1861572265625,
+            179.2850799560547
+          ],
+          "line_diffs": [
+            {
+              "line_text": "Table of Contents",
+              "baseline_bbox": [
+                128.39999389648438,
+                111.56599426269531,
+                272.8350524902344,
+                142.59799194335938
+              ],
+              "candidate_bbox": [
+                128.4499969482422,
+                125.17877197265625,
+                272.84600830078125,
+                149.10076904296875
+              ],
+              "differences": [
+                {
+                  "metric": "Y_OFFSET",
+                  "baseline": 111.566,
+                  "candidate": 125.179,
+                  "delta_pt": -13.613,
+                  "direction": "down"
+                }
+              ]
+            }
+          ],
+          "missing_lines": [],
+          "extra_lines": [
+            {
+              "text": "The Table of Contents can automatically identify the article chapters ",
+              "bbox": [
+                128.4499969482422,
+                150.2850799560547,
+                550.1861572265625,
+                164.2850799560547
+              ]
+            },
+            {
+              "text": "and title levels, generating the table of contents in just one second.",
+              "bbox": [
+                128.4499969482422,
+                165.2850799560547,
+                541.5059204101562,
+                179.2850799560547
+              ]
+            }
+          ],
+          "line_diff_count": 1,
+          "missing_count": 0,
+          "extra_count": 2,
+          "severity": "CRITICAL"
+        },
+        {
+          "block_id": 2,
+          "page": 5,
+          "block_text": "The Table of Contents can automatically identify the article chapters\\nand title levels, generating the table of contents in just one second.",
+          "baseline_block_bbox": [
+            128.39999389648438,
+            152.94580078125,
+            546.9154663085938,
+            188.51820373535156
+          ],
+          "candidate_block_bbox": [
+            128.4499969482422,
+            228.228759765625,
+            548.4219970703125,
+            297.3350830078125
+          ],
+          "line_diffs": [],
+          "missing_lines": [
+            {
+              "text": "The Table of Contents can automatically identify the article chapters",
+              "bbox": [
+                128.39999389648438,
+                152.94580078125,
+                546.9154663085938,
+                169.918212890625
+              ]
+            },
+            {
+              "text": "and title levels, generating the table of contents in just one second.",
+              "bbox": [
+                128.39999389648438,
+                171.54579162597656,
+                542.1927490234375,
+                188.51820373535156
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "Mail Merge",
+              "bbox": [
+                128.4499969482422,
+                228.228759765625,
+                221.97801208496094,
+                252.1507568359375
+              ]
+            },
+            {
+              "text": "It enables you to batch generate and edit multiple documents, such ",
+              "bbox": [
+                128.4499969482422,
+                253.33506774902344,
+                548.4219970703125,
+                267.3350830078125
+              ]
+            },
+            {
+              "text": "as emails, invitations, greeting cards, pay slips, and more. Say ",
+              "bbox": [
+                128.4499969482422,
+                268.3350830078125,
+                507.9059753417969,
+                282.3350830078125
+              ]
+            },
+            {
+              "text": "goodbye to repetitive document editing.",
+              "bbox": [
+                128.4499969482422,
+                283.3350830078125,
+                378.7419738769531,
+                297.3350830078125
+              ]
+            }
+          ],
+          "line_diff_count": 0,
+          "missing_count": 2,
+          "extra_count": 4,
+          "severity": "HIGH"
+        },
+        {
+          "block_id": 3,
+          "page": 5,
+          "block_text": "Mail Merge",
+          "baseline_block_bbox": [
+            128.39999389648438,
+            212.7259979248047,
+            221.9577178955078,
+            243.75799560546875
+          ],
+          "candidate_block_bbox": [
+            128.4499969482422,
+            338.7787780761719,
+            548.0860595703125,
+            407.8851013183594
+          ],
+          "line_diffs": [],
+          "missing_lines": [
+            {
+              "text": "Mail Merge",
+              "bbox": [
+                128.39999389648438,
+                212.7259979248047,
+                221.9577178955078,
+                243.75799560546875
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "Table Tools",
+              "bbox": [
+                128.4499969482422,
+                338.7787780761719,
+                221.63600158691406,
+                362.7007751464844
+              ]
+            },
+            {
+              "text": "You can create tables directly in Writer without the need to create a ",
+              "bbox": [
+                128.4499969482422,
+                363.8851013183594,
+                548.0860595703125,
+                377.8851013183594
+              ]
+            },
+            {
+              "text": "new document. We provide a comprehensive table toolbox for ",
+              "bbox": [
+                128.4499969482422,
+                378.8851013183594,
+                517.4821166992188,
+                392.8851013183594
+              ]
+            },
+            {
+              "text": "beautification, formulas, sorting, and more.",
+              "bbox": [
+                128.4499969482422,
+                393.8851013183594,
+                392.783935546875,
+                407.8851013183594
+              ]
+            }
+          ],
+          "line_diff_count": 0,
+          "missing_count": 1,
+          "extra_count": 4,
+          "severity": "HIGH"
+        },
+        {
+          "block_id": 4,
+          "page": 5,
+          "block_text": "It enables you to batch generate and edit multiple documents, such\\nas emails, invitations, greeting cards, pay slips, and more. Say\\ngoodbye to repetitive document editing.",
+          "baseline_block_bbox": [
+            128.39999389648438,
+            254.1057891845703,
+            545.177490234375,
+            308.398193359375
+          ],
+          "candidate_block_bbox": [
+            128.4499969482422,
+            441.8287658691406,
+            549.5281372070312,
+            525.9351196289062
+          ],
+          "line_diffs": [],
+          "missing_lines": [
+            {
+              "text": "It enables you to batch generate and edit multiple documents, such",
+              "bbox": [
+                128.39999389648438,
+                254.1057891845703,
+                545.177490234375,
+                271.07818603515625
+              ]
+            },
+            {
+              "text": "as emails, invitations, greeting cards, pay slips, and more. Say",
+              "bbox": [
+                128.39999389648438,
+                272.8258056640625,
+                504.666015625,
+                289.7981872558594
+              ]
+            },
+            {
+              "text": "goodbye to repetitive document editing.",
+              "bbox": [
+                128.39999389648438,
+                291.4258117675781,
+                379.111083984375,
+                308.398193359375
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "File Collection",
+              "bbox": [
+                128.4499969482422,
+                441.8287658691406,
+                243.09202575683594,
+                465.7507629394531
+              ]
+            },
+            {
+              "text": "With WPS File Collection, you can efficiently manage file sharing ",
+              "bbox": [
+                128.4499969482422,
+                466.93511962890625,
+                526.9042358398438,
+                480.93511962890625
+              ]
+            },
+            {
+              "text": "among team members. Collected files are automatically aggregated ",
+              "bbox": [
+                128.4499969482422,
+                481.93511962890625,
+                549.5281372070312,
+                495.93511962890625
+              ]
+            },
+            {
+              "text": "into a shared folder, allowing you to view, edit, and delete them at ",
+              "bbox": [
+                128.4499969482422,
+                496.93511962890625,
+                540.2880249023438,
+                510.93511962890625
+              ]
+            },
+            {
+              "text": "any time.",
+              "bbox": [
+                128.4499969482422,
+                511.93511962890625,
+                184.57598876953125,
+                525.9351196289062
+              ]
+            }
+          ],
+          "line_diff_count": 0,
+          "missing_count": 3,
+          "extra_count": 5,
+          "severity": "HIGH"
+        },
+        {
+          "block_id": 5,
+          "page": 5,
+          "block_text": "Table Tools",
+          "baseline_block_bbox": [
+            128.39999389648438,
+            323.3659973144531,
+            221.5968017578125,
+            354.39801025390625
+          ],
+          "candidate_block_bbox": [
+            128.4499969482422,
+            559.8787841796875,
+            519.568115234375,
+            628.985107421875
+          ],
+          "line_diffs": [],
+          "missing_lines": [
+            {
+              "text": "Table Tools",
+              "bbox": [
+                128.39999389648438,
+                323.3659973144531,
+                221.5968017578125,
+                354.39801025390625
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "Merge & Split",
+              "bbox": [
+                128.4499969482422,
+                559.8787841796875,
+                240.89601135253906,
+                583.80078125
+              ]
+            },
+            {
+              "text": "WPS Writer supports splitting or merging files, and you can ",
+              "bbox": [
+                128.4499969482422,
+                584.985107421875,
+                497.11199951171875,
+                598.985107421875
+              ]
+            },
+            {
+              "text": "customize the number of file splits. It provides an easier way to ",
+              "bbox": [
+                128.4499969482422,
+                599.985107421875,
+                519.568115234375,
+                613.985107421875
+              ]
+            },
+            {
+              "text": "manage your documents.",
+              "bbox": [
+                128.4499969482422,
+                614.985107421875,
+                285.3479919433594,
+                628.985107421875
+              ]
+            }
+          ],
+          "line_diff_count": 0,
+          "missing_count": 1,
+          "extra_count": 4,
+          "severity": "HIGH"
+        },
+        {
+          "block_id": 6,
+          "page": 5,
+          "block_text": "You can create tables directly in Writer without the need to create a\\nnew document. We provide a comprehensive table toolbox for\\nbeautification, formulas, sorting, and more.",
+          "baseline_block_bbox": [
+            128.39999389648438,
+            364.7458190917969,
+            544.8563842773438,
+            418.9181823730469
+          ],
+          "candidate_block_bbox": [
+            128.4499969482422,
+            670.4287719726562,
+            555.99609375,
+            739.5350952148438
+          ],
+          "line_diffs": [],
+          "missing_lines": [
+            {
+              "text": "You can create tables directly in Writer without the need to create a",
+              "bbox": [
+                128.39999389648438,
+                364.7458190917969,
+                544.8563842773438,
+                381.71820068359375
+              ]
+            },
+            {
+              "text": "new document. We provide a comprehensive table toolbox for",
+              "bbox": [
+                128.39999389648438,
+                383.3458251953125,
+                514.1546020507812,
+                400.3182067871094
+              ]
+            },
+            {
+              "text": "beautification, formulas, sorting, and more.",
+              "bbox": [
+                128.39999389648438,
+                401.94580078125,
+                393.15283203125,
+                418.9181823730469
+              ]
+            }
+          ],
+          "extra_lines": [
+            {
+              "text": "Eye Protection Mode",
+              "bbox": [
+                128.4499969482422,
+                670.4287719726562,
+                298.946044921875,
+                694.3507690429688
+              ]
+            },
+            {
+              "text": "By adjusting the screen's color temperature and brightness, you can ",
+              "bbox": [
+                128.4499969482422,
+                695.5350952148438,
+                549.738037109375,
+                709.5350952148438
+              ]
+            },
+            {
+              "text": "reduce blue light radiation, minimize eye fatigue, and ensure optimal ",
+              "bbox": [
+                128.4499969482422,
+                710.5350952148438,
+                555.99609375,
+                724.5350952148438
+              ]
+            },
+            {
+              "text": "vision during work and study.",
+              "bbox": [
+                128.4499969482422,
+                725.5350952148438,
+                309.6939392089844,
+                739.5350952148438
+              ]
+            }
+          ],
+          "line_diff_count": 0,
+          "missing_count": 3,
+          "extra_count": 4,
+          "severity": "HIGH"
+        }
+      ],
+      "spatial_diffs": [
+        {
+          "type": "IMAGE_DIFF",
+          "element": "image",
+          "baseline_bbox": [
+            55.31999969482422,
+            130.6800079345703,
+            97.80000305175781,
+            173.16000366210938
+          ],
+          "candidate_bbox": [
+            53.849998474121094,
+            130.80078125,
+            99.75,
+            173.30078125
+          ],
+          "delta_x_pt": 1.47,
+          "delta_w_pt": -3.42
+        }
+      ],
+      "summary": {
+        "LINE_GEOMETRY_DIFF": 2,
+        "LINE_MISSING": 10,
+        "LINE_EXTRA": 23,
+        "severity": {
+          "CRITICAL": 2,
+          "HIGH": 5,
+          "MEDIUM": 0,
+          "LOW": 0
+        }
+      }
+    },
+    "6": {
+      "page": 6,
+      "total_blocks_with_diffs": 2,
+      "blocks": [
+        {
+          "block_id": 0,
+          "page": 6,
+          "block_text": "Free ALL-IN-ONE Office Suite",
+          "baseline_block_bbox": [
+            140.63999938964844,
+            34.538002014160156,
+            459.8632507324219,
+            75.91400146484375
+          ],
+          "candidate_block_bbox": [
+            140.85000610351562,
+            39.604793548583984,
+            459.7619934082031,
+            71.50079345703125
+          ],
+          "line_diffs": [
+            {
+              "line_text": "Free ALL-IN-ONE Office Suite",
+              "baseline_bbox": [
+                140.63999938964844,
+                34.538002014160156,
+                459.8632507324219,
+                75.91400146484375
+              ],
+              "candidate_bbox": [
+                140.85000610351562,
+                39.604793548583984,
+                459.7619934082031,
+                71.50079345703125
+              ],
+              "differences": [
+                {
+                  "metric": "Y_OFFSET",
+                  "baseline": 34.538,
+                  "candidate": 39.605,
+                  "delta_pt": -5.067,
+                  "direction": "down"
+                }
+              ]
+            }
+          ],
+          "missing_lines": [],
+          "extra_lines": [],
+          "line_diff_count": 1,
+          "missing_count": 0,
+          "extra_count": 0,
+          "severity": "CRITICAL"
+        },
+        {
+          "block_id": 1,
+          "page": 6,
+          "block_text": "Install free WPS Office to enjoy the same benefits on Android & ios!",
+          "baseline_block_bbox": [
+            70.55899810791016,
+            91.38580322265625,
+            488.6693115234375,
+            108.35820007324219
+          ],
+          "candidate_block_bbox": [
+            70.75,
+            90.78508758544922,
+            488.0621337890625,
+            104.78508758544922
+          ],
+          "line_diffs": [
+            {
+              "line_text": "Install free WPS Office to enjoy the same benefits on Android & ios!",
+              "baseline_bbox": [
+                70.55899810791016,
+                91.38580322265625,
+                488.6693115234375,
+                108.35820007324219
+              ],
+              "candidate_bbox": [
+                70.75,
+                90.78508758544922,
+                488.0621337890625,
+                104.78508758544922
+              ],
+              "differences": [
+                {
+                  "metric": "Y_OFFSET",
+                  "baseline": 91.386,
+                  "candidate": 90.785,
+                  "delta_pt": 0.601,
+                  "direction": "up"
+                },
+                {
+                  "metric": "LINE_WIDTH",
+                  "baseline": 418.11,
+                  "candidate": 417.312,
+                  "delta_pt": 0.798
+                }
+              ]
+            }
+          ],
+          "missing_lines": [],
+          "extra_lines": [],
+          "line_diff_count": 1,
+          "missing_count": 0,
+          "extra_count": 0,
+          "severity": "LOW"
+        }
+      ],
+      "summary": {
+        "LINE_GEOMETRY_DIFF": 2,
+        "LINE_MISSING": 0,
+        "LINE_EXTRA": 0,
+        "severity": {
+          "CRITICAL": 1,
+          "HIGH": 0,
+          "MEDIUM": 0,
+          "LOW": 1
+        }
+      }
+    }
+  },
+  "global_summary": {
+    "LINE_GEOMETRY_DIFF": 18,
+    "LINE_MISSING": 43,
+    "LINE_EXTRA": 87,
+    "severity": {
+      "CRITICAL": 14,
+      "HIGH": 16,
+      "MEDIUM": 1,
+      "LOW": 5
+    }
+  }
+}
