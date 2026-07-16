@@ -59,6 +59,11 @@ REM Kill running soffice first
 taskkill /f /im soffice.exe /im soffice.bin 2>nul
 timeout /t 2 /nobreak >nul
 
+REM Fresh user profile so document settings / font metric changes are not masked
+set "LO_PROFILE=%LAYOUT_DIFF_ROOT%\tmp_lo_profile"
+if not exist "%LO_PROFILE%" mkdir "%LO_PROFILE%"
+set "UserInstallation=file:///%LO_PROFILE:\=/%"
+
 if not "%TARGET%"=="" (
     set "DOCX=%TEST_DOCS%\%TARGET%.docx"
     if not exist "!DOCX!" (

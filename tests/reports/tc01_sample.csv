@@ -1,170 +1,1219 @@
-page,block_id,block_text,type,severity,metric,delta_pt,baseline_value,candidate_value,line_text
-0,0,WPS Office®,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,9.201,37.322,28.121,WPS Office®
-0,1,Welcome to WPS Office - Writer,LINE_GEOMETRY_DIFF,HIGH,Y_OFFSET,2.565,69.122,66.557,Welcome to WPS Office - Writer
-0,2,"WPS Office is a lightweight, feature-rich comprehensive office suite with high compatibility. As",LINE_MISSING,HIGH,,,"[41.159000396728516, 143.8820037841797, 538.8469848632812, 158.37799072265625]",,"WPS Office is a lightweight, feature-rich comprehensive office suite with high compatibility. As"
-0,2,"WPS Office is a lightweight, feature-rich comprehensive office suite with high compatibility. As",LINE_EXTRA,MEDIUM,,,,"[41.25, 127.03733825683594, 542.2260131835938, 139.03733825683594]","WPS Office is a lightweight, feature-rich comprehensive office suite with high compatibility. As "
-0,3,"a handy and professional office software, WPS Office allows you to edit files in Writer,",LINE_MISSING,HIGH,,,"[64.31999969482422, 159.84100341796875, 515.5906372070312, 174.3369903564453]",,"a handy and professional office software, WPS Office allows you to edit files in Writer,"
-0,3,"a handy and professional office software, WPS Office allows you to edit files in Writer,",LINE_EXTRA,MEDIUM,,,,"[64.5, 139.88731384277344, 519.0260009765625, 151.88731384277344]","a handy and professional office software, WPS Office allows you to edit files in Writer, "
-0,4,"Presentation, Spreadsheet, and PDF to improve your work efficiency.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,23.065,175.802,152.737,"Presentation, Spreadsheet, and PDF to improve your work efficiency."
-0,5,Switch tabs to find different commands to process your document.,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,36.725,227.762,191.037,Switch tabs to find different commands to process your document.
-0,6,Share your documents with\nothers.,LINE_MISSING,HIGH,,,"[429.9590148925781, 243.7220001220703, 574.73828125, 258.2179870605469]",,Share your documents with
-0,6,Share your documents with\nothers.,LINE_MISSING,HIGH,,,"[429.9590148925781, 259.6820068359375, 466.0299987792969, 274.1780090332031]",,others.
-0,6,Share your documents with\nothers.,LINE_EXTRA,MEDIUM,,,,"[516.0999755859375, 203.93736267089844, 576.1121215820312, 215.93736267089844]",Share your 
-0,6,Share your documents with\nothers.,LINE_EXTRA,MEDIUM,,,,"[516.0999755859375, 216.78733825683594, 578.2841796875, 228.78733825683594]",documents 
-0,6,Share your documents with\nothers.,LINE_EXTRA,MEDIUM,,,,"[516.0999755859375, 229.63731384277344, 577.780029296875, 241.63731384277344]",with others.
-0,7,Find all of Writer's\ncommands.,LINE_MISSING,HIGH,,,"[429.8399963378906, 304.0820007324219, 525.6461181640625, 318.5780029296875]",,Find all of Writer's
-0,7,Find all of Writer's\ncommands.,LINE_MISSING,HIGH,,,"[429.8399963378906, 317.6410217285156, 490.74932861328125, 332.13702392578125]",,commands.
-0,7,Find all of Writer's\ncommands.,LINE_EXTRA,MEDIUM,,,,"[510.70001220703125, 268.1372985839844, 551.7640991210938, 280.1372985839844]",Find all 
-0,7,Find all of Writer's\ncommands.,LINE_EXTRA,MEDIUM,,,,"[510.70001220703125, 279.0873107910156, 524.716064453125, 291.0873107910156]",of 
-0,7,Find all of Writer's\ncommands.,LINE_EXTRA,MEDIUM,,,,"[510.70001220703125, 290.0373229980469, 554.595947265625, 302.0373229980469]",Writer's 
-0,7,Find all of Writer's\ncommands.,LINE_EXTRA,MEDIUM,,,,"[510.70001220703125, 300.9873352050781, 556.8040161132812, 312.9873352050781]",comman
-0,7,Find all of Writer's\ncommands.,LINE_EXTRA,MEDIUM,,,,"[510.70001220703125, 311.9373474121094, 525.4239501953125, 323.9373474121094]",ds.
-0,8,Search the Help center for\nanswers when you get stuck.,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,14.075,365.162,351.087,answers when you get stuck.
-0,8,Search the Help center for\nanswers when you get stuck.,LINE_MISSING,HIGH,,,"[429.9590148925781, 351.60101318359375, 568.4032592773438, 366.0970153808594]",,Search the Help center for
-0,8,Search the Help center for\nanswers when you get stuck.,LINE_EXTRA,MEDIUM,,,,"[430.1000061035156, 340.1373291015625, 571.592041015625, 352.1373291015625]",Search the Help center for 
-0,9,Quickly switch views and\nadjust the scale of the\npage display.,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,25.054,426.241,401.187,page display.
-0,9,Quickly switch views and\nadjust the scale of the\npage display.,LINE_MISSING,HIGH,,,"[429.9590148925781, 399.12200927734375, 560.6153564453125, 413.6180114746094]",,Quickly switch views and
-0,9,Quickly switch views and\nadjust the scale of the\npage display.,LINE_MISSING,HIGH,,,"[429.9590148925781, 412.6820068359375, 546.1425170898438, 427.1780090332031]",,adjust the scale of the
-0,9,Quickly switch views and\nadjust the scale of the\npage display.,LINE_EXTRA,MEDIUM,,,,"[430.1000061035156, 379.2873229980469, 563.81591796875, 391.2873229980469]",Quickly switch views and 
-0,9,Quickly switch views and\nadjust the scale of the\npage display.,LINE_EXTRA,MEDIUM,,,,"[430.1000061035156, 390.2373352050781, 549.380126953125, 402.2373352050781]",adjust the scale of the 
-0,10,Count the number of words and pages in your document in real time.,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,38.464,501.601,463.137,Count the number of words and pages in your document in real time.
-0,11,WPS AI+Writer,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,46.462,546.817,500.355,WPS AI+Writer
-0,12,WPS AI can help you create and enhance your inspiration in writing stuff. You can,LINE_MISSING,HIGH,,,"[45.95899963378906, 598.1458129882812, 547.9379272460938, 615.1182250976562]",,WPS AI can help you create and enhance your inspiration in writing stuff. You can
-0,12,WPS AI can help you create and enhance your inspiration in writing stuff. You can,LINE_EXTRA,MEDIUM,,,,"[46.150001525878906, 544.7850952148438, 551.822021484375, 558.7850952148438]",WPS AI can help you create and enhance your inspiration in writing stuff. You can 
-0,13,use WPS AI to help you write and understand your Word document.,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,56.961,616.746,559.785,use WPS AI to help you write and understand your Word document.
-0,13,use WPS AI to help you write and understand your Word document.,LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,0.699,419.313,418.614,use WPS AI to help you write and understand your Word document.
-0,14,"WPS AI, fully embedded with ChatGPT",LINE_MISSING,HIGH,,,"[265.20001220703125, 694.322021484375, 467.0738830566406, 708.8179931640625]",,"WPS AI, fully embedded with ChatGPT"
-0,14,"WPS AI, fully embedded with ChatGPT",LINE_EXTRA,MEDIUM,,,,"[265.25, 636.2373657226562, 470.2220153808594, 648.2373657226562]","WPS AI, fully embedded with ChatGPT "
-0,14,"WPS AI, fully embedded with ChatGPT",LINE_EXTRA,MEDIUM,,,,"[265.25, 651.6373901367188, 517.5020141601562, 663.6373901367188]","capabilities, is coming soon. WPS Pro members "
-0,14,"WPS AI, fully embedded with ChatGPT",LINE_EXTRA,MEDIUM,,,,"[265.25, 667.037353515625, 523.176025390625, 679.037353515625]",have the opportunity to secure seats for internal 
-0,14,"WPS AI, fully embedded with ChatGPT",LINE_EXTRA,MEDIUM,,,,"[265.25, 682.4373168945312, 456.362060546875, 694.4373168945312]",testing and enjoy a special discount.
-0,,image,IMAGE_DIFF,MEDIUM,,59.179,"[75.0, 707.280029296875, 107.27999877929688, 743.760009765625]","[75.0, 648.1007690429688, 107.19999694824219, 684.6007690429688]",
-0,,image,IMAGE_DIFF,MEDIUM,,59.189,"[121.68000030517578, 704.6400146484375, 174.72000122070312, 721.0800170898438]","[121.6500015258789, 645.4507446289062, 174.60000610351562, 661.8507690429688]",
-0,,image,IMAGE_DIFF,MEDIUM,,59.149,"[182.75999450683594, 705.0, 206.63999938964844, 720.8400268554688]","[182.6999969482422, 645.8507690429688, 206.5500030517578, 661.6507568359375]",
-0,,image,IMAGE_DIFF,MEDIUM,,59.109,"[123.0, 735.9599609375, 141.83999633789062, 752.1599731445312]","[123.05000305175781, 676.8507080078125, 141.85000610351562, 693.000732421875]",
-0,,image,IMAGE_DIFF,MEDIUM,,59.109,"[150.36000061035156, 740.1599731445312, 163.67999267578125, 752.1599731445312]","[150.39999389648438, 681.0507202148438, 163.6999969482422, 693.000732421875]",
-0,,image,IMAGE_DIFF,MEDIUM,,59.109,"[165.1199951171875, 735.9599609375, 236.27999877929688, 756.5999755859375]","[165.14999389648438, 676.850830078125, 236.29998779296875, 697.4508056640625]",
-0,,drawing,DRAWING_DIFF,MEDIUM,,59.099,"[55.75, 682.5999755859375, 543.9500122070312, 770.2999877929688]","[55.75, 623.500732421875, 543.9500122070312, 711.250732421875]",
-1,0,WPS AI-generated content,LINE_GEOMETRY_DIFF,HIGH,Y_OFFSET,-3.903,32.126,36.029,WPS AI-generated content
-1,0,WPS AI-generated content,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 61.13512420654297, 553.6240844726562, 75.13512420654297]","Just @AI, input a prompt and it will instantly generate text content in a professional "
-1,0,WPS AI-generated content,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 76.13512420654297, 542.340087890625, 90.13512420654297]","format, such as brainstorming, to-do lists, working emails, social media posts, and "
-1,0,WPS AI-generated content,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 91.13512420654297, 249.0540008544922, 105.13512420654297]",more. The possibilities are endless.
-1,1,"Just @AI, input a prompt and it will instantly generate text content in a professional\nformat, such as brainstorming, to-do lists, working emails, social media posts, and\nmore. The possibilities are endless.",LINE_MISSING,HIGH,,,"[36.0, 73.50580596923828, 550.5966186523438, 90.47820281982422]",,"Just @AI, input a prompt and it will instantly generate text content in a professional"
-1,1,"Just @AI, input a prompt and it will instantly generate text content in a professional\nformat, such as brainstorming, to-do lists, working emails, social media posts, and\nmore. The possibilities are endless.",LINE_MISSING,HIGH,,,"[36.0, 92.10580444335938, 539.2606811523438, 109.07820129394531]",,"format, such as brainstorming, to-do lists, working emails, social media posts, and"
-1,1,"Just @AI, input a prompt and it will instantly generate text content in a professional\nformat, such as brainstorming, to-do lists, working emails, social media posts, and\nmore. The possibilities are endless.",LINE_MISSING,HIGH,,,"[36.0, 110.70580291748047, 249.3915557861328, 127.6781997680664]",,more. The possibilities are endless.
-1,1,"Just @AI, input a prompt and it will instantly generate text content in a professional\nformat, such as brainstorming, to-do lists, working emails, social media posts, and\nmore. The possibilities are endless.",LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 364.978759765625, 297.8919982910156, 388.9007568359375]",WPS AI-based content rewriting
-1,1,"Just @AI, input a prompt and it will instantly generate text content in a professional\nformat, such as brainstorming, to-do lists, working emails, social media posts, and\nmore. The possibilities are endless.",LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 390.0851135253906, 525.27392578125, 404.0851135253906]",If you already have your text and content. WPS AI can also help you improve it. 
-1,1,"Just @AI, input a prompt and it will instantly generate text content in a professional\nformat, such as brainstorming, to-do lists, working emails, social media posts, and\nmore. The possibilities are endless.",LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 405.0851135253906, 507.8999938964844, 419.0851135253906]","Whether you need to make it shorter, longer, or change format, I've got you "
-1,1,"Just @AI, input a prompt and it will instantly generate text content in a professional\nformat, such as brainstorming, to-do lists, working emails, social media posts, and\nmore. The possibilities are endless.",LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 420.0851135253906, 88.18000793457031, 434.0851135253906]",covered.
-1,,image,IMAGE_DIFF,MEDIUM,,30.219,"[88.31999969482422, 148.9199981689453, 507.0, 371.1600036621094]","[87.94999694824219, 118.70077514648438, 507.4000244140625, 340.9507751464844]",
-1,,image,IMAGE_DIFF,MEDIUM,,41.979,"[104.5199966430664, 489.47998046875, 490.1999816894531, 708.3599853515625]","[104.8499984741211, 447.50079345703125, 490.5, 666.7008056640625]",
-2,0,For all your document process needs,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-5.307,30.698,36.005,For all your document process needs
-2,0,For all your document process needs,LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,0.503,400.342,399.84,For all your document process needs
-2,1,Restrict Editing,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,7.927,123.806,115.879,Restrict Editing
-2,1,Restrict Editing,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 140.98509216308594, 268.73797607421875, 154.98509216308594]","Sometimes at work, you may need to "
-2,1,Restrict Editing,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 155.98509216308594, 286.0840148925781, 169.98509216308594]",send documents to colleagues but want 
-2,1,Restrict Editing,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 170.98509216308594, 262.9000244140625, 184.98509216308594]",to prevent unauthorized changes by 
-2,1,Restrict Editing,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 185.98509216308594, 78.0300064086914, 199.98509216308594]",others.
-2,1,Restrict Editing,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 200.98509216308594, 283.9420166015625, 214.98509216308594]",Click on Review > Restrict Editing to set 
-2,1,Restrict Editing,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 215.98509216308594, 238.1759796142578, 229.98509216308594]","permissions for editing, reading, "
-2,1,Restrict Editing,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 230.98509216308594, 249.3620147705078, 244.98509216308594]","commenting, and other actions to "
-2,1,Restrict Editing,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 245.98509216308594, 208.85997009277344, 259.985107421875]",enhance document security.
-2,2,"Sometimes at work, you may need to\nsend documents to colleagues but want\nto prevent unauthorized changes by\nothers. \nClick on Review > Restrict Editing to set\npermissions for editing, reading,\ncommenting, and other actions to\nenhance document security.",LINE_MISSING,HIGH,,,"[36.0, 165.30580139160156, 265.2592468261719, 182.27821350097656]",,"Sometimes at work, you may need to"
-2,2,"Sometimes at work, you may need to\nsend documents to colleagues but want\nto prevent unauthorized changes by\nothers. \nClick on Review > Restrict Editing to set\npermissions for editing, reading,\ncommenting, and other actions to\nenhance document security.",LINE_MISSING,HIGH,,,"[36.0, 183.90579223632812, 282.5481872558594, 200.87820434570312]",,send documents to colleagues but want
-2,2,"Sometimes at work, you may need to\nsend documents to colleagues but want\nto prevent unauthorized changes by\nothers. \nClick on Review > Restrict Editing to set\npermissions for editing, reading,\ncommenting, and other actions to\nenhance document security.",LINE_MISSING,HIGH,,,"[36.0, 202.50579833984375, 259.2658386230469, 219.47821044921875]",,to prevent unauthorized changes by
-2,2,"Sometimes at work, you may need to\nsend documents to colleagues but want\nto prevent unauthorized changes by\nothers. \nClick on Review > Restrict Editing to set\npermissions for editing, reading,\ncommenting, and other actions to\nenhance document security.",LINE_MISSING,HIGH,,,"[36.0, 221.1057891845703, 78.04215240478516, 238.0782012939453]",,others. 
-2,2,"Sometimes at work, you may need to\nsend documents to colleagues but want\nto prevent unauthorized changes by\nothers. \nClick on Review > Restrict Editing to set\npermissions for editing, reading,\ncommenting, and other actions to\nenhance document security.",LINE_MISSING,HIGH,,,"[36.0, 239.70579528808594, 280.5084533691406, 256.6781921386719]",,Click on Review > Restrict Editing to set
-2,2,"Sometimes at work, you may need to\nsend documents to colleagues but want\nto prevent unauthorized changes by\nothers. \nClick on Review > Restrict Editing to set\npermissions for editing, reading,\ncommenting, and other actions to\nenhance document security.",LINE_MISSING,HIGH,,,"[36.0, 258.3058166503906, 234.6319580078125, 275.2781982421875]",,"permissions for editing, reading,"
-2,2,"Sometimes at work, you may need to\nsend documents to colleagues but want\nto prevent unauthorized changes by\nothers. \nClick on Review > Restrict Editing to set\npermissions for editing, reading,\ncommenting, and other actions to\nenhance document security.",LINE_MISSING,HIGH,,,"[36.0, 277.0248107910156, 245.8192596435547, 293.9971923828125]",,"commenting, and other actions to"
-2,2,"Sometimes at work, you may need to\nsend documents to colleagues but want\nto prevent unauthorized changes by\nothers. \nClick on Review > Restrict Editing to set\npermissions for editing, reading,\ncommenting, and other actions to\nenhance document security.",LINE_MISSING,HIGH,,,"[36.0, 295.62481689453125, 209.0728759765625, 312.5971984863281]",,enhance document security.
-2,2,"Sometimes at work, you may need to\nsend documents to colleagues but want\nto prevent unauthorized changes by\nothers. \nClick on Review > Restrict Editing to set\npermissions for editing, reading,\ncommenting, and other actions to\nenhance document security.",LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 485.6287841796875, 196.22799682617188, 509.55078125]",Co-Edit with Others
-2,2,"Sometimes at work, you may need to\nsend documents to colleagues but want\nto prevent unauthorized changes by\nothers. \nClick on Review > Restrict Editing to set\npermissions for editing, reading,\ncommenting, and other actions to\nenhance document security.",LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 510.735107421875, 266.343994140625, 524.735107421875]",Share your work with others through 
-2,2,"Sometimes at work, you may need to\nsend documents to colleagues but want\nto prevent unauthorized changes by\nothers. \nClick on Review > Restrict Editing to set\npermissions for editing, reading,\ncommenting, and other actions to\nenhance document security.",LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 525.735107421875, 248.550048828125, 539.735107421875]","links, QR codes, emails, and more. "
-2,2,"Sometimes at work, you may need to\nsend documents to colleagues but want\nto prevent unauthorized changes by\nothers. \nClick on Review > Restrict Editing to set\npermissions for editing, reading,\ncommenting, and other actions to\nenhance document security.",LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 540.735107421875, 268.3459777832031, 554.735107421875]",Everyone can simultaneously edit the 
-2,2,"Sometimes at work, you may need to\nsend documents to colleagues but want\nto prevent unauthorized changes by\nothers. \nClick on Review > Restrict Editing to set\npermissions for editing, reading,\ncommenting, and other actions to\nenhance document security.",LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 555.735107421875, 258.0279846191406, 569.735107421875]","same document, enabling seamless "
-2,2,"Sometimes at work, you may need to\nsend documents to colleagues but want\nto prevent unauthorized changes by\nothers. \nClick on Review > Restrict Editing to set\npermissions for editing, reading,\ncommenting, and other actions to\nenhance document security.",LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 570.735107421875, 120.3740005493164, 584.735107421875]",collaboration.
-2,3,Co-Edit with Others,LINE_MISSING,HIGH,,,"[36.0, 617.2449951171875, 196.27650451660156, 648.2770385742188]",,Co-Edit with Others
-2,3,Co-Edit with Others,LINE_EXTRA,MEDIUM,,,,"[308.3500061035156, 285.3787841796875, 462.9159851074219, 309.30078125]",Format Conversion
-2,3,Co-Edit with Others,LINE_EXTRA,MEDIUM,,,,"[308.3500061035156, 310.485107421875, 527.1139526367188, 324.485107421875]","Easily convert Word to PDF, PDF to "
-2,3,Co-Edit with Others,LINE_EXTRA,MEDIUM,,,,"[308.3500061035156, 325.485107421875, 505.8198547363281, 339.485107421875]","Word, PNG, JPG, TXT, and more."
-2,3,Co-Edit with Others,LINE_EXTRA,MEDIUM,,,,"[308.3500061035156, 340.485107421875, 548.3380126953125, 354.485107421875]",Effortlessly batch convert multiple files.
-2,,image,IMAGE_DIFF,MEDIUM,,14.729,"[322.9200134277344, 122.28001403808594, 578.280029296875, 296.0400085449219]","[321.70001220703125, 107.55079650878906, 579.5, 281.25079345703125]",
-2,,image,IMAGE_DIFF,MEDIUM,,67.669,"[20.15999984741211, 357.1199951171875, 275.760009765625, 529.4400024414062]","[20.100000381469727, 289.45074462890625, 275.8500061035156, 461.750732421875]",
-2,,image,IMAGE_MISSING,MEDIUM,,,"[305.8800048828125, 603.6000366210938, 561.8400268554688, 768.9600219726562]",,
-3,0,Editing and typesetting,LINE_GEOMETRY_DIFF,MEDIUM,Y_OFFSET,1.093,62.498,61.405,Editing and typesetting
-3,1,Find and Replace,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,7.097,119.726,112.629,Find and Replace
-3,1,Find and Replace,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 137.73509216308594, 510.25201416015625, 151.73509216308594]","Use the Find and Replace function to quickly modify text in your documents, "
-3,1,Find and Replace,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 152.73509216308594, 538.8541259765625, 166.73509216308594]",enhancing productivity. You can also search for specific formats to meet complex 
-3,1,Find and Replace,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 167.73509216308594, 120.9120101928711, 181.73509216308594]",requirements.
-3,1,Find and Replace,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 182.73509216308594, 468.7280578613281, 196.73509216308594]","Click on Home > Find and Replace, with the shortcut key being Ctrl+F."
-3,2,"Use the Find and Replace function to quickly modify text in your documents,\nenhancing productivity. You can also search for specific formats to meet complex\nrequirements.\nClick on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_MISSING,HIGH,,,"[36.0, 161.1057891845703, 507.1514587402344, 178.0782012939453]",,"Use the Find and Replace function to quickly modify text in your documents,"
-3,2,"Use the Find and Replace function to quickly modify text in your documents,\nenhancing productivity. You can also search for specific formats to meet complex\nrequirements.\nClick on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_MISSING,HIGH,,,"[36.0, 179.70579528808594, 535.6318969726562, 196.67820739746094]",,enhancing productivity. You can also search for specific formats to meet complex
-3,2,"Use the Find and Replace function to quickly modify text in your documents,\nenhancing productivity. You can also search for specific formats to meet complex\nrequirements.\nClick on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_MISSING,HIGH,,,"[36.0, 198.30580139160156, 120.99044036865234, 215.27821350097656]",,requirements.
-3,2,"Use the Find and Replace function to quickly modify text in your documents,\nenhancing productivity. You can also search for specific formats to meet complex\nrequirements.\nClick on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_MISSING,HIGH,,,"[36.0, 216.90579223632812, 469.3524475097656, 233.87820434570312]",,"Click on Home > Find and Replace, with the shortcut key being Ctrl+F."
-3,2,"Use the Find and Replace function to quickly modify text in your documents,\nenhancing productivity. You can also search for specific formats to meet complex\nrequirements.\nClick on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 424.228759765625, 253.46800231933594, 448.1507568359375]",Efficient Word Typesetting
-3,2,"Use the Find and Replace function to quickly modify text in your documents,\nenhancing productivity. You can also search for specific formats to meet complex\nrequirements.\nClick on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 449.3351135253906, 529.9720458984375, 463.3351135253906]",Using WPS saves time on document layout and leaves more room for creativity. 
-3,2,"Use the Find and Replace function to quickly modify text in your documents,\nenhancing productivity. You can also search for specific formats to meet complex\nrequirements.\nClick on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 464.3351135253906, 543.4740600585938, 478.3351135253906]","Click on Home > Word Typesetting. With just one click, you can quickly adjust the "
-3,2,"Use the Find and Replace function to quickly modify text in your documents,\nenhancing productivity. You can also search for specific formats to meet complex\nrequirements.\nClick on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 479.3351135253906, 495.0340576171875, 493.3351135253906]","document format and bulk delete document content such as blank pages, "
-3,2,"Use the Find and Replace function to quickly modify text in your documents,\nenhancing productivity. You can also search for specific formats to meet complex\nrequirements.\nClick on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 494.3351135253906, 280.988037109375, 508.3351135253906]","separators, text formatting, and objects."
-3,3,Efficient Word Typesetting,LINE_MISSING,HIGH,,,"[36.0, 466.7659912109375, 253.59347534179688, 497.7980041503906]",,Efficient Word Typesetting
-3,3,Efficient Word Typesetting,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 739.6787719726562, 129.64599609375, 763.6007690429688]",Spell Check
-3,3,Efficient Word Typesetting,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 764.7850952148438, 559.6220092773438, 778.7850952148438]",Finish and submit documents faster while ensuring they are free of spelling mistakes 
-3,3,Efficient Word Typesetting,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 779.7850952148438, 186.57200622558594, 793.7850952148438]",and grammatical errors. 
-3,,image,IMAGE_DIFF,MEDIUM,,41.839,"[129.36000061035156, 255.24000549316406, 466.08001708984375, 446.760009765625]","[129.3000030517578, 213.4007568359375, 466.0, 404.9007568359375]",
-3,,image,IMAGE_DIFF,MEDIUM,,80.379,"[145.8000030517578, 602.280029296875, 449.03997802734375, 800.760009765625]","[146.0500030517578, 521.9007568359375, 449.29998779296875, 720.3507690429688]",
-3,,image,IMAGE_EXTRA,MEDIUM,,,,"[33.650001525878906, 169.70077514648438, 289.6000061035156, 335.30078125]",
-4,0,Spell Check,LINE_MISSING,HIGH,,,"[36.0, 56.006004333496094, 129.67080688476562, 87.03800201416016]",,Spell Check
-4,0,Spell Check,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 37.18511199951172, 537.3701782226562, 51.18510818481445]",Click on Review > Spell Check to receive suggestions for corrections. This feature 
-4,0,Spell Check,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 52.18511199951172, 214.25, 66.18511199951172]",supports multiple languages.
-4,1,Finish and submit documents faster while ensuring they are free of spelling mistakes\nand grammatical errors.\nClick on Review > Spell Check to receive suggestions for corrections. This feature\nsupports multiple languages.,LINE_MISSING,HIGH,,,"[36.0, 97.38580322265625, 555.7948608398438, 114.35820007324219]",,Finish and submit documents faster while ensuring they are free of spelling mistakes
-4,1,Finish and submit documents faster while ensuring they are free of spelling mistakes\nand grammatical errors.\nClick on Review > Spell Check to receive suggestions for corrections. This feature\nsupports multiple languages.,LINE_MISSING,HIGH,,,"[36.0, 116.10579681396484, 182.67361450195312, 133.0782012939453]",,and grammatical errors.
-4,1,Finish and submit documents faster while ensuring they are free of spelling mistakes\nand grammatical errors.\nClick on Review > Spell Check to receive suggestions for corrections. This feature\nsupports multiple languages.,LINE_MISSING,HIGH,,,"[36.0, 134.70579528808594, 534.2517700195312, 151.67820739746094]",,Click on Review > Spell Check to receive suggestions for corrections. This feature
-4,1,Finish and submit documents faster while ensuring they are free of spelling mistakes\nand grammatical errors.\nClick on Review > Spell Check to receive suggestions for corrections. This feature\nsupports multiple languages.,LINE_MISSING,HIGH,,,"[36.0, 153.30580139160156, 214.47164916992188, 170.27821350097656]",,supports multiple languages.
-4,1,Finish and submit documents faster while ensuring they are free of spelling mistakes\nand grammatical errors.\nClick on Review > Spell Check to receive suggestions for corrections. This feature\nsupports multiple languages.,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 297.52874755859375, 154.5039825439453, 321.45074462890625]",Track Changes
-4,1,Finish and submit documents faster while ensuring they are free of spelling mistakes\nand grammatical errors.\nClick on Review > Spell Check to receive suggestions for corrections. This feature\nsupports multiple languages.,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 322.6351013183594, 553.9320678710938, 336.6351013183594]",Click on Review > Track Changes to assist the original author in identifying changes 
-4,1,Finish and submit documents faster while ensuring they are free of spelling mistakes\nand grammatical errors.\nClick on Review > Spell Check to receive suggestions for corrections. This feature\nsupports multiple languages.,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 337.6351013183594, 235.92201232910156, 351.6351013183594]",made during document editing. 
-4,1,Finish and submit documents faster while ensuring they are free of spelling mistakes\nand grammatical errors.\nClick on Review > Spell Check to receive suggestions for corrections. This feature\nsupports multiple languages.,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 352.6351013183594, 550.1099853515625, 366.6351013183594]","You can filter changes based on the date range or reviser, allowing you to focus on "
-4,1,Finish and submit documents faster while ensuring they are free of spelling mistakes\nand grammatical errors.\nClick on Review > Spell Check to receive suggestions for corrections. This feature\nsupports multiple languages.,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 367.6351013183594, 441.9219970703125, 381.6351013183594]",viewing revision records from specific individuals or time periods. 
-4,1,Finish and submit documents faster while ensuring they are free of spelling mistakes\nand grammatical errors.\nClick on Review > Spell Check to receive suggestions for corrections. This feature\nsupports multiple languages.,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 382.6351013183594, 558.0659790039062, 396.6351013183594]","Additionally, you can easily switch between the per-revision and post-revision states "
-4,1,Finish and submit documents faster while ensuring they are free of spelling mistakes\nand grammatical errors.\nClick on Review > Spell Check to receive suggestions for corrections. This feature\nsupports multiple languages.,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 397.6351013183594, 395.8719787597656, 411.6351013183594]","with a single click, facilitating easy comparison of changes."
-4,,image,IMAGE_DIFF,MEDIUM,,111.769,"[148.8000030517578, 191.52000427246094, 446.280029296875, 390.0]","[148.9499969482422, 79.75074768066406, 446.4000244140625, 278.20074462890625]",
-4,,image,IMAGE_DIFF,MEDIUM,,169.519,"[120.5999984741211, 594.7200317382812, 474.6000061035156, 793.2000122070312]","[120.69999694824219, 425.20074462890625, 474.6500244140625, 623.6507568359375]",
-5,0,More Popular features,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-5.307,30.698,36.005,More Popular features
-5,1,Table of Contents,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-13.613,111.566,125.179,Table of Contents
-5,1,Table of Contents,LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 150.2850799560547, 550.1861572265625, 164.2850799560547]",The Table of Contents can automatically identify the article chapters 
-5,1,Table of Contents,LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 165.2850799560547, 541.5059204101562, 179.2850799560547]","and title levels, generating the table of contents in just one second."
-5,2,"The Table of Contents can automatically identify the article chapters\nand title levels, generating the table of contents in just one second.",LINE_MISSING,HIGH,,,"[128.39999389648438, 152.94580078125, 546.9154663085938, 169.918212890625]",,The Table of Contents can automatically identify the article chapters
-5,2,"The Table of Contents can automatically identify the article chapters\nand title levels, generating the table of contents in just one second.",LINE_MISSING,HIGH,,,"[128.39999389648438, 171.54579162597656, 542.1927490234375, 188.51820373535156]",,"and title levels, generating the table of contents in just one second."
-5,2,"The Table of Contents can automatically identify the article chapters\nand title levels, generating the table of contents in just one second.",LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 228.228759765625, 221.97801208496094, 252.1507568359375]",Mail Merge
-5,2,"The Table of Contents can automatically identify the article chapters\nand title levels, generating the table of contents in just one second.",LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 253.33506774902344, 548.4219970703125, 267.3350830078125]","It enables you to batch generate and edit multiple documents, such "
-5,2,"The Table of Contents can automatically identify the article chapters\nand title levels, generating the table of contents in just one second.",LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 268.3350830078125, 507.9059753417969, 282.3350830078125]","as emails, invitations, greeting cards, pay slips, and more. Say "
-5,2,"The Table of Contents can automatically identify the article chapters\nand title levels, generating the table of contents in just one second.",LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 283.3350830078125, 378.7419738769531, 297.3350830078125]",goodbye to repetitive document editing.
-5,3,Mail Merge,LINE_MISSING,HIGH,,,"[128.39999389648438, 212.7259979248047, 221.9577178955078, 243.75799560546875]",,Mail Merge
-5,3,Mail Merge,LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 338.7787780761719, 221.63600158691406, 362.7007751464844]",Table Tools
-5,3,Mail Merge,LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 363.8851013183594, 548.0860595703125, 377.8851013183594]",You can create tables directly in Writer without the need to create a 
-5,3,Mail Merge,LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 378.8851013183594, 517.4821166992188, 392.8851013183594]",new document. We provide a comprehensive table toolbox for 
-5,3,Mail Merge,LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 393.8851013183594, 392.783935546875, 407.8851013183594]","beautification, formulas, sorting, and more."
-5,4,"It enables you to batch generate and edit multiple documents, such\nas emails, invitations, greeting cards, pay slips, and more. Say\ngoodbye to repetitive document editing.",LINE_MISSING,HIGH,,,"[128.39999389648438, 254.1057891845703, 545.177490234375, 271.07818603515625]",,"It enables you to batch generate and edit multiple documents, such"
-5,4,"It enables you to batch generate and edit multiple documents, such\nas emails, invitations, greeting cards, pay slips, and more. Say\ngoodbye to repetitive document editing.",LINE_MISSING,HIGH,,,"[128.39999389648438, 272.8258056640625, 504.666015625, 289.7981872558594]",,"as emails, invitations, greeting cards, pay slips, and more. Say"
-5,4,"It enables you to batch generate and edit multiple documents, such\nas emails, invitations, greeting cards, pay slips, and more. Say\ngoodbye to repetitive document editing.",LINE_MISSING,HIGH,,,"[128.39999389648438, 291.4258117675781, 379.111083984375, 308.398193359375]",,goodbye to repetitive document editing.
-5,4,"It enables you to batch generate and edit multiple documents, such\nas emails, invitations, greeting cards, pay slips, and more. Say\ngoodbye to repetitive document editing.",LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 441.8287658691406, 243.09202575683594, 465.7507629394531]",File Collection
-5,4,"It enables you to batch generate and edit multiple documents, such\nas emails, invitations, greeting cards, pay slips, and more. Say\ngoodbye to repetitive document editing.",LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 466.93511962890625, 526.9042358398438, 480.93511962890625]","With WPS File Collection, you can efficiently manage file sharing "
-5,4,"It enables you to batch generate and edit multiple documents, such\nas emails, invitations, greeting cards, pay slips, and more. Say\ngoodbye to repetitive document editing.",LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 481.93511962890625, 549.5281372070312, 495.93511962890625]",among team members. Collected files are automatically aggregated 
-5,4,"It enables you to batch generate and edit multiple documents, such\nas emails, invitations, greeting cards, pay slips, and more. Say\ngoodbye to repetitive document editing.",LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 496.93511962890625, 540.2880249023438, 510.93511962890625]","into a shared folder, allowing you to view, edit, and delete them at "
-5,4,"It enables you to batch generate and edit multiple documents, such\nas emails, invitations, greeting cards, pay slips, and more. Say\ngoodbye to repetitive document editing.",LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 511.93511962890625, 184.57598876953125, 525.9351196289062]",any time.
-5,5,Table Tools,LINE_MISSING,HIGH,,,"[128.39999389648438, 323.3659973144531, 221.5968017578125, 354.39801025390625]",,Table Tools
-5,5,Table Tools,LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 559.8787841796875, 240.89601135253906, 583.80078125]",Merge & Split
-5,5,Table Tools,LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 584.985107421875, 497.11199951171875, 598.985107421875]","WPS Writer supports splitting or merging files, and you can "
-5,5,Table Tools,LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 599.985107421875, 519.568115234375, 613.985107421875]",customize the number of file splits. It provides an easier way to 
-5,5,Table Tools,LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 614.985107421875, 285.3479919433594, 628.985107421875]",manage your documents.
-5,6,"You can create tables directly in Writer without the need to create a\nnew document. We provide a comprehensive table toolbox for\nbeautification, formulas, sorting, and more.",LINE_MISSING,HIGH,,,"[128.39999389648438, 364.7458190917969, 544.8563842773438, 381.71820068359375]",,You can create tables directly in Writer without the need to create a
-5,6,"You can create tables directly in Writer without the need to create a\nnew document. We provide a comprehensive table toolbox for\nbeautification, formulas, sorting, and more.",LINE_MISSING,HIGH,,,"[128.39999389648438, 383.3458251953125, 514.1546020507812, 400.3182067871094]",,new document. We provide a comprehensive table toolbox for
-5,6,"You can create tables directly in Writer without the need to create a\nnew document. We provide a comprehensive table toolbox for\nbeautification, formulas, sorting, and more.",LINE_MISSING,HIGH,,,"[128.39999389648438, 401.94580078125, 393.15283203125, 418.9181823730469]",,"beautification, formulas, sorting, and more."
-5,6,"You can create tables directly in Writer without the need to create a\nnew document. We provide a comprehensive table toolbox for\nbeautification, formulas, sorting, and more.",LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 670.4287719726562, 298.946044921875, 694.3507690429688]",Eye Protection Mode
-5,6,"You can create tables directly in Writer without the need to create a\nnew document. We provide a comprehensive table toolbox for\nbeautification, formulas, sorting, and more.",LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 695.5350952148438, 549.738037109375, 709.5350952148438]","By adjusting the screen's color temperature and brightness, you can "
-5,6,"You can create tables directly in Writer without the need to create a\nnew document. We provide a comprehensive table toolbox for\nbeautification, formulas, sorting, and more.",LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 710.5350952148438, 555.99609375, 724.5350952148438]","reduce blue light radiation, minimize eye fatigue, and ensure optimal "
-5,6,"You can create tables directly in Writer without the need to create a\nnew document. We provide a comprehensive table toolbox for\nbeautification, formulas, sorting, and more.",LINE_EXTRA,MEDIUM,,,,"[128.4499969482422, 725.5350952148438, 309.6939392089844, 739.5350952148438]",vision during work and study.
-5,,image,IMAGE_DIFF,MEDIUM,,1.47,"[55.31999969482422, 130.6800079345703, 97.80000305175781, 173.16000366210938]","[53.849998474121094, 130.80078125, 99.75, 173.30078125]",
-6,0,Free ALL-IN-ONE Office Suite,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-5.067,34.538,39.605,Free ALL-IN-ONE Office Suite
-6,1,Install free WPS Office to enjoy the same benefits on Android & ios!,LINE_GEOMETRY_DIFF,LOW,Y_OFFSET,0.601,91.386,90.785,Install free WPS Office to enjoy the same benefits on Android & ios!
-6,1,Install free WPS Office to enjoy the same benefits on Android & ios!,LINE_GEOMETRY_DIFF,LOW,LINE_WIDTH,0.798,418.11,417.312,Install free WPS Office to enjoy the same benefits on Android & ios!
+page,block_id,block_text,type,severity,metric,delta_pt,baseline_value,candidate_value,line_text,categories,block_role
+0,0,WPS Office®,LINE_GEOMETRY_DIFF,MEDIUM,Y_OFFSET,1.101,37.322,36.221,WPS Office®,4A.1,paired
+0,1,Welcome to WPS Office - Writer,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-13.085,69.122,82.207,Welcome to WPS Office - Writer,4A.1,paired
+0,1,Welcome to WPS Office - Writer,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,14.22,62.064,47.844,Welcome to WPS Office - Writer,4A.1,paired
+0,2,"WPS Office is a lightweight, feature-rich comprehensive office suite with high compatibility. As",LINE_GEOMETRY_DIFF,HIGH,Y_OFFSET,-1.805,143.882,145.687,"WPS Office is a lightweight, feature-rich comprehensive office suite with high compatibility. As",4A.1|4B.1|4C.1,paired
+0,2,"WPS Office is a lightweight, feature-rich comprehensive office suite with high compatibility. As",LINE_GEOMETRY_DIFF,HIGH,LINE_WIDTH,-3.288,497.688,500.976,"WPS Office is a lightweight, feature-rich comprehensive office suite with high compatibility. As",4A.1|4B.1|4C.1,paired
+0,2,"WPS Office is a lightweight, feature-rich comprehensive office suite with high compatibility. As",LINE_GEOMETRY_DIFF,HIGH,LINE_HEIGHT,2.496,14.496,12.0,"WPS Office is a lightweight, feature-rich comprehensive office suite with high compatibility. As",4A.1|4B.1|4C.1,paired
+0,2,"WPS Office is a lightweight, feature-rich comprehensive office suite with high compatibility. As",LINE_GEOMETRY_DIFF,HIGH,TEXT_MISMATCH,0.0,"WPS Office is a lightweight, feature-rich comprehensive office suite with high compatibility. As","WPS Office is a lightweight, feature-rich comprehensive office suite with high compatibility. As ","WPS Office is a lightweight, feature-rich comprehensive office suite with high compatibility. As",4A.1|4B.1|4C.1,paired
+0,3,"a handy and professional office software, WPS Office allows you to edit files in Writer,",LINE_GEOMETRY_DIFF,HIGH,Y_OFFSET,-1.796,159.841,161.637,"a handy and professional office software, WPS Office allows you to edit files in Writer,",4A.1|4B.1|4C.1,paired
+0,3,"a handy and professional office software, WPS Office allows you to edit files in Writer,",LINE_GEOMETRY_DIFF,HIGH,LINE_WIDTH,-3.255,451.271,454.526,"a handy and professional office software, WPS Office allows you to edit files in Writer,",4A.1|4B.1|4C.1,paired
+0,3,"a handy and professional office software, WPS Office allows you to edit files in Writer,",LINE_GEOMETRY_DIFF,HIGH,LINE_HEIGHT,2.496,14.496,12.0,"a handy and professional office software, WPS Office allows you to edit files in Writer,",4A.1|4B.1|4C.1,paired
+0,3,"a handy and professional office software, WPS Office allows you to edit files in Writer,",LINE_GEOMETRY_DIFF,HIGH,TEXT_MISMATCH,0.0,"a handy and professional office software, WPS Office allows you to edit files in Writer,","a handy and professional office software, WPS Office allows you to edit files in Writer, ","a handy and professional office software, WPS Office allows you to edit files in Writer,",4A.1|4B.1|4C.1,paired
+0,4,"Presentation, Spreadsheet, and PDF to improve your work efficiency.",LINE_GEOMETRY_DIFF,HIGH,Y_OFFSET,-1.785,175.802,177.587,"Presentation, Spreadsheet, and PDF to improve your work efficiency.",4A.1,paired
+0,4,"Presentation, Spreadsheet, and PDF to improve your work efficiency.",LINE_GEOMETRY_DIFF,HIGH,LINE_HEIGHT,2.496,14.496,12.0,"Presentation, Spreadsheet, and PDF to improve your work efficiency.",4A.1,paired
+0,5,Switch tabs to find different commands to process your document.,LINE_GEOMETRY_DIFF,HIGH,Y_OFFSET,-4.875,227.762,232.637,Switch tabs to find different commands to process your document.,4A.1,paired
+0,5,Switch tabs to find different commands to process your document.,LINE_GEOMETRY_DIFF,HIGH,LINE_HEIGHT,2.496,14.496,12.0,Switch tabs to find different commands to process your document.,4A.1,paired
+0,6,"Share your documents with
+others.",LINE_GEOMETRY_DIFF,HIGH,Y_OFFSET,-4.915,243.722,248.637,Share your documents with,4A.1|4B.1|4C.1,paired
+0,6,"Share your documents with
+others.",LINE_GEOMETRY_DIFF,HIGH,LINE_WIDTH,-3.145,144.779,147.924,Share your documents with,4A.1|4B.1|4C.1,paired
+0,6,"Share your documents with
+others.",LINE_GEOMETRY_DIFF,HIGH,LINE_HEIGHT,2.496,14.496,12.0,Share your documents with,4A.1|4B.1|4C.1,paired
+0,6,"Share your documents with
+others.",LINE_GEOMETRY_DIFF,HIGH,TEXT_MISMATCH,0.0,Share your documents with,Share your documents with ,Share your documents with,4A.1|4B.1|4C.1,paired
+0,6,"Share your documents with
+others.",LINE_GEOMETRY_DIFF,HIGH,Y_OFFSET,-4.905,259.682,264.587,others.,4A.1|4B.1|4C.1,paired
+0,6,"Share your documents with
+others.",LINE_GEOMETRY_DIFF,HIGH,LINE_HEIGHT,2.496,14.496,12.0,others.,4A.1|4B.1|4C.1,paired
+0,6,"Share your documents with
+others.",LINE_GEOMETRY_DIFF,HIGH,INTERLINE_GAP,-2.486,1.464,3.95,others.,4A.1|4B.1|4C.1,paired
+0,7,"Find all of Writer's
+commands.",LINE_GEOMETRY_DIFF,HIGH,Y_OFFSET,-3.905,304.082,307.987,Find all of Writer's,4A.1|4B.1|4C.1,paired
+0,7,"Find all of Writer's
+commands.",LINE_GEOMETRY_DIFF,HIGH,LINE_WIDTH,-3.194,95.806,99.0,Find all of Writer's,4A.1|4B.1|4C.1,paired
+0,7,"Find all of Writer's
+commands.",LINE_GEOMETRY_DIFF,HIGH,LINE_HEIGHT,2.496,14.496,12.0,Find all of Writer's,4A.1|4B.1|4C.1,paired
+0,7,"Find all of Writer's
+commands.",LINE_GEOMETRY_DIFF,HIGH,TEXT_MISMATCH,0.0,Find all of Writer's,Find all of Writer's ,Find all of Writer's,4A.1|4B.1|4C.1,paired
+0,7,"Find all of Writer's
+commands.",LINE_GEOMETRY_DIFF,HIGH,Y_OFFSET,-3.946,317.641,321.587,commands.,4A.1|4B.1|4C.1,paired
+0,7,"Find all of Writer's
+commands.",LINE_GEOMETRY_DIFF,HIGH,LINE_HEIGHT,2.496,14.496,12.0,commands.,4A.1|4B.1|4C.1,paired
+0,7,"Find all of Writer's
+commands.",LINE_GEOMETRY_DIFF,HIGH,INTERLINE_GAP,-2.537,-0.937,1.6,commands.,4A.1|4B.1|4C.1,paired
+0,8,"Search the Help center for
+answers when you get stuck.",LINE_GEOMETRY_DIFF,HIGH,Y_OFFSET,-3.136,351.601,354.737,Search the Help center for,4A.1|4B.1|4C.1,paired
+0,8,"Search the Help center for
+answers when you get stuck.",LINE_GEOMETRY_DIFF,HIGH,LINE_WIDTH,-3.048,138.444,141.492,Search the Help center for,4A.1|4B.1|4C.1,paired
+0,8,"Search the Help center for
+answers when you get stuck.",LINE_GEOMETRY_DIFF,HIGH,LINE_HEIGHT,2.496,14.496,12.0,Search the Help center for,4A.1|4B.1|4C.1,paired
+0,8,"Search the Help center for
+answers when you get stuck.",LINE_GEOMETRY_DIFF,HIGH,TEXT_MISMATCH,0.0,Search the Help center for,Search the Help center for ,Search the Help center for,4A.1|4B.1|4C.1,paired
+0,8,"Search the Help center for
+answers when you get stuck.",LINE_GEOMETRY_DIFF,HIGH,Y_OFFSET,-3.175,365.162,368.337,answers when you get stuck.,4A.1|4B.1|4C.1,paired
+0,8,"Search the Help center for
+answers when you get stuck.",LINE_GEOMETRY_DIFF,HIGH,LINE_HEIGHT,2.496,14.496,12.0,answers when you get stuck.,4A.1|4B.1|4C.1,paired
+0,8,"Search the Help center for
+answers when you get stuck.",LINE_GEOMETRY_DIFF,HIGH,INTERLINE_GAP,-2.535,-0.935,1.6,answers when you get stuck.,4A.1|4B.1|4C.1,paired
+0,9,"Quickly switch views and
+adjust the scale of the
+page display.",LINE_GEOMETRY_DIFF,HIGH,Y_OFFSET,-2.365,399.122,401.487,Quickly switch views and,4A.1|4B.1|4C.1,paired
+0,9,"Quickly switch views and
+adjust the scale of the
+page display.",LINE_GEOMETRY_DIFF,HIGH,LINE_WIDTH,-3.06,130.656,133.716,Quickly switch views and,4A.1|4B.1|4C.1,paired
+0,9,"Quickly switch views and
+adjust the scale of the
+page display.",LINE_GEOMETRY_DIFF,HIGH,LINE_HEIGHT,2.496,14.496,12.0,Quickly switch views and,4A.1|4B.1|4C.1,paired
+0,9,"Quickly switch views and
+adjust the scale of the
+page display.",LINE_GEOMETRY_DIFF,HIGH,TEXT_MISMATCH,0.0,Quickly switch views and,Quickly switch views and ,Quickly switch views and,4A.1|4B.1|4C.1,paired
+0,9,"Quickly switch views and
+adjust the scale of the
+page display.",LINE_GEOMETRY_DIFF,HIGH,Y_OFFSET,-2.405,412.682,415.087,adjust the scale of the,4A.1|4B.1|4C.1,paired
+0,9,"Quickly switch views and
+adjust the scale of the
+page display.",LINE_GEOMETRY_DIFF,HIGH,LINE_WIDTH,-3.097,116.184,119.28,adjust the scale of the,4A.1|4B.1|4C.1,paired
+0,9,"Quickly switch views and
+adjust the scale of the
+page display.",LINE_GEOMETRY_DIFF,HIGH,LINE_HEIGHT,2.496,14.496,12.0,adjust the scale of the,4A.1|4B.1|4C.1,paired
+0,9,"Quickly switch views and
+adjust the scale of the
+page display.",LINE_GEOMETRY_DIFF,HIGH,INTERLINE_GAP,-2.536,-0.936,1.6,adjust the scale of the,4A.1|4B.1|4C.1,paired
+0,9,"Quickly switch views and
+adjust the scale of the
+page display.",LINE_GEOMETRY_DIFF,HIGH,TEXT_MISMATCH,0.0,adjust the scale of the,adjust the scale of the ,adjust the scale of the,4A.1|4B.1|4C.1,paired
+0,9,"Quickly switch views and
+adjust the scale of the
+page display.",LINE_GEOMETRY_DIFF,HIGH,Y_OFFSET,-2.446,426.241,428.687,page display.,4A.1|4B.1|4C.1,paired
+0,9,"Quickly switch views and
+adjust the scale of the
+page display.",LINE_GEOMETRY_DIFF,HIGH,LINE_HEIGHT,2.496,14.496,12.0,page display.,4A.1|4B.1|4C.1,paired
+0,9,"Quickly switch views and
+adjust the scale of the
+page display.",LINE_GEOMETRY_DIFF,HIGH,INTERLINE_GAP,-2.537,-0.937,1.6,page display.,4A.1|4B.1|4C.1,paired
+0,10,Count the number of words and pages in your document in real time.,LINE_GEOMETRY_DIFF,HIGH,Y_OFFSET,-4.736,501.601,506.337,Count the number of words and pages in your document in real time.,4A.1,paired
+0,10,Count the number of words and pages in your document in real time.,LINE_GEOMETRY_DIFF,HIGH,LINE_HEIGHT,2.496,14.496,12.0,Count the number of words and pages in your document in real time.,4A.1,paired
+0,11,WPS AI+Writer,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-15.138,546.817,561.955,WPS AI+Writer,4A.1,paired
+0,11,WPS AI+Writer,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,9.48,41.376,31.896,WPS AI+Writer,4A.1,paired
+0,12,WPS AI can help you create and enhance your inspiration in writing stuff. You can,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-24.339,598.146,622.485,WPS AI can help you create and enhance your inspiration in writing stuff. You can,4A.1|4B.1|4C.1,paired
+0,12,WPS AI can help you create and enhance your inspiration in writing stuff. You can,LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.693,501.979,505.672,WPS AI can help you create and enhance your inspiration in writing stuff. You can,4A.1|4B.1|4C.1,paired
+0,12,WPS AI can help you create and enhance your inspiration in writing stuff. You can,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,WPS AI can help you create and enhance your inspiration in writing stuff. You can,4A.1|4B.1|4C.1,paired
+0,12,WPS AI can help you create and enhance your inspiration in writing stuff. You can,LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,WPS AI can help you create and enhance your inspiration in writing stuff. You can,WPS AI can help you create and enhance your inspiration in writing stuff. You can ,WPS AI can help you create and enhance your inspiration in writing stuff. You can,4A.1|4B.1|4C.1,paired
+0,13,use WPS AI to help you write and understand your Word document.,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-24.389,616.746,641.135,use WPS AI to help you write and understand your Word document.,4A.1|4B.1,paired
+0,13,use WPS AI to help you write and understand your Word document.,LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,0.699,419.313,418.614,use WPS AI to help you write and understand your Word document.,4A.1|4B.1,paired
+0,13,use WPS AI to help you write and understand your Word document.,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,use WPS AI to help you write and understand your Word document.,4A.1|4B.1,paired
+0,14,"WPS AI, fully embedded with ChatGPT",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-31.965,694.322,726.287,"WPS AI, fully embedded with ChatGPT",4A.1|4B.1|4C.1,paired
+0,14,"WPS AI, fully embedded with ChatGPT",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.098,201.874,204.972,"WPS AI, fully embedded with ChatGPT",4A.1|4B.1|4C.1,paired
+0,14,"WPS AI, fully embedded with ChatGPT",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.496,14.496,12.0,"WPS AI, fully embedded with ChatGPT",4A.1|4B.1|4C.1,paired
+0,14,"WPS AI, fully embedded with ChatGPT",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"WPS AI, fully embedded with ChatGPT","WPS AI, fully embedded with ChatGPT ","WPS AI, fully embedded with ChatGPT",4A.1|4B.1|4C.1,paired
+0,15,"capabilities, is coming soon. WPS Pro members",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-31.986,713.401,745.387,"capabilities, is coming soon. WPS Pro members",4A.1|4B.1|4C.1,paired
+0,15,"capabilities, is coming soon. WPS Pro members",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.207,249.045,252.252,"capabilities, is coming soon. WPS Pro members",4A.1|4B.1|4C.1,paired
+0,15,"capabilities, is coming soon. WPS Pro members",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.496,14.496,12.0,"capabilities, is coming soon. WPS Pro members",4A.1|4B.1|4C.1,paired
+0,15,"capabilities, is coming soon. WPS Pro members",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"capabilities, is coming soon. WPS Pro members","capabilities, is coming soon. WPS Pro members ","capabilities, is coming soon. WPS Pro members",4A.1|4B.1|4C.1,paired
+0,16,have the opportunity to secure seats for internal,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-31.886,732.601,764.487,have the opportunity to secure seats for internal,4A.1|4B.1|4C.1,paired
+0,16,have the opportunity to secure seats for internal,LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.265,254.661,257.926,have the opportunity to secure seats for internal,4A.1|4B.1|4C.1,paired
+0,16,have the opportunity to secure seats for internal,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.496,14.496,12.0,have the opportunity to secure seats for internal,4A.1|4B.1|4C.1,paired
+0,16,have the opportunity to secure seats for internal,LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,have the opportunity to secure seats for internal,have the opportunity to secure seats for internal ,have the opportunity to secure seats for internal,4A.1|4B.1|4C.1,paired
+0,17,testing and enjoy a special discount.,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-31.905,751.682,783.587,testing and enjoy a special discount.,4A.1,paired
+0,17,testing and enjoy a special discount.,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.496,14.496,12.0,testing and enjoy a special discount.,4A.1,paired
+0,,image,IMAGE_DIFF,MEDIUM,,-20.821,"[75.0, 707.280029296875, 107.27999877929688, 743.760009765625]","[75.0, 728.1007690429688, 107.19999694824219, 764.6007690429688]",,4E.1,
+0,,image,IMAGE_DIFF,MEDIUM,,10.509,"[123.0, 735.9599609375, 141.83999633789062, 752.1599731445312]","[121.6500015258789, 725.4507446289062, 174.60000610351562, 741.8507690429688]",,4E.1,
+0,,image,IMAGE_DIFF,MEDIUM,,10.109,"[165.1199951171875, 735.9599609375, 236.27999877929688, 756.5999755859375]","[182.6999969482422, 725.8507690429688, 206.5500030517578, 741.6507568359375]",,4E.1,
+0,,image,IMAGE_DIFF,MEDIUM,,-16.691,"[150.36000061035156, 740.1599731445312, 163.67999267578125, 752.1599731445312]","[165.14999389648438, 756.8507690429688, 236.29998779296875, 777.4507446289062]",,4E.1,
+0,,image,IMAGE_DIFF,MEDIUM,,-56.051,"[182.75999450683594, 705.0, 206.63999938964844, 720.8400268554688]","[150.39999389648438, 761.05078125, 163.6999969482422, 773.0007934570312]",,4E.1,
+0,,image,IMAGE_DIFF,MEDIUM,,-52.211,"[121.68000030517578, 704.6400146484375, 174.72000122070312, 721.0800170898438]","[123.05000305175781, 756.8507690429688, 141.85000610351562, 773.0007934570312]",,4E.1,
+0,,drawing,DRAWING_DIFF,MEDIUM,,-20.901,"[55.75, 682.5999755859375, 543.9500122070312, 770.2999877929688]","[55.75, 703.500732421875, 543.9500122070312, 791.2507934570312]",,4E.1,
+1,0,WPS AI-generated content,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-7.053,32.126,39.179,WPS AI-generated content,4A.1,paired
+1,0,WPS AI-generated content,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,7.11,31.032,23.922,WPS AI-generated content,4A.1,paired
+1,1,"Just @AI, input a prompt and it will instantly generate text content in a professional
+format, such as brainstorming, to-do lists, working emails, social media posts, and
+more. The possibilities are endless.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-5.829,73.506,79.335,"Just @AI, input a prompt and it will instantly generate text content in a professional",4A.1|4B.1|4C.1,paired
+1,1,"Just @AI, input a prompt and it will instantly generate text content in a professional
+format, such as brainstorming, to-do lists, working emails, social media posts, and
+more. The possibilities are endless.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-2.927,514.597,517.524,"Just @AI, input a prompt and it will instantly generate text content in a professional",4A.1|4B.1|4C.1,paired
+1,1,"Just @AI, input a prompt and it will instantly generate text content in a professional
+format, such as brainstorming, to-do lists, working emails, social media posts, and
+more. The possibilities are endless.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"Just @AI, input a prompt and it will instantly generate text content in a professional",4A.1|4B.1|4C.1,paired
+1,1,"Just @AI, input a prompt and it will instantly generate text content in a professional
+format, such as brainstorming, to-do lists, working emails, social media posts, and
+more. The possibilities are endless.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"Just @AI, input a prompt and it will instantly generate text content in a professional","Just @AI, input a prompt and it will instantly generate text content in a professional ","Just @AI, input a prompt and it will instantly generate text content in a professional",4A.1|4B.1|4C.1,paired
+1,1,"Just @AI, input a prompt and it will instantly generate text content in a professional
+format, such as brainstorming, to-do lists, working emails, social media posts, and
+more. The possibilities are endless.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-5.879,92.106,97.985,"format, such as brainstorming, to-do lists, working emails, social media posts, and",4A.1|4B.1|4C.1,paired
+1,1,"Just @AI, input a prompt and it will instantly generate text content in a professional
+format, such as brainstorming, to-do lists, working emails, social media posts, and
+more. The possibilities are endless.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-2.979,503.261,506.24,"format, such as brainstorming, to-do lists, working emails, social media posts, and",4A.1|4B.1|4C.1,paired
+1,1,"Just @AI, input a prompt and it will instantly generate text content in a professional
+format, such as brainstorming, to-do lists, working emails, social media posts, and
+more. The possibilities are endless.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"format, such as brainstorming, to-do lists, working emails, social media posts, and",4A.1|4B.1|4C.1,paired
+1,1,"Just @AI, input a prompt and it will instantly generate text content in a professional
+format, such as brainstorming, to-do lists, working emails, social media posts, and
+more. The possibilities are endless.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,"format, such as brainstorming, to-do lists, working emails, social media posts, and",4A.1|4B.1|4C.1,paired
+1,1,"Just @AI, input a prompt and it will instantly generate text content in a professional
+format, such as brainstorming, to-do lists, working emails, social media posts, and
+more. The possibilities are endless.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"format, such as brainstorming, to-do lists, working emails, social media posts, and","format, such as brainstorming, to-do lists, working emails, social media posts, and ","format, such as brainstorming, to-do lists, working emails, social media posts, and",4A.1|4B.1|4C.1,paired
+1,1,"Just @AI, input a prompt and it will instantly generate text content in a professional
+format, such as brainstorming, to-do lists, working emails, social media posts, and
+more. The possibilities are endless.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-5.929,110.706,116.635,more. The possibilities are endless.,4A.1|4B.1|4C.1,paired
+1,1,"Just @AI, input a prompt and it will instantly generate text content in a professional
+format, such as brainstorming, to-do lists, working emails, social media posts, and
+more. The possibilities are endless.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,more. The possibilities are endless.,4A.1|4B.1|4C.1,paired
+1,1,"Just @AI, input a prompt and it will instantly generate text content in a professional
+format, such as brainstorming, to-do lists, working emails, social media posts, and
+more. The possibilities are endless.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,more. The possibilities are endless.,4A.1|4B.1|4C.1,paired
+1,2,WPS AI-based content rewriting,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-10.293,391.286,401.579,WPS AI-based content rewriting,4A.1,paired
+1,2,WPS AI-based content rewriting,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,7.11,31.032,23.922,WPS AI-based content rewriting,4A.1,paired
+1,3,"If you already have your text and content. WPS AI can also help you improve it.
+Whether you need to make it shorter, longer, or change format, I've got you covered.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-9.07,432.665,441.735,If you already have your text and content. WPS AI can also help you improve it.,4A.1|4B.1|4C.1,paired
+1,3,"If you already have your text and content. WPS AI can also help you improve it.
+Whether you need to make it shorter, longer, or change format, I've got you covered.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.14,486.034,489.174,If you already have your text and content. WPS AI can also help you improve it.,4A.1|4B.1|4C.1,paired
+1,3,"If you already have your text and content. WPS AI can also help you improve it.
+Whether you need to make it shorter, longer, or change format, I've got you covered.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,If you already have your text and content. WPS AI can also help you improve it.,4A.1|4B.1|4C.1,paired
+1,3,"If you already have your text and content. WPS AI can also help you improve it.
+Whether you need to make it shorter, longer, or change format, I've got you covered.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,If you already have your text and content. WPS AI can also help you improve it.,If you already have your text and content. WPS AI can also help you improve it. ,If you already have your text and content. WPS AI can also help you improve it.,4A.1|4B.1|4C.1,paired
+1,3,"If you already have your text and content. WPS AI can also help you improve it.
+Whether you need to make it shorter, longer, or change format, I've got you covered.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-9.12,451.265,460.385,"Whether you need to make it shorter, longer, or change format, I've got you covered.",4A.1|4B.1|4C.1,paired
+1,3,"If you already have your text and content. WPS AI can also help you improve it.
+Whether you need to make it shorter, longer, or change format, I've got you covered.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"Whether you need to make it shorter, longer, or change format, I've got you covered.",4A.1|4B.1|4C.1,paired
+1,3,"If you already have your text and content. WPS AI can also help you improve it.
+Whether you need to make it shorter, longer, or change format, I've got you covered.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,"Whether you need to make it shorter, longer, or change format, I've got you covered.",4A.1|4B.1|4C.1,paired
+1,,image,IMAGE_DIFF,MEDIUM,,,"[88.31999969482422, 148.9199981689453, 507.0, 371.1600036621094]","[87.94999694824219, 149.00076293945312, 507.4000244140625, 371.2507629394531]",,4E.1,
+1,,image,IMAGE_DIFF,MEDIUM,,-3.121,"[104.5199966430664, 489.47998046875, 490.1999816894531, 708.3599853515625]","[104.8499984741211, 492.60076904296875, 490.5, 711.80078125]",,4E.1,
+2,0,For all your document process needs,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-9.507,30.698,40.205,For all your document process needs,4A.1|4B.1,paired
+2,0,For all your document process needs,LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,0.503,400.342,399.84,For all your document process needs,4A.1|4B.1,paired
+2,0,For all your document process needs,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,9.48,41.376,31.896,For all your document process needs,4A.1|4B.1,paired
+2,1,Restrict Editing,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-17.723,123.806,141.529,Restrict Editing,4A.1,paired
+2,1,Restrict Editing,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,7.11,31.032,23.922,Restrict Editing,4A.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-16.379,165.306,181.685,"Sometimes at work, you may need to",4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.379,229.259,232.638,"Sometimes at work, you may need to",4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"Sometimes at work, you may need to",4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"Sometimes at work, you may need to","Sometimes at work, you may need to ","Sometimes at work, you may need to",4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-16.429,183.906,200.335,send documents to colleagues but want,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.436,246.548,249.984,send documents to colleagues but want,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,send documents to colleagues but want,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,send documents to colleagues but want,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,send documents to colleagues but want,send documents to colleagues but want ,send documents to colleagues but want,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-16.479,202.506,218.985,to prevent unauthorized changes by,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.534,223.266,226.8,to prevent unauthorized changes by,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,to prevent unauthorized changes by,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,to prevent unauthorized changes by,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,to prevent unauthorized changes by,to prevent unauthorized changes by ,to prevent unauthorized changes by,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-16.529,221.106,237.635,others. ,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,others. ,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,others. ,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,others. ,others.,others. ,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-16.579,239.706,256.285,Click on Review > Restrict Editing to set,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.334,244.508,247.842,Click on Review > Restrict Editing to set,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,Click on Review > Restrict Editing to set,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,Click on Review > Restrict Editing to set,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,Click on Review > Restrict Editing to set,Click on Review > Restrict Editing to set ,Click on Review > Restrict Editing to set,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-16.629,258.306,274.935,"permissions for editing, reading,",4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.444,198.632,202.076,"permissions for editing, reading,",4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"permissions for editing, reading,",4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,"permissions for editing, reading,",4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"permissions for editing, reading,","permissions for editing, reading, ","permissions for editing, reading,",4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-16.56,277.025,293.585,"commenting, and other actions to",4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.443,209.819,213.262,"commenting, and other actions to",4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"commenting, and other actions to",4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-2.903,1.747,4.65,"commenting, and other actions to",4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"commenting, and other actions to","commenting, and other actions to ","commenting, and other actions to",4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-16.61,295.625,312.235,enhance document security.,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,enhance document security.,4A.1|4B.1|4C.1,paired
+2,2,"Sometimes at work, you may need to
+send documents to colleagues but want
+to prevent unauthorized changes by
+others. 
+Click on Review > Restrict Editing to set
+permissions for editing, reading,
+commenting, and other actions to
+enhance document security.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,enhance document security.,4A.1|4B.1|4C.1,paired
+2,3,Co-Edit with Others,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,33.066,617.245,584.179,Co-Edit with Others,4A.1,paired
+2,3,Co-Edit with Others,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,7.11,31.032,23.922,Co-Edit with Others,4A.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,34.411,658.746,624.335,Share your work with others through,4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.428,226.816,230.244,Share your work with others through,4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,Share your work with others through,4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,Share your work with others through,Share your work with others through ,Share your work with others through,4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,34.361,677.346,642.985,"links, QR codes, emails, and more.",4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.377,209.073,212.45,"links, QR codes, emails, and more.",4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"links, QR codes, emails, and more.",4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,"links, QR codes, emails, and more.",4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"links, QR codes, emails, and more.","links, QR codes, emails, and more. ","links, QR codes, emails, and more.",4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,34.311,695.946,661.635,Everyone can simultaneously edit the,4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.392,228.854,232.246,Everyone can simultaneously edit the,4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,Everyone can simultaneously edit the,4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,Everyone can simultaneously edit the,4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,Everyone can simultaneously edit the,Everyone can simultaneously edit the ,Everyone can simultaneously edit the,4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,34.261,714.546,680.285,"same document, enabling seamless",4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.453,218.475,221.928,"same document, enabling seamless",4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"same document, enabling seamless",4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,"same document, enabling seamless",4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"same document, enabling seamless","same document, enabling seamless ","same document, enabling seamless",4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,34.211,733.146,698.935,collaboration.,4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,collaboration.,4A.1|4B.1|4C.1,paired
+2,4,"Share your work with others through
+links, QR codes, emails, and more.
+Everyone can simultaneously edit the
+same document, enabling seamless
+collaboration.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,collaboration.,4A.1|4B.1|4C.1,paired
+2,5,Format Conversion,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,48.057,373.886,325.829,Format Conversion,4A.1,paired
+2,5,Format Conversion,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,7.11,31.032,23.922,Format Conversion,4A.1,paired
+2,6,"Easily convert Word to PDF, PDF to
+Word, PNG, JPG, TXT, and more. 
+Effortlessly batch convert multiple files.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,49.28,415.265,365.985,"Easily convert Word to PDF, PDF to",4A.1|4B.1|4C.1,paired
+2,6,"Easily convert Word to PDF, PDF to
+Word, PNG, JPG, TXT, and more. 
+Effortlessly batch convert multiple files.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.425,215.339,218.764,"Easily convert Word to PDF, PDF to",4A.1|4B.1|4C.1,paired
+2,6,"Easily convert Word to PDF, PDF to
+Word, PNG, JPG, TXT, and more. 
+Effortlessly batch convert multiple files.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"Easily convert Word to PDF, PDF to",4A.1|4B.1|4C.1,paired
+2,6,"Easily convert Word to PDF, PDF to
+Word, PNG, JPG, TXT, and more. 
+Effortlessly batch convert multiple files.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"Easily convert Word to PDF, PDF to","Easily convert Word to PDF, PDF to ","Easily convert Word to PDF, PDF to",4A.1|4B.1|4C.1,paired
+2,6,"Easily convert Word to PDF, PDF to
+Word, PNG, JPG, TXT, and more. 
+Effortlessly batch convert multiple files.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,49.351,433.986,384.635,"Word, PNG, JPG, TXT, and more. ",4A.1|4B.1|4C.1,paired
+2,6,"Easily convert Word to PDF, PDF to
+Word, PNG, JPG, TXT, and more. 
+Effortlessly batch convert multiple files.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"Word, PNG, JPG, TXT, and more. ",4A.1|4B.1|4C.1,paired
+2,6,"Easily convert Word to PDF, PDF to
+Word, PNG, JPG, TXT, and more. 
+Effortlessly batch convert multiple files.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-2.901,1.749,4.65,"Word, PNG, JPG, TXT, and more. ",4A.1|4B.1|4C.1,paired
+2,6,"Easily convert Word to PDF, PDF to
+Word, PNG, JPG, TXT, and more. 
+Effortlessly batch convert multiple files.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"Word, PNG, JPG, TXT, and more. ","Word, PNG, JPG, TXT, and more.","Word, PNG, JPG, TXT, and more. ",4A.1|4B.1|4C.1,paired
+2,6,"Easily convert Word to PDF, PDF to
+Word, PNG, JPG, TXT, and more. 
+Effortlessly batch convert multiple files.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,49.301,452.586,403.285,Effortlessly batch convert multiple files.,4A.1|4B.1|4C.1,paired
+2,6,"Easily convert Word to PDF, PDF to
+Word, PNG, JPG, TXT, and more. 
+Effortlessly batch convert multiple files.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,Effortlessly batch convert multiple files.,4A.1|4B.1|4C.1,paired
+2,6,"Easily convert Word to PDF, PDF to
+Word, PNG, JPG, TXT, and more. 
+Effortlessly batch convert multiple files.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,Effortlessly batch convert multiple files.,4A.1|4B.1|4C.1,paired
+2,7,Editing and typesetting,LINE_EXTRA,MEDIUM,,,,"[170.75, 735.5547485351562, 424.5019836425781, 767.4507446289062]",Editing and typesetting,4C.1,BLOCK_EXTRA
+2,7,Editing and typesetting,BLOCK_EXTRA,HIGH,,,,"[170.75, 735.5547485351562, 424.5019836425781, 767.4507446289062]",,4C.1,BLOCK_EXTRA
+2,,image,IMAGE_DIFF,MEDIUM,,2.129,"[322.9200134277344, 122.28001403808594, 578.280029296875, 296.0400085449219]","[321.70001220703125, 120.15077209472656, 579.5, 293.85076904296875]",,4E.1,
+2,,image,IMAGE_DIFF,MEDIUM,,-7.581,"[20.15999984741211, 357.1199951171875, 275.760009765625, 529.4400024414062]","[20.100000381469727, 364.70074462890625, 275.8500061035156, 537.000732421875]",,4E.1,
+2,,image,IMAGE_DIFF,MEDIUM,,52.199,"[305.8800048828125, 603.6000366210938, 561.8400268554688, 768.9600219726562]","[305.8999938964844, 551.4007568359375, 561.8499755859375, 717.000732421875]",,4E.1,
+3,0,Editing and typesetting,LINE_MISSING,HIGH,,,"[170.63999938964844, 62.49800109863281, 424.4853210449219, 103.8740005493164]",,Editing and typesetting,4C.1,BLOCK_MISSING
+3,0,Editing and typesetting,BLOCK_MISSING,HIGH,,,"[170.63999938964844, 62.49800109863281, 424.4853210449219, 103.8740005493164]",,,4C.1,BLOCK_MISSING
+3,1,Find and Replace,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,56.597,119.726,63.129,Find and Replace,4A.1,paired
+3,1,Find and Replace,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,7.11,31.032,23.922,Find and Replace,4A.1,paired
+3,2,"Use the Find and Replace function to quickly modify text in your documents,
+enhancing productivity. You can also search for specific formats to meet complex
+requirements.
+Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,57.821,161.106,103.285,"Use the Find and Replace function to quickly modify text in your documents,",4A.1|4B.1|4C.1,paired
+3,2,"Use the Find and Replace function to quickly modify text in your documents,
+enhancing productivity. You can also search for specific formats to meet complex
+requirements.
+Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.001,471.151,474.152,"Use the Find and Replace function to quickly modify text in your documents,",4A.1|4B.1|4C.1,paired
+3,2,"Use the Find and Replace function to quickly modify text in your documents,
+enhancing productivity. You can also search for specific formats to meet complex
+requirements.
+Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"Use the Find and Replace function to quickly modify text in your documents,",4A.1|4B.1|4C.1,paired
+3,2,"Use the Find and Replace function to quickly modify text in your documents,
+enhancing productivity. You can also search for specific formats to meet complex
+requirements.
+Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"Use the Find and Replace function to quickly modify text in your documents,","Use the Find and Replace function to quickly modify text in your documents, ","Use the Find and Replace function to quickly modify text in your documents,",4A.1|4B.1|4C.1,paired
+3,2,"Use the Find and Replace function to quickly modify text in your documents,
+enhancing productivity. You can also search for specific formats to meet complex
+requirements.
+Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,57.771,179.706,121.935,enhancing productivity. You can also search for specific formats to meet complex,4A.1|4B.1|4C.1,paired
+3,2,"Use the Find and Replace function to quickly modify text in your documents,
+enhancing productivity. You can also search for specific formats to meet complex
+requirements.
+Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.122,499.632,502.754,enhancing productivity. You can also search for specific formats to meet complex,4A.1|4B.1|4C.1,paired
+3,2,"Use the Find and Replace function to quickly modify text in your documents,
+enhancing productivity. You can also search for specific formats to meet complex
+requirements.
+Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,enhancing productivity. You can also search for specific formats to meet complex,4A.1|4B.1|4C.1,paired
+3,2,"Use the Find and Replace function to quickly modify text in your documents,
+enhancing productivity. You can also search for specific formats to meet complex
+requirements.
+Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,enhancing productivity. You can also search for specific formats to meet complex,4A.1|4B.1|4C.1,paired
+3,2,"Use the Find and Replace function to quickly modify text in your documents,
+enhancing productivity. You can also search for specific formats to meet complex
+requirements.
+Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,enhancing productivity. You can also search for specific formats to meet complex,enhancing productivity. You can also search for specific formats to meet complex ,enhancing productivity. You can also search for specific formats to meet complex,4A.1|4B.1|4C.1,paired
+3,2,"Use the Find and Replace function to quickly modify text in your documents,
+enhancing productivity. You can also search for specific formats to meet complex
+requirements.
+Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,57.721,198.306,140.585,requirements.,4A.1|4B.1|4C.1,paired
+3,2,"Use the Find and Replace function to quickly modify text in your documents,
+enhancing productivity. You can also search for specific formats to meet complex
+requirements.
+Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,requirements.,4A.1|4B.1|4C.1,paired
+3,2,"Use the Find and Replace function to quickly modify text in your documents,
+enhancing productivity. You can also search for specific formats to meet complex
+requirements.
+Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,requirements.,4A.1|4B.1|4C.1,paired
+3,2,"Use the Find and Replace function to quickly modify text in your documents,
+enhancing productivity. You can also search for specific formats to meet complex
+requirements.
+Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,57.671,216.906,159.235,"Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",4A.1|4B.1|4C.1,paired
+3,2,"Use the Find and Replace function to quickly modify text in your documents,
+enhancing productivity. You can also search for specific formats to meet complex
+requirements.
+Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,0.724,433.352,432.628,"Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",4A.1|4B.1|4C.1,paired
+3,2,"Use the Find and Replace function to quickly modify text in your documents,
+enhancing productivity. You can also search for specific formats to meet complex
+requirements.
+Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",4A.1|4B.1|4C.1,paired
+3,2,"Use the Find and Replace function to quickly modify text in your documents,
+enhancing productivity. You can also search for specific formats to meet complex
+requirements.
+Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,"Click on Home > Find and Replace, with the shortcut key being Ctrl+F.",4A.1|4B.1|4C.1,paired
+3,3,Efficient Word Typesetting,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,56.487,466.766,410.279,Efficient Word Typesetting,4A.1,paired
+3,3,Efficient Word Typesetting,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,7.11,31.032,23.922,Efficient Word Typesetting,4A.1,paired
+3,4,"Using WPS saves time on document layout and leaves more room for creativity.
+Click on Home > Word Typesetting. With just one click, you can quickly adjust the
+document format and bulk delete document content such as blank pages,
+separators, text formatting, and objects.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,57.711,508.146,450.435,Using WPS saves time on document layout and leaves more room for creativity.,4A.1|4B.1|4C.1,paired
+3,4,"Using WPS saves time on document layout and leaves more room for creativity.
+Click on Home > Word Typesetting. With just one click, you can quickly adjust the
+document format and bulk delete document content such as blank pages,
+separators, text formatting, and objects.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.761,490.111,493.872,Using WPS saves time on document layout and leaves more room for creativity.,4A.1|4B.1|4C.1,paired
+3,4,"Using WPS saves time on document layout and leaves more room for creativity.
+Click on Home > Word Typesetting. With just one click, you can quickly adjust the
+document format and bulk delete document content such as blank pages,
+separators, text formatting, and objects.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,Using WPS saves time on document layout and leaves more room for creativity.,4A.1|4B.1|4C.1,paired
+3,4,"Using WPS saves time on document layout and leaves more room for creativity.
+Click on Home > Word Typesetting. With just one click, you can quickly adjust the
+document format and bulk delete document content such as blank pages,
+separators, text formatting, and objects.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,Using WPS saves time on document layout and leaves more room for creativity.,Using WPS saves time on document layout and leaves more room for creativity. ,Using WPS saves time on document layout and leaves more room for creativity.,4A.1|4B.1|4C.1,paired
+3,4,"Using WPS saves time on document layout and leaves more room for creativity.
+Click on Home > Word Typesetting. With just one click, you can quickly adjust the
+document format and bulk delete document content such as blank pages,
+separators, text formatting, and objects.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,57.661,526.746,469.085,"Click on Home > Word Typesetting. With just one click, you can quickly adjust the",4A.1|4B.1|4C.1,paired
+3,4,"Using WPS saves time on document layout and leaves more room for creativity.
+Click on Home > Word Typesetting. With just one click, you can quickly adjust the
+document format and bulk delete document content such as blank pages,
+separators, text formatting, and objects.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-2.88,504.494,507.374,"Click on Home > Word Typesetting. With just one click, you can quickly adjust the",4A.1|4B.1|4C.1,paired
+3,4,"Using WPS saves time on document layout and leaves more room for creativity.
+Click on Home > Word Typesetting. With just one click, you can quickly adjust the
+document format and bulk delete document content such as blank pages,
+separators, text formatting, and objects.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"Click on Home > Word Typesetting. With just one click, you can quickly adjust the",4A.1|4B.1|4C.1,paired
+3,4,"Using WPS saves time on document layout and leaves more room for creativity.
+Click on Home > Word Typesetting. With just one click, you can quickly adjust the
+document format and bulk delete document content such as blank pages,
+separators, text formatting, and objects.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,"Click on Home > Word Typesetting. With just one click, you can quickly adjust the",4A.1|4B.1|4C.1,paired
+3,4,"Using WPS saves time on document layout and leaves more room for creativity.
+Click on Home > Word Typesetting. With just one click, you can quickly adjust the
+document format and bulk delete document content such as blank pages,
+separators, text formatting, and objects.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"Click on Home > Word Typesetting. With just one click, you can quickly adjust the","Click on Home > Word Typesetting. With just one click, you can quickly adjust the ","Click on Home > Word Typesetting. With just one click, you can quickly adjust the",4A.1|4B.1|4C.1,paired
+3,4,"Using WPS saves time on document layout and leaves more room for creativity.
+Click on Home > Word Typesetting. With just one click, you can quickly adjust the
+document format and bulk delete document content such as blank pages,
+separators, text formatting, and objects.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,57.611,545.346,487.735,"document format and bulk delete document content such as blank pages,",4A.1|4B.1|4C.1,paired
+3,4,"Using WPS saves time on document layout and leaves more room for creativity.
+Click on Home > Word Typesetting. With just one click, you can quickly adjust the
+document format and bulk delete document content such as blank pages,
+separators, text formatting, and objects.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.141,455.793,458.934,"document format and bulk delete document content such as blank pages,",4A.1|4B.1|4C.1,paired
+3,4,"Using WPS saves time on document layout and leaves more room for creativity.
+Click on Home > Word Typesetting. With just one click, you can quickly adjust the
+document format and bulk delete document content such as blank pages,
+separators, text formatting, and objects.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"document format and bulk delete document content such as blank pages,",4A.1|4B.1|4C.1,paired
+3,4,"Using WPS saves time on document layout and leaves more room for creativity.
+Click on Home > Word Typesetting. With just one click, you can quickly adjust the
+document format and bulk delete document content such as blank pages,
+separators, text formatting, and objects.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,"document format and bulk delete document content such as blank pages,",4A.1|4B.1|4C.1,paired
+3,4,"Using WPS saves time on document layout and leaves more room for creativity.
+Click on Home > Word Typesetting. With just one click, you can quickly adjust the
+document format and bulk delete document content such as blank pages,
+separators, text formatting, and objects.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"document format and bulk delete document content such as blank pages,","document format and bulk delete document content such as blank pages, ","document format and bulk delete document content such as blank pages,",4A.1|4B.1|4C.1,paired
+3,4,"Using WPS saves time on document layout and leaves more room for creativity.
+Click on Home > Word Typesetting. With just one click, you can quickly adjust the
+document format and bulk delete document content such as blank pages,
+separators, text formatting, and objects.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,57.561,563.946,506.385,"separators, text formatting, and objects.",4A.1|4B.1|4C.1,paired
+3,4,"Using WPS saves time on document layout and leaves more room for creativity.
+Click on Home > Word Typesetting. With just one click, you can quickly adjust the
+document format and bulk delete document content such as blank pages,
+separators, text formatting, and objects.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"separators, text formatting, and objects.",4A.1|4B.1|4C.1,paired
+3,4,"Using WPS saves time on document layout and leaves more room for creativity.
+Click on Home > Word Typesetting. With just one click, you can quickly adjust the
+document format and bulk delete document content such as blank pages,
+separators, text formatting, and objects.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,"separators, text formatting, and objects.",4A.1|4B.1|4C.1,paired
+3,4,Spell Check,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 776.3787841796875, 129.64599609375, 800.30078125]",Spell Check,4C.1,BLOCK_EXTRA
+3,4,Spell Check,BLOCK_EXTRA,HIGH,,,,"[36.099998474121094, 776.3787841796875, 129.64599609375, 800.30078125]",,4C.1,BLOCK_EXTRA
+3,,image,IMAGE_DIFF,MEDIUM,,63.529,"[145.8000030517578, 602.280029296875, 449.03997802734375, 800.760009765625]","[146.0500030517578, 538.750732421875, 449.29998779296875, 737.2007446289062]",,4E.1,
+3,,image,IMAGE_DIFF,MEDIUM,,63.639,"[129.36000061035156, 255.24000549316406, 466.08001708984375, 446.760009765625]","[129.3000030517578, 191.60076904296875, 466.0, 383.10076904296875]",,4E.1,
+4,0,Spell Check,LINE_MISSING,HIGH,,,"[36.0, 56.006004333496094, 129.67080688476562, 87.03800201416016]",,Spell Check,4C.1,paired
+4,0,Spell Check,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 40.23509979248047, 559.6220092773438, 54.2350959777832]",Finish and submit documents faster while ensuring they are free of spelling mistakes ,4C.1,paired
+4,0,Spell Check,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 58.88512420654297, 186.57200622558594, 72.88512420654297]",and grammatical errors. ,4C.1,paired
+4,0,Spell Check,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 77.53508758544922, 537.3701782226562, 91.53508758544922]",Click on Review > Spell Check to receive suggestions for corrections. This feature ,4C.1,paired
+4,0,Spell Check,LINE_EXTRA,MEDIUM,,,,"[36.099998474121094, 96.18511199951172, 214.25, 110.18511199951172]",supports multiple languages.,4C.1,paired
+4,1,"Finish and submit documents faster while ensuring they are free of spelling mistakes
+and grammatical errors.
+Click on Review > Spell Check to receive suggestions for corrections. This feature
+supports multiple languages.",LINE_MISSING,HIGH,,,"[36.0, 97.38580322265625, 555.7948608398438, 114.35820007324219]",,Finish and submit documents faster while ensuring they are free of spelling mistakes,4C.1,BLOCK_MISSING
+4,1,"Finish and submit documents faster while ensuring they are free of spelling mistakes
+and grammatical errors.
+Click on Review > Spell Check to receive suggestions for corrections. This feature
+supports multiple languages.",LINE_MISSING,HIGH,,,"[36.0, 116.10579681396484, 182.67361450195312, 133.0782012939453]",,and grammatical errors.,4C.1,BLOCK_MISSING
+4,1,"Finish and submit documents faster while ensuring they are free of spelling mistakes
+and grammatical errors.
+Click on Review > Spell Check to receive suggestions for corrections. This feature
+supports multiple languages.",LINE_MISSING,HIGH,,,"[36.0, 134.70579528808594, 534.2517700195312, 151.67820739746094]",,Click on Review > Spell Check to receive suggestions for corrections. This feature,4C.1,BLOCK_MISSING
+4,1,"Finish and submit documents faster while ensuring they are free of spelling mistakes
+and grammatical errors.
+Click on Review > Spell Check to receive suggestions for corrections. This feature
+supports multiple languages.",LINE_MISSING,HIGH,,,"[36.0, 153.30580139160156, 214.47164916992188, 170.27821350097656]",,supports multiple languages.,4C.1,BLOCK_MISSING
+4,1,"Finish and submit documents faster while ensuring they are free of spelling mistakes
+and grammatical errors.
+Click on Review > Spell Check to receive suggestions for corrections. This feature
+supports multiple languages.",BLOCK_MISSING,HIGH,,,"[36.0, 97.38580322265625, 555.7948608398438, 170.27821350097656]",,,4C.1,BLOCK_MISSING
+4,2,Track Changes,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,55.827,422.006,366.179,Track Changes,4A.1,paired
+4,2,Track Changes,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,7.11,31.032,23.922,Track Changes,4A.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,57.051,463.386,406.335,Click on Review > Track Changes to assist the original author in identifying changes,4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-2.958,514.874,517.832,Click on Review > Track Changes to assist the original author in identifying changes,4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,Click on Review > Track Changes to assist the original author in identifying changes,4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,Click on Review > Track Changes to assist the original author in identifying changes,Click on Review > Track Changes to assist the original author in identifying changes ,Click on Review > Track Changes to assist the original author in identifying changes,4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,57.121,482.106,424.985,made during document editing.,4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.83,195.992,199.822,made during document editing.,4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,made during document editing.,4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-2.902,1.748,4.65,made during document editing.,4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,made during document editing.,made during document editing. ,made during document editing.,4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,57.071,500.706,443.635,"You can filter changes based on the date range or reviser, allowing you to focus on",4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-2.912,511.098,514.01,"You can filter changes based on the date range or reviser, allowing you to focus on",4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"You can filter changes based on the date range or reviser, allowing you to focus on",4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,"You can filter changes based on the date range or reviser, allowing you to focus on",4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"You can filter changes based on the date range or reviser, allowing you to focus on","You can filter changes based on the date range or reviser, allowing you to focus on ","You can filter changes based on the date range or reviser, allowing you to focus on",4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,57.021,519.306,462.285,viewing revision records from specific individuals or time periods.,4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.789,402.033,405.822,viewing revision records from specific individuals or time periods.,4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,viewing revision records from specific individuals or time periods.,4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,viewing revision records from specific individuals or time periods.,4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,viewing revision records from specific individuals or time periods.,viewing revision records from specific individuals or time periods. ,viewing revision records from specific individuals or time periods.,4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,56.971,537.906,480.935,"Additionally, you can easily switch between the per-revision and post-revision states",4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.49,518.476,521.966,"Additionally, you can easily switch between the per-revision and post-revision states",4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"Additionally, you can easily switch between the per-revision and post-revision states",4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,"Additionally, you can easily switch between the per-revision and post-revision states",4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"Additionally, you can easily switch between the per-revision and post-revision states","Additionally, you can easily switch between the per-revision and post-revision states ","Additionally, you can easily switch between the per-revision and post-revision states",4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,56.921,556.506,499.585,"with a single click, facilitating easy comparison of changes.",4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,0.62,360.392,359.772,"with a single click, facilitating easy comparison of changes.",4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"with a single click, facilitating easy comparison of changes.",4A.1|4B.1|4C.1,paired
+4,3,"Click on Review > Track Changes to assist the original author in identifying changes
+made during document editing.
+You can filter changes based on the date range or reviser, allowing you to focus on
+viewing revision records from specific individuals or time periods.
+Additionally, you can easily switch between the per-revision and post-revision states
+with a single click, facilitating easy comparison of changes.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,"with a single click, facilitating easy comparison of changes.",4A.1|4B.1|4C.1,paired
+4,,image,IMAGE_DIFF,MEDIUM,,62.769,"[120.5999984741211, 594.7200317382812, 474.6000061035156, 793.2000122070312]","[120.69999694824219, 531.9507446289062, 474.6500244140625, 730.4007568359375]",,4E.1,
+4,,image,IMAGE_DIFF,MEDIUM,,62.969,"[148.8000030517578, 191.52000427246094, 446.280029296875, 390.0]","[148.9499969482422, 128.55079650878906, 446.4000244140625, 327.00079345703125]",,4E.1,
+5,0,More Popular features,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-9.507,30.698,40.205,More Popular features,4A.1,paired
+5,0,More Popular features,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,9.48,41.376,31.896,More Popular features,4A.1,paired
+5,1,Table of Contents,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-9.713,111.566,121.279,Table of Contents,4A.1,paired
+5,1,Table of Contents,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,7.11,31.032,23.922,Table of Contents,4A.1,paired
+5,2,"The Table of Contents can automatically identify the article chapters
+and title levels, generating the table of contents in just one second.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-8.489,152.946,161.435,The Table of Contents can automatically identify the article chapters,4A.1|4B.1|4C.1,paired
+5,2,"The Table of Contents can automatically identify the article chapters
+and title levels, generating the table of contents in just one second.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.221,418.515,421.736,The Table of Contents can automatically identify the article chapters,4A.1|4B.1|4C.1,paired
+5,2,"The Table of Contents can automatically identify the article chapters
+and title levels, generating the table of contents in just one second.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,The Table of Contents can automatically identify the article chapters,4A.1|4B.1|4C.1,paired
+5,2,"The Table of Contents can automatically identify the article chapters
+and title levels, generating the table of contents in just one second.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,The Table of Contents can automatically identify the article chapters,The Table of Contents can automatically identify the article chapters ,The Table of Contents can automatically identify the article chapters,4A.1|4B.1|4C.1,paired
+5,2,"The Table of Contents can automatically identify the article chapters
+and title levels, generating the table of contents in just one second.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-8.539,171.546,180.085,"and title levels, generating the table of contents in just one second.",4A.1|4B.1|4C.1,paired
+5,2,"The Table of Contents can automatically identify the article chapters
+and title levels, generating the table of contents in just one second.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,0.737,413.793,413.056,"and title levels, generating the table of contents in just one second.",4A.1|4B.1|4C.1,paired
+5,2,"The Table of Contents can automatically identify the article chapters
+and title levels, generating the table of contents in just one second.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"and title levels, generating the table of contents in just one second.",4A.1|4B.1|4C.1,paired
+5,2,"The Table of Contents can automatically identify the article chapters
+and title levels, generating the table of contents in just one second.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,"and title levels, generating the table of contents in just one second.",4A.1|4B.1|4C.1,paired
+5,3,Mail Merge,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-9.803,212.726,222.529,Mail Merge,4A.1,paired
+5,3,Mail Merge,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,7.11,31.032,23.922,Mail Merge,4A.1,paired
+5,4,"It enables you to batch generate and edit multiple documents, such
+as emails, invitations, greeting cards, pay slips, and more. Say
+goodbye to repetitive document editing.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-8.579,254.106,262.685,"It enables you to batch generate and edit multiple documents, such",4A.1|4B.1|4C.1,paired
+5,4,"It enables you to batch generate and edit multiple documents, such
+as emails, invitations, greeting cards, pay slips, and more. Say
+goodbye to repetitive document editing.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.195,416.777,419.972,"It enables you to batch generate and edit multiple documents, such",4A.1|4B.1|4C.1,paired
+5,4,"It enables you to batch generate and edit multiple documents, such
+as emails, invitations, greeting cards, pay slips, and more. Say
+goodbye to repetitive document editing.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"It enables you to batch generate and edit multiple documents, such",4A.1|4B.1|4C.1,paired
+5,4,"It enables you to batch generate and edit multiple documents, such
+as emails, invitations, greeting cards, pay slips, and more. Say
+goodbye to repetitive document editing.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"It enables you to batch generate and edit multiple documents, such","It enables you to batch generate and edit multiple documents, such ","It enables you to batch generate and edit multiple documents, such",4A.1|4B.1|4C.1,paired
+5,4,"It enables you to batch generate and edit multiple documents, such
+as emails, invitations, greeting cards, pay slips, and more. Say
+goodbye to repetitive document editing.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-8.509,272.826,281.335,"as emails, invitations, greeting cards, pay slips, and more. Say",4A.1|4B.1|4C.1,paired
+5,4,"It enables you to batch generate and edit multiple documents, such
+as emails, invitations, greeting cards, pay slips, and more. Say
+goodbye to repetitive document editing.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.19,376.266,379.456,"as emails, invitations, greeting cards, pay slips, and more. Say",4A.1|4B.1|4C.1,paired
+5,4,"It enables you to batch generate and edit multiple documents, such
+as emails, invitations, greeting cards, pay slips, and more. Say
+goodbye to repetitive document editing.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"as emails, invitations, greeting cards, pay slips, and more. Say",4A.1|4B.1|4C.1,paired
+5,4,"It enables you to batch generate and edit multiple documents, such
+as emails, invitations, greeting cards, pay slips, and more. Say
+goodbye to repetitive document editing.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-2.902,1.748,4.65,"as emails, invitations, greeting cards, pay slips, and more. Say",4A.1|4B.1|4C.1,paired
+5,4,"It enables you to batch generate and edit multiple documents, such
+as emails, invitations, greeting cards, pay slips, and more. Say
+goodbye to repetitive document editing.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"as emails, invitations, greeting cards, pay slips, and more. Say","as emails, invitations, greeting cards, pay slips, and more. Say ","as emails, invitations, greeting cards, pay slips, and more. Say",4A.1|4B.1|4C.1,paired
+5,4,"It enables you to batch generate and edit multiple documents, such
+as emails, invitations, greeting cards, pay slips, and more. Say
+goodbye to repetitive document editing.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-8.559,291.426,299.985,goodbye to repetitive document editing.,4A.1|4B.1|4C.1,paired
+5,4,"It enables you to batch generate and edit multiple documents, such
+as emails, invitations, greeting cards, pay slips, and more. Say
+goodbye to repetitive document editing.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,goodbye to repetitive document editing.,4A.1|4B.1|4C.1,paired
+5,4,"It enables you to batch generate and edit multiple documents, such
+as emails, invitations, greeting cards, pay slips, and more. Say
+goodbye to repetitive document editing.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,goodbye to repetitive document editing.,4A.1|4B.1|4C.1,paired
+5,5,Table Tools,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-9.713,323.366,333.079,Table Tools,4A.1,paired
+5,5,Table Tools,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,7.11,31.032,23.922,Table Tools,4A.1,paired
+5,6,"You can create tables directly in Writer without the need to create a
+new document. We provide a comprehensive table toolbox for
+beautification, formulas, sorting, and more.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-8.489,364.746,373.235,You can create tables directly in Writer without the need to create a,4A.1|4B.1|4C.1,paired
+5,6,"You can create tables directly in Writer without the need to create a
+new document. We provide a comprehensive table toolbox for
+beautification, formulas, sorting, and more.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.18,416.456,419.636,You can create tables directly in Writer without the need to create a,4A.1|4B.1|4C.1,paired
+5,6,"You can create tables directly in Writer without the need to create a
+new document. We provide a comprehensive table toolbox for
+beautification, formulas, sorting, and more.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,You can create tables directly in Writer without the need to create a,4A.1|4B.1|4C.1,paired
+5,6,"You can create tables directly in Writer without the need to create a
+new document. We provide a comprehensive table toolbox for
+beautification, formulas, sorting, and more.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,You can create tables directly in Writer without the need to create a,You can create tables directly in Writer without the need to create a ,You can create tables directly in Writer without the need to create a,4A.1|4B.1|4C.1,paired
+5,6,"You can create tables directly in Writer without the need to create a
+new document. We provide a comprehensive table toolbox for
+beautification, formulas, sorting, and more.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-8.539,383.346,391.885,new document. We provide a comprehensive table toolbox for,4A.1|4B.1|4C.1,paired
+5,6,"You can create tables directly in Writer without the need to create a
+new document. We provide a comprehensive table toolbox for
+beautification, formulas, sorting, and more.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.278,385.755,389.032,new document. We provide a comprehensive table toolbox for,4A.1|4B.1|4C.1,paired
+5,6,"You can create tables directly in Writer without the need to create a
+new document. We provide a comprehensive table toolbox for
+beautification, formulas, sorting, and more.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,new document. We provide a comprehensive table toolbox for,4A.1|4B.1|4C.1,paired
+5,6,"You can create tables directly in Writer without the need to create a
+new document. We provide a comprehensive table toolbox for
+beautification, formulas, sorting, and more.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,new document. We provide a comprehensive table toolbox for,4A.1|4B.1|4C.1,paired
+5,6,"You can create tables directly in Writer without the need to create a
+new document. We provide a comprehensive table toolbox for
+beautification, formulas, sorting, and more.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,new document. We provide a comprehensive table toolbox for,new document. We provide a comprehensive table toolbox for ,new document. We provide a comprehensive table toolbox for,4A.1|4B.1|4C.1,paired
+5,6,"You can create tables directly in Writer without the need to create a
+new document. We provide a comprehensive table toolbox for
+beautification, formulas, sorting, and more.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-8.589,401.946,410.535,"beautification, formulas, sorting, and more.",4A.1|4B.1|4C.1,paired
+5,6,"You can create tables directly in Writer without the need to create a
+new document. We provide a comprehensive table toolbox for
+beautification, formulas, sorting, and more.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"beautification, formulas, sorting, and more.",4A.1|4B.1|4C.1,paired
+5,6,"You can create tables directly in Writer without the need to create a
+new document. We provide a comprehensive table toolbox for
+beautification, formulas, sorting, and more.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,"beautification, formulas, sorting, and more.",4A.1|4B.1|4C.1,paired
+5,7,File Collection,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-11.353,424.526,435.879,File Collection,4A.1,paired
+5,7,File Collection,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,7.11,31.032,23.922,File Collection,4A.1,paired
+5,8,"With WPS File Collection, you can efficiently manage file sharing
+among team members. Collected files are automatically aggregated
+into a shared folder, allowing you to view, edit, and delete them at
+any time.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-10.129,465.906,476.035,"With WPS File Collection, you can efficiently manage file sharing",4A.1|4B.1|4C.1,paired
+5,8,"With WPS File Collection, you can efficiently manage file sharing
+among team members. Collected files are automatically aggregated
+into a shared folder, allowing you to view, edit, and delete them at
+any time.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.195,395.259,398.454,"With WPS File Collection, you can efficiently manage file sharing",4A.1|4B.1|4C.1,paired
+5,8,"With WPS File Collection, you can efficiently manage file sharing
+among team members. Collected files are automatically aggregated
+into a shared folder, allowing you to view, edit, and delete them at
+any time.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"With WPS File Collection, you can efficiently manage file sharing",4A.1|4B.1|4C.1,paired
+5,8,"With WPS File Collection, you can efficiently manage file sharing
+among team members. Collected files are automatically aggregated
+into a shared folder, allowing you to view, edit, and delete them at
+any time.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"With WPS File Collection, you can efficiently manage file sharing","With WPS File Collection, you can efficiently manage file sharing ","With WPS File Collection, you can efficiently manage file sharing",4A.1|4B.1|4C.1,paired
+5,8,"With WPS File Collection, you can efficiently manage file sharing
+among team members. Collected files are automatically aggregated
+into a shared folder, allowing you to view, edit, and delete them at
+any time.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-10.06,484.625,494.685,among team members. Collected files are automatically aggregated,4A.1|4B.1|4C.1,paired
+5,8,"With WPS File Collection, you can efficiently manage file sharing
+among team members. Collected files are automatically aggregated
+into a shared folder, allowing you to view, edit, and delete them at
+any time.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.26,417.818,421.078,among team members. Collected files are automatically aggregated,4A.1|4B.1|4C.1,paired
+5,8,"With WPS File Collection, you can efficiently manage file sharing
+among team members. Collected files are automatically aggregated
+into a shared folder, allowing you to view, edit, and delete them at
+any time.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,among team members. Collected files are automatically aggregated,4A.1|4B.1|4C.1,paired
+5,8,"With WPS File Collection, you can efficiently manage file sharing
+among team members. Collected files are automatically aggregated
+into a shared folder, allowing you to view, edit, and delete them at
+any time.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-2.903,1.747,4.65,among team members. Collected files are automatically aggregated,4A.1|4B.1|4C.1,paired
+5,8,"With WPS File Collection, you can efficiently manage file sharing
+among team members. Collected files are automatically aggregated
+into a shared folder, allowing you to view, edit, and delete them at
+any time.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,among team members. Collected files are automatically aggregated,among team members. Collected files are automatically aggregated ,among team members. Collected files are automatically aggregated,4A.1|4B.1|4C.1,paired
+5,8,"With WPS File Collection, you can efficiently manage file sharing
+among team members. Collected files are automatically aggregated
+into a shared folder, allowing you to view, edit, and delete them at
+any time.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-10.11,503.225,513.335,"into a shared folder, allowing you to view, edit, and delete them at",4A.1|4B.1|4C.1,paired
+5,8,"With WPS File Collection, you can efficiently manage file sharing
+among team members. Collected files are automatically aggregated
+into a shared folder, allowing you to view, edit, and delete them at
+any time.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.049,408.789,411.838,"into a shared folder, allowing you to view, edit, and delete them at",4A.1|4B.1|4C.1,paired
+5,8,"With WPS File Collection, you can efficiently manage file sharing
+among team members. Collected files are automatically aggregated
+into a shared folder, allowing you to view, edit, and delete them at
+any time.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"into a shared folder, allowing you to view, edit, and delete them at",4A.1|4B.1|4C.1,paired
+5,8,"With WPS File Collection, you can efficiently manage file sharing
+among team members. Collected files are automatically aggregated
+into a shared folder, allowing you to view, edit, and delete them at
+any time.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,"into a shared folder, allowing you to view, edit, and delete them at",4A.1|4B.1|4C.1,paired
+5,8,"With WPS File Collection, you can efficiently manage file sharing
+among team members. Collected files are automatically aggregated
+into a shared folder, allowing you to view, edit, and delete them at
+any time.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"into a shared folder, allowing you to view, edit, and delete them at","into a shared folder, allowing you to view, edit, and delete them at ","into a shared folder, allowing you to view, edit, and delete them at",4A.1|4B.1|4C.1,paired
+5,8,"With WPS File Collection, you can efficiently manage file sharing
+among team members. Collected files are automatically aggregated
+into a shared folder, allowing you to view, edit, and delete them at
+any time.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-10.159,521.826,531.985,any time.,4A.1|4B.1|4C.1,paired
+5,8,"With WPS File Collection, you can efficiently manage file sharing
+among team members. Collected files are automatically aggregated
+into a shared folder, allowing you to view, edit, and delete them at
+any time.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,any time.,4A.1|4B.1|4C.1,paired
+5,8,"With WPS File Collection, you can efficiently manage file sharing
+among team members. Collected files are automatically aggregated
+into a shared folder, allowing you to view, edit, and delete them at
+any time.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.021,1.629,4.65,any time.,4A.1|4B.1|4C.1,paired
+5,9,Merge & Split,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-12.924,544.405,557.329,Merge & Split,4A.1,paired
+5,9,Merge & Split,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,7.11,31.032,23.922,Merge & Split,4A.1,paired
+5,10,"WPS Writer supports splitting or merging files, and you can
+customize the number of file splits. It provides an easier way to
+manage your documents.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-11.699,585.786,597.485,"WPS Writer supports splitting or merging files, and you can",4A.1|4B.1|4C.1,paired
+5,10,"WPS Writer supports splitting or merging files, and you can
+customize the number of file splits. It provides an easier way to
+manage your documents.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.125,365.537,368.662,"WPS Writer supports splitting or merging files, and you can",4A.1|4B.1|4C.1,paired
+5,10,"WPS Writer supports splitting or merging files, and you can
+customize the number of file splits. It provides an easier way to
+manage your documents.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"WPS Writer supports splitting or merging files, and you can",4A.1|4B.1|4C.1,paired
+5,10,"WPS Writer supports splitting or merging files, and you can
+customize the number of file splits. It provides an easier way to
+manage your documents.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"WPS Writer supports splitting or merging files, and you can","WPS Writer supports splitting or merging files, and you can ","WPS Writer supports splitting or merging files, and you can",4A.1|4B.1|4C.1,paired
+5,10,"WPS Writer supports splitting or merging files, and you can
+customize the number of file splits. It provides an easier way to
+manage your documents.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-11.629,604.506,616.135,customize the number of file splits. It provides an easier way to,4A.1|4B.1|4C.1,paired
+5,10,"WPS Writer supports splitting or merging files, and you can
+customize the number of file splits. It provides an easier way to
+manage your documents.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.099,388.019,391.118,customize the number of file splits. It provides an easier way to,4A.1|4B.1|4C.1,paired
+5,10,"WPS Writer supports splitting or merging files, and you can
+customize the number of file splits. It provides an easier way to
+manage your documents.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,customize the number of file splits. It provides an easier way to,4A.1|4B.1|4C.1,paired
+5,10,"WPS Writer supports splitting or merging files, and you can
+customize the number of file splits. It provides an easier way to
+manage your documents.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-2.902,1.748,4.65,customize the number of file splits. It provides an easier way to,4A.1|4B.1|4C.1,paired
+5,10,"WPS Writer supports splitting or merging files, and you can
+customize the number of file splits. It provides an easier way to
+manage your documents.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,customize the number of file splits. It provides an easier way to,customize the number of file splits. It provides an easier way to ,customize the number of file splits. It provides an easier way to,4A.1|4B.1|4C.1,paired
+5,10,"WPS Writer supports splitting or merging files, and you can
+customize the number of file splits. It provides an easier way to
+manage your documents.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-11.679,623.106,634.785,manage your documents.,4A.1|4B.1|4C.1,paired
+5,10,"WPS Writer supports splitting or merging files, and you can
+customize the number of file splits. It provides an easier way to
+manage your documents.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,manage your documents.,4A.1|4B.1|4C.1,paired
+5,10,"WPS Writer supports splitting or merging files, and you can
+customize the number of file splits. It provides an easier way to
+manage your documents.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,manage your documents.,4A.1|4B.1|4C.1,paired
+5,11,Eye Protection Mode,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-12.953,654.926,667.879,Eye Protection Mode,4A.1,paired
+5,11,Eye Protection Mode,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,7.11,31.032,23.922,Eye Protection Mode,4A.1,paired
+5,12,"By adjusting the screen's color temperature and brightness, you can
+reduce blue light radiation, minimize eye fatigue, and ensure optimal
+vision during work and study.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-11.729,696.306,708.035,"By adjusting the screen's color temperature and brightness, you can",4A.1|4B.1|4C.1,paired
+5,12,"By adjusting the screen's color temperature and brightness, you can
+reduce blue light radiation, minimize eye fatigue, and ensure optimal
+vision during work and study.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.19,418.098,421.288,"By adjusting the screen's color temperature and brightness, you can",4A.1|4B.1|4C.1,paired
+5,12,"By adjusting the screen's color temperature and brightness, you can
+reduce blue light radiation, minimize eye fatigue, and ensure optimal
+vision during work and study.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"By adjusting the screen's color temperature and brightness, you can",4A.1|4B.1|4C.1,paired
+5,12,"By adjusting the screen's color temperature and brightness, you can
+reduce blue light radiation, minimize eye fatigue, and ensure optimal
+vision during work and study.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"By adjusting the screen's color temperature and brightness, you can","By adjusting the screen's color temperature and brightness, you can ","By adjusting the screen's color temperature and brightness, you can",4A.1|4B.1|4C.1,paired
+5,12,"By adjusting the screen's color temperature and brightness, you can
+reduce blue light radiation, minimize eye fatigue, and ensure optimal
+vision during work and study.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-11.66,715.025,726.685,"reduce blue light radiation, minimize eye fatigue, and ensure optimal",4A.1|4B.1|4C.1,paired
+5,12,"By adjusting the screen's color temperature and brightness, you can
+reduce blue light radiation, minimize eye fatigue, and ensure optimal
+vision during work and study.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_WIDTH,-3.189,424.357,427.546,"reduce blue light radiation, minimize eye fatigue, and ensure optimal",4A.1|4B.1|4C.1,paired
+5,12,"By adjusting the screen's color temperature and brightness, you can
+reduce blue light radiation, minimize eye fatigue, and ensure optimal
+vision during work and study.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,"reduce blue light radiation, minimize eye fatigue, and ensure optimal",4A.1|4B.1|4C.1,paired
+5,12,"By adjusting the screen's color temperature and brightness, you can
+reduce blue light radiation, minimize eye fatigue, and ensure optimal
+vision during work and study.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-2.903,1.747,4.65,"reduce blue light radiation, minimize eye fatigue, and ensure optimal",4A.1|4B.1|4C.1,paired
+5,12,"By adjusting the screen's color temperature and brightness, you can
+reduce blue light radiation, minimize eye fatigue, and ensure optimal
+vision during work and study.",LINE_GEOMETRY_DIFF,CRITICAL,TEXT_MISMATCH,0.0,"reduce blue light radiation, minimize eye fatigue, and ensure optimal","reduce blue light radiation, minimize eye fatigue, and ensure optimal ","reduce blue light radiation, minimize eye fatigue, and ensure optimal",4A.1|4B.1|4C.1,paired
+5,12,"By adjusting the screen's color temperature and brightness, you can
+reduce blue light radiation, minimize eye fatigue, and ensure optimal
+vision during work and study.",LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-11.71,733.625,745.335,vision during work and study.,4A.1|4B.1|4C.1,paired
+5,12,"By adjusting the screen's color temperature and brightness, you can
+reduce blue light radiation, minimize eye fatigue, and ensure optimal
+vision during work and study.",LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,2.972,16.972,14.0,vision during work and study.,4A.1|4B.1|4C.1,paired
+5,12,"By adjusting the screen's color temperature and brightness, you can
+reduce blue light radiation, minimize eye fatigue, and ensure optimal
+vision during work and study.",LINE_GEOMETRY_DIFF,CRITICAL,INTERLINE_GAP,-3.022,1.628,4.65,vision during work and study.,4A.1|4B.1|4C.1,paired
+5,,image,IMAGE_DIFF,MEDIUM,,-4.261,"[55.31999969482422, 351.8399963378906, 97.80000305175781, 394.32000732421875]","[55.54999923706055, 356.10076904296875, 98.05000305175781, 398.60076904296875]",,4E.1,
+5,,image,IMAGE_DIFF,MEDIUM,,-4.351,"[55.31999969482422, 241.1999969482422, 97.80000305175781, 283.67999267578125]","[55.54999923706055, 245.55078125, 98.05000305175781, 288.05078125]",,4E.1,
+5,,image,IMAGE_DIFF,MEDIUM,,-4.321,"[55.31999969482422, 130.6800079345703, 97.80000305175781, 173.16000366210938]","[53.849998474121094, 135.00079345703125, 99.75, 177.50079345703125]",,4E.1,
+5,,image,IMAGE_DIFF,MEDIUM,,-5.891,"[55.31999969482422, 462.3599853515625, 97.80000305175781, 504.8399963378906]","[55.54999923706055, 468.2507629394531, 98.05000305175781, 510.7507629394531]",,4E.1,
+5,,image,IMAGE_DIFF,MEDIUM,,-7.471,"[55.31999969482422, 572.8800048828125, 97.80000305175781, 615.3599853515625]","[55.54999923706055, 580.3507690429688, 98.05000305175781, 622.8507690429688]",,4E.1,
+5,,image,IMAGE_DIFF,MEDIUM,,-7.501,"[55.31999969482422, 683.4000244140625, 97.80000305175781, 725.8800048828125]","[55.54999923706055, 690.9007568359375, 98.05000305175781, 733.4007568359375]",,4E.1,
+6,0,Free ALL-IN-ONE Office Suite,LINE_GEOMETRY_DIFF,CRITICAL,Y_OFFSET,-9.267,34.538,43.805,Free ALL-IN-ONE Office Suite,4A.1,paired
+6,0,Free ALL-IN-ONE Office Suite,LINE_GEOMETRY_DIFF,CRITICAL,LINE_HEIGHT,9.48,41.376,31.896,Free ALL-IN-ONE Office Suite,4A.1,paired
+6,1,Install free WPS Office to enjoy the same benefits on Android & ios!,LINE_GEOMETRY_DIFF,HIGH,Y_OFFSET,-2.449,91.386,93.835,Install free WPS Office to enjoy the same benefits on Android & ios!,4A.1|4B.1,paired
+6,1,Install free WPS Office to enjoy the same benefits on Android & ios!,LINE_GEOMETRY_DIFF,HIGH,LINE_WIDTH,0.798,418.11,417.312,Install free WPS Office to enjoy the same benefits on Android & ios!,4A.1|4B.1,paired
+6,1,Install free WPS Office to enjoy the same benefits on Android & ios!,LINE_GEOMETRY_DIFF,HIGH,LINE_HEIGHT,2.972,16.972,14.0,Install free WPS Office to enjoy the same benefits on Android & ios!,4A.1|4B.1,paired
