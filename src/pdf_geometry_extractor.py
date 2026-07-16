@@ -150,22 +150,28 @@ class PDFGeometryExtractor:
 
 class BlockDiff:
     """一个段落的对比结果"""
-    def __init__(self, page: int, block_id: int, block_text: str):
+    def __init__(self, page: int, block_id: int, block_text: str,
+                 block_role: str = "paired"):
         self.page = page
         self.block_id = block_id
         self.block_text = block_text
+        self.block_role = block_role  # paired | BLOCK_MISSING | BLOCK_EXTRA
         self.baseline_block_bbox = None
         self.candidate_block_bbox = None
-        self.line_diffs: List[Dict] = []        # LINE_GEOMETRY_DIFF 条目
-        self.missing_lines: List[Dict] = []      # 仅在 baseline 中存在的行
-        self.extra_lines: List[Dict] = []        # 仅在 candidate 中存在的行
+        self.line_diffs: List[Dict] = []
+        self.missing_lines: List[Dict] = []
+        self.extra_lines: List[Dict] = []
         self.severity = "LOW"
+        self.categories: List[str] = []
+        self.suggested_lo_modules: List[str] = []
+        self.ooxml: Optional[Dict] = None
 
     def to_dict(self) -> Dict:
-        return {
+        d = {
             "block_id": self.block_id,
             "page": self.page,
             "block_text": self.block_text,
+            "block_role": self.block_role,
             "baseline_block_bbox": self.baseline_block_bbox,
             "candidate_block_bbox": self.candidate_block_bbox,
             "line_diffs": self.line_diffs,
@@ -175,7 +181,12 @@ class BlockDiff:
             "missing_count": len(self.missing_lines),
             "extra_count": len(self.extra_lines),
             "severity": self.severity,
+            "categories": self.categories,
+            "suggested_lo_modules": self.suggested_lo_modules,
         }
+        if self.ooxml:
+            d["ooxml"] = self.ooxml
+        return d
 
 
 class PageDiff:
@@ -184,7 +195,9 @@ class PageDiff:
         self.page = page
         self.block_diffs: List[BlockDiff] = []
         self.page_count_mismatch = None
-        self.spatial_diffs: List[Dict] = []  # 图片/图形差异
+        self.spatial_diffs: List[Dict] = []
+        self.page_geometry: Optional[Dict] = None
+        self.cumulative_y_drift: Optional[Dict] = None
 
     def to_dict(self) -> Dict:
         result = {
@@ -193,18 +206,31 @@ class PageDiff:
         }
         if self.page_count_mismatch:
             result["page_count_mismatch"] = self.page_count_mismatch
+        if self.page_geometry:
+            result["page_geometry"] = self.page_geometry
+        if self.cumulative_y_drift:
+            result["cumulative_y_drift"] = self.cumulative_y_drift
         result["blocks"] = [b.to_dict() for b in self.block_diffs]
         if self.spatial_diffs:
             result["spatial_diffs"] = self.spatial_diffs
 
-        # 汇总统计
-        totals = {"LINE_GEOMETRY_DIFF": 0, "LINE_MISSING": 0, "LINE_EXTRA": 0,
-                  "severity": {"CRITICAL": 0, "HIGH": 0, "MEDIUM": 0, "LOW": 0}}
+        totals = {
+            "LINE_GEOMETRY_DIFF": 0, "LINE_MISSING": 0, "LINE_EXTRA": 0,
+            "BLOCK_MISSING": 0, "BLOCK_EXTRA": 0,
+            "severity": {"CRITICAL": 0, "HIGH": 0, "MEDIUM": 0, "LOW": 0},
+            "categories": {},
+        }
         for b in self.block_diffs:
             totals["LINE_GEOMETRY_DIFF"] += len(b.line_diffs)
             totals["LINE_MISSING"] += len(b.missing_lines)
             totals["LINE_EXTRA"] += len(b.extra_lines)
+            if b.block_role == "BLOCK_MISSING":
+                totals["BLOCK_MISSING"] += 1
+            elif b.block_role == "BLOCK_EXTRA":
+                totals["BLOCK_EXTRA"] += 1
             totals["severity"][b.severity] = totals["severity"].get(b.severity, 0) + 1
+            for c in b.categories:
+                totals["categories"][c] = totals["categories"].get(c, 0) + 1
         result["summary"] = totals
         return result
 
@@ -217,6 +243,7 @@ class StructuredReport:
         self.tolerance_pt = tolerance_pt
         self.page_diffs: Dict[int, PageDiff] = {}
         self.total_page_count_mismatch = None
+        self.docx_path: Optional[str] = None
 
     def to_dict(self) -> Dict:
         result = {
@@ -225,18 +252,25 @@ class StructuredReport:
             "tolerance_pt": self.tolerance_pt,
             "pages": {}
         }
-        # 汇总
-        global_summary = {"LINE_GEOMETRY_DIFF": 0, "LINE_MISSING": 0, "LINE_EXTRA": 0,
-                          "severity": {"CRITICAL": 0, "HIGH": 0, "MEDIUM": 0, "LOW": 0}}
+        if self.docx_path:
+            result["docx"] = self.docx_path
+        global_summary = {
+            "LINE_GEOMETRY_DIFF": 0, "LINE_MISSING": 0, "LINE_EXTRA": 0,
+            "BLOCK_MISSING": 0, "BLOCK_EXTRA": 0,
+            "severity": {"CRITICAL": 0, "HIGH": 0, "MEDIUM": 0, "LOW": 0},
+            "categories": {},
+        }
         for p, pd in sorted(self.page_diffs.items()):
             d = pd.to_dict()
             result["pages"][str(p)] = d
             s = d["summary"]
-            global_summary["LINE_GEOMETRY_DIFF"] += s["LINE_GEOMETRY_DIFF"]
-            global_summary["LINE_MISSING"] += s["LINE_MISSING"]
-            global_summary["LINE_EXTRA"] += s["LINE_EXTRA"]
+            for k in ("LINE_GEOMETRY_DIFF", "LINE_MISSING", "LINE_EXTRA",
+                      "BLOCK_MISSING", "BLOCK_EXTRA"):
+                global_summary[k] += s.get(k, 0)
             for sev, cnt in s["severity"].items():
                 global_summary["severity"][sev] += cnt
+            for c, cnt in s.get("categories", {}).items():
+                global_summary["categories"][c] = global_summary["categories"].get(c, 0) + cnt
         if self.total_page_count_mismatch:
             result["page_count_mismatch"] = self.total_page_count_mismatch
         result["global_summary"] = global_summary
@@ -251,15 +285,46 @@ class GeometryDiffEngine:
     """比对两份 PDF 的行/段落几何差异，输出结构化报告"""
 
     def __init__(self, baseline: PDFGeometryExtractor, candidate: PDFGeometryExtractor,
-                 tolerance_pt: float = 0.5):
+                 tolerance_pt: float = 0.5, docx_path: Optional[str] = None):
         self.baseline = baseline
         self.candidate = candidate
         self.tolerance = tolerance_pt
+        self.docx_path = docx_path
+        self._ooxml_paragraphs: Optional[Dict] = None
+        if docx_path:
+            try:
+                from ooxml_property_extractor import extract_all_paragraph_props
+                raw = extract_all_paragraph_props(docx_path)
+                # normalize to index→props with runs text for matching
+                self._ooxml_paragraphs = {}
+                for entry in raw:
+                    idx = str(entry.get("index", ""))
+                    props = {"pPr": entry.get("pPr"), "runs": []}
+                    if entry.get("firstText"):
+                        props["runs"] = [{"text": entry["firstText"],
+                                          "rPr": entry.get("firstRun_rPr")}]
+                    self._ooxml_paragraphs[idx] = props
+                # richer extract for selected indices used later via attach
+                from ooxml_property_extractor import extract_paragraph_props
+                indices = list(range(min(len(raw), 200)))
+                rich = extract_paragraph_props(docx_path, indices)
+                self._ooxml_paragraphs.update(rich)
+            except Exception as exc:  # noqa: BLE001 — keep compare usable without OOXML
+                print(f"[WARN] OOXML attach skipped: {exc}")
+                self._ooxml_paragraphs = None
 
     def compare_structured(self) -> StructuredReport:
         """返回 StructuredReport (页面→段落→行)"""
+        from diff_classify import (
+            attach_ooxml_to_block,
+            classify_block_diff,
+            classify_spatial,
+            modules_for_categories,
+        )
+
         report = StructuredReport(
             self.baseline.pdf_path, self.candidate.pdf_path, self.tolerance)
+        report.docx_path = self.docx_path
 
         total = min(self.baseline.doc.page_count, self.candidate.doc.page_count)
         if self.baseline.doc.page_count != self.candidate.doc.page_count:
@@ -274,14 +339,81 @@ class GeometryDiffEngine:
             bl_spatial = self.baseline.extract_spatial_elements(p)
             cd_spatial = self.candidate.extract_spatial_elements(p)
             page_diff = self._compare_page_blocks(p, bl_blocks, cd_blocks)
-            # 对比空间元素(图片+图形)
+
+            # page geometry (size + content box margins)
+            bl_page = self.baseline.doc[p]
+            cd_page = self.candidate.doc[p]
+            page_diff.page_geometry = self._diff_page_geometry(bl_page, cd_page)
+
             spatial_diffs = self._compare_spatial(bl_spatial, cd_spatial)
+            for sd in spatial_diffs:
+                sd["categories"] = classify_spatial(sd)
+                sd["suggested_lo_modules"] = modules_for_categories(sd["categories"])
             if spatial_diffs:
                 page_diff.spatial_diffs = spatial_diffs
-            if page_diff.block_diffs or page_diff.spatial_diffs:
+
+            drift = self._compute_cumulative_y_drift(page_diff)
+            if drift:
+                page_diff.cumulative_y_drift = drift
+
+            for bd in page_diff.block_diffs:
+                bd.categories = classify_block_diff(bd)
+                bd.suggested_lo_modules = modules_for_categories(bd.categories)
+                if self._ooxml_paragraphs:
+                    bd.ooxml = attach_ooxml_to_block(bd.block_text, self._ooxml_paragraphs)
+
+            if page_diff.block_diffs or page_diff.spatial_diffs or page_diff.page_geometry:
+                # keep page if geometry-only differs
+                if page_diff.page_geometry and not page_diff.block_diffs and not page_diff.spatial_diffs:
+                    if not page_diff.page_geometry.get("has_diff"):
+                        continue
                 report.page_diffs[p] = page_diff
 
         return report
+
+    def _diff_page_geometry(self, bl_page, cd_page) -> Dict:
+        br, cr = bl_page.rect, cd_page.rect
+        entry = {
+            "baseline_size": [round(br.width, 3), round(br.height, 3)],
+            "candidate_size": [round(cr.width, 3), round(cr.height, 3)],
+            "delta_width_pt": round(br.width - cr.width, 3),
+            "delta_height_pt": round(br.height - cr.height, 3),
+            "has_diff": False,
+        }
+        if (abs(entry["delta_width_pt"]) > self.tolerance
+                or abs(entry["delta_height_pt"]) > self.tolerance):
+            entry["has_diff"] = True
+            entry["categories"] = ["4D.1"]
+        return entry
+
+    def _compute_cumulative_y_drift(self, page_diff: PageDiff) -> Optional[Dict]:
+        """Detect monotonic Y_OFFSET growth across paired lines (RC2 pattern)."""
+        deltas = []
+        for bd in page_diff.block_diffs:
+            for ld in bd.line_diffs:
+                for sub in ld.get("differences", []):
+                    if sub.get("metric") == "Y_OFFSET":
+                        deltas.append(sub["delta_pt"])
+        if len(deltas) < 4:
+            return None
+        # growing absolute drift in same sign
+        growing = 0
+        for i in range(1, len(deltas)):
+            if abs(deltas[i]) > abs(deltas[i - 1]) + 0.2 and (
+                    deltas[i] * deltas[i - 1] > 0 or deltas[i - 1] == 0):
+                growing += 1
+        ratio = growing / (len(deltas) - 1)
+        if ratio < 0.5:
+            return None
+        return {
+            "sample_count": len(deltas),
+            "growing_steps_ratio": round(ratio, 3),
+            "first_delta_pt": round(deltas[0], 3),
+            "last_delta_pt": round(deltas[-1], 3),
+            "span_pt": round(deltas[-1] - deltas[0], 3),
+            "hint": "4A.1 / RC2-like cumulative line-spacing drift",
+            "categories": ["4A.1"],
+        }
 
     def _compare_page_blocks(self, page: int,
                              bl_blocks: List[Dict], cd_blocks: List[Dict]) -> PageDiff:
@@ -289,14 +421,13 @@ class GeometryDiffEngine:
 
         import difflib
 
-        # 按段落（block）拼接完整文本，做 block 级对齐
-        bl_full_texts = []  # (bi, bb, full_text)
+        bl_full_texts = []
         for bi, bb in enumerate(bl_blocks):
-            full = "\\n".join(l["text"] for l in bb["lines"])
+            full = "\n".join(l["text"] for l in bb["lines"])
             bl_full_texts.append((bi, bb, full))
         cd_full_texts = []
         for ci, cb in enumerate(cd_blocks):
-            full = "\\n".join(l["text"] for l in cb["lines"])
+            full = "\n".join(l["text"] for l in cb["lines"])
             cd_full_texts.append((ci, cb, full))
 
         bl_flat = [x[2] for x in bl_full_texts]
@@ -308,42 +439,17 @@ class GeometryDiffEngine:
                 for k in range(bi2 - bi1):
                     bi, bb, bfull = bl_full_texts[bi1 + k]
                     ci, cb, cfull = cd_full_texts[cj1 + k]
-                    bd = BlockDiff(page, bi, bfull.replace("", ""))  # hack: remove "" to keep newline
+                    bd = BlockDiff(page, bi, bfull)
                     bd.baseline_block_bbox = bb["block_bbox"]
                     bd.candidate_block_bbox = cb["block_bbox"]
-                    bl_lines = bb["lines"]; cd_lines = cb["lines"]
-                    if len(bl_lines) == len(cd_lines):
-                        for li, (bl, cd) in enumerate(zip(bl_lines, cd_lines)):
-                            item = self._diff_single_line(page, li, bl, cd)
-                            if item: bd.line_diffs.append(item)
-                    else:
-                        # 行数不同（断行差异）：子对齐
-                        sub_bl = [l["text"] for l in bl_lines]
-                        sub_cd = [l["text"] for l in cd_lines]
-                        sm = difflib.SequenceMatcher(None, sub_bl, sub_cd)
-                        for stag2, si1, si2, sj1, sj2 in sm.get_opcodes():
-                            if stag2 == "equal":
-                                for k2 in range(si2 - si1):
-                                    item = self._diff_single_line(page, si1+k2, bl_lines[si1+k2], cd_lines[sj1+k2])
-                                    if item: bd.line_diffs.append(item)
-                            elif stag2 == "delete":
-                                for k2 in range(si1, si2):
-                                    bd.missing_lines.append({"text": bl_lines[k2]["text"], "bbox": bl_lines[k2]["bbox"]})
-                            elif stag2 == "insert":
-                                for k2 in range(sj1, sj2):
-                                    bd.extra_lines.append({"text": cd_lines[k2]["text"], "bbox": cd_lines[k2]["bbox"]})
-                            elif stag2 == "replace":
-                                for k2 in range(si1, si2):
-                                    bd.missing_lines.append({"text": bl_lines[k2]["text"], "bbox": bl_lines[k2]["bbox"]})
-                                for k2 in range(sj1, sj2):
-                                    bd.extra_lines.append({"text": cd_lines[k2]["text"], "bbox": cd_lines[k2]["bbox"]})
+                    self._align_lines_into_block(bd, bb["lines"], cb["lines"], page)
                     if bd.line_diffs or bd.missing_lines or bd.extra_lines:
                         bd.severity = self._block_severity(bd)
                         page_diff.block_diffs.append(bd)
             elif tag == "delete":
                 for k in range(bi1, bi2):
                     bi, bb, bfull = bl_full_texts[k]
-                    bd = BlockDiff(page, bi, bfull.replace("", ""))
+                    bd = BlockDiff(page, bi, bfull, block_role="BLOCK_MISSING")
                     bd.baseline_block_bbox = bb["block_bbox"]
                     for l in bb["lines"]:
                         bd.missing_lines.append({"text": l["text"], "bbox": l["bbox"]})
@@ -352,46 +458,98 @@ class GeometryDiffEngine:
             elif tag == "insert":
                 for k in range(cj1, cj2):
                     ci, cb, cfull = cd_full_texts[k]
-                    bd = BlockDiff(page, ci, cfull.replace("", ""))
+                    bd = BlockDiff(page, ci, cfull, block_role="BLOCK_EXTRA")
                     bd.candidate_block_bbox = cb["block_bbox"]
                     for l in cb["lines"]:
                         bd.extra_lines.append({"text": l["text"], "bbox": l["bbox"]})
                     bd.severity = "HIGH"
                     page_diff.block_diffs.append(bd)
             elif tag == "replace":
-                # 段落文本不同但位置对应：逐行子对齐
-                for k in range(min(bi2 - bi1, cj2 - cj1)):
+                n_pair = min(bi2 - bi1, cj2 - cj1)
+                for k in range(n_pair):
                     bi, bb, bfull = bl_full_texts[bi1 + k]
                     ci, cb, cfull = cd_full_texts[cj1 + k]
-                    bd = BlockDiff(page, bi, bfull.replace("", ""))
+                    bd = BlockDiff(page, bi, bfull)
                     bd.baseline_block_bbox = bb["block_bbox"]
                     bd.candidate_block_bbox = cb["block_bbox"]
-                    sub_bl = [l["text"] for l in bb["lines"]]
-                    sub_cd = [l["text"] for l in cb["lines"]]
-                    sm = difflib.SequenceMatcher(None, sub_bl, sub_cd)
-                    for stag2, si1, si2, sj1, sj2 in sm.get_opcodes():
-                        if stag2 == "equal":
-                            for k2 in range(si2 - si1):
-                                item = self._diff_single_line(page, si1+k2, bb["lines"][si1+k2], cb["lines"][sj1+k2])
-                                if item: bd.line_diffs.append(item)
-                        elif stag2 == "delete":
-                            for k2 in range(si1, si2):
-                                bd.missing_lines.append({"text": bb["lines"][k2]["text"], "bbox": bb["lines"][k2]["bbox"]})
-                        elif stag2 == "insert":
-                            for k2 in range(sj1, sj2):
-                                bd.extra_lines.append({"text": cb["lines"][k2]["text"], "bbox": cb["lines"][k2]["bbox"]})
-                        elif stag2 == "replace":
-                            for k2 in range(si1, si2):
-                                bd.missing_lines.append({"text": bb["lines"][k2]["text"], "bbox": bb["lines"][k2]["bbox"]})
-                            for k2 in range(sj1, sj2):
-                                bd.extra_lines.append({"text": cb["lines"][k2]["text"], "bbox": cb["lines"][k2]["bbox"]})
+                    self._align_lines_into_block(bd, bb["lines"], cb["lines"], page)
                     if bd.line_diffs or bd.missing_lines or bd.extra_lines:
                         bd.severity = self._block_severity(bd)
                         page_diff.block_diffs.append(bd)
+                # B3: leftovers must not be silent
+                for k in range(n_pair, bi2 - bi1):
+                    bi, bb, bfull = bl_full_texts[bi1 + k]
+                    bd = BlockDiff(page, bi, bfull, block_role="BLOCK_MISSING")
+                    bd.baseline_block_bbox = bb["block_bbox"]
+                    for l in bb["lines"]:
+                        bd.missing_lines.append({"text": l["text"], "bbox": l["bbox"]})
+                    bd.severity = "HIGH"
+                    page_diff.block_diffs.append(bd)
+                for k in range(n_pair, cj2 - cj1):
+                    ci, cb, cfull = cd_full_texts[cj1 + k]
+                    bd = BlockDiff(page, ci, cfull, block_role="BLOCK_EXTRA")
+                    bd.candidate_block_bbox = cb["block_bbox"]
+                    for l in cb["lines"]:
+                        bd.extra_lines.append({"text": l["text"], "bbox": l["bbox"]})
+                    bd.severity = "HIGH"
+                    page_diff.block_diffs.append(bd)
 
         return page_diff
 
-    def _diff_single_line(self, page, line_idx, bl, cd) -> Optional[Dict]:
+    def _align_lines_into_block(self, bd: BlockDiff, bl_lines: List[Dict],
+                                cd_lines: List[Dict], page: int) -> None:
+        import difflib
+        if len(bl_lines) == len(cd_lines):
+            prev_pair = None
+            for li, (bl, cd) in enumerate(zip(bl_lines, cd_lines)):
+                item = self._diff_single_line(page, li, bl, cd, prev_pair)
+                if item:
+                    bd.line_diffs.append(item)
+                prev_pair = (bl, cd)
+            return
+        sub_bl = [l["text"] for l in bl_lines]
+        sub_cd = [l["text"] for l in cd_lines]
+        sm = difflib.SequenceMatcher(None, sub_bl, sub_cd)
+        prev_pair = None
+        for stag2, si1, si2, sj1, sj2 in sm.get_opcodes():
+            if stag2 == "equal":
+                for k2 in range(si2 - si1):
+                    bl = bl_lines[si1 + k2]
+                    cd = cd_lines[sj1 + k2]
+                    item = self._diff_single_line(page, si1 + k2, bl, cd, prev_pair)
+                    if item:
+                        bd.line_diffs.append(item)
+                    prev_pair = (bl, cd)
+            elif stag2 == "delete":
+                for k2 in range(si1, si2):
+                    bd.missing_lines.append(
+                        {"text": bl_lines[k2]["text"], "bbox": bl_lines[k2]["bbox"]})
+                prev_pair = None
+            elif stag2 == "insert":
+                for k2 in range(sj1, sj2):
+                    bd.extra_lines.append(
+                        {"text": cd_lines[k2]["text"], "bbox": cd_lines[k2]["bbox"]})
+                prev_pair = None
+            elif stag2 == "replace":
+                for k2 in range(si1, si2):
+                    bd.missing_lines.append(
+                        {"text": bl_lines[k2]["text"], "bbox": bl_lines[k2]["bbox"]})
+                for k2 in range(sj1, sj2):
+                    bd.extra_lines.append(
+                        {"text": cd_lines[k2]["text"], "bbox": cd_lines[k2]["bbox"]})
+                prev_pair = None
+
+    @staticmethod
+    def _dominant_font(line: Dict) -> tuple:
+        spans = line.get("spans") or []
+        if not spans:
+            return None, None
+        # longest span wins
+        best = max(spans, key=lambda s: len(s.get("text") or ""))
+        return best.get("font"), best.get("size")
+
+    def _diff_single_line(self, page, line_idx, bl, cd,
+                          prev_pair=None) -> Optional[Dict]:
         diffs = []
         dy = bl["y0"] - cd["y0"]
         if abs(dy) > self.tolerance:
@@ -407,12 +565,50 @@ class GeometryDiffEngine:
         if abs(dw) > self.tolerance:
             diffs.append({"metric": "LINE_WIDTH", "baseline": round(bl["width"], 3),
                           "candidate": round(cd["width"], 3), "delta_pt": round(dw, 3)})
+
+        bl_h = bl["bbox"][3] - bl["bbox"][1]
+        cd_h = cd["bbox"][3] - cd["bbox"][1]
+        dh = bl_h - cd_h
+        if abs(dh) > self.tolerance:
+            diffs.append({"metric": "LINE_HEIGHT", "baseline": round(bl_h, 3),
+                          "candidate": round(cd_h, 3), "delta_pt": round(dh, 3)})
+
+        if prev_pair is not None:
+            pbl, pcd = prev_pair
+            bl_gap = bl["y0"] - (pbl["bbox"][3])
+            cd_gap = cd["y0"] - (pcd["bbox"][3])
+            dgap = bl_gap - cd_gap
+            if abs(dgap) > self.tolerance:
+                diffs.append({"metric": "INTERLINE_GAP", "baseline": round(bl_gap, 3),
+                              "candidate": round(cd_gap, 3), "delta_pt": round(dgap, 3)})
+
+        bf, bs = self._dominant_font(bl)
+        cf, cs = self._dominant_font(cd)
+        if bf and cf and bf != cf:
+            diffs.append({"metric": "FONT_NAME", "baseline": bf, "candidate": cf,
+                          "delta_pt": 0.0})
+        if bs is not None and cs is not None and abs(bs - cs) > self.tolerance:
+            diffs.append({"metric": "FONT_SIZE", "baseline": round(bs, 3),
+                          "candidate": round(cs, 3), "delta_pt": round(bs - cs, 3)})
+
+        if (bl.get("text") or "") != (cd.get("text") or ""):
+            diffs.append({
+                "metric": "TEXT_MISMATCH",
+                "baseline": bl.get("text", ""),
+                "candidate": cd.get("text", ""),
+                "delta_pt": 0.0,
+            })
+
         if not diffs:
             return None
         return {
+            "line_index": line_idx,
             "line_text": bl["text"],
+            "candidate_line_text": cd.get("text"),
             "baseline_bbox": bl["bbox"],
             "candidate_bbox": cd["bbox"],
+            "baseline_font": bf,
+            "candidate_font": cf,
             "differences": diffs,
         }
 
@@ -420,7 +616,10 @@ class GeometryDiffEngine:
         max_delta = 0.0
         for d in bd.line_diffs:
             for sub in d["differences"]:
-                max_delta = max(max_delta, abs(sub["delta_pt"]))
+                if isinstance(sub.get("delta_pt"), (int, float)):
+                    max_delta = max(max_delta, abs(sub["delta_pt"]))
+        if bd.block_role in ("BLOCK_MISSING", "BLOCK_EXTRA"):
+            return "HIGH"
         if len(bd.missing_lines) >= 3 or len(bd.extra_lines) >= 3:
             return "CRITICAL" if max_delta > 5 else "HIGH"
         if max_delta > 5.0:
@@ -432,58 +631,98 @@ class GeometryDiffEngine:
         else:
             return "LOW"
 
+    def _match_by_iou(self, bl_items: List[Dict], cd_items: List[Dict],
+                      bbox_key: str) -> List[tuple]:
+        """Greedy IoU matching; returns list of (bl_idx, cd_idx, iou)."""
+        pairs = []
+        used_cd = set()
+        scores = []
+        for i, bi in enumerate(bl_items):
+            bb = bi.get(bbox_key)
+            if not bb:
+                continue
+            for j, ci in enumerate(cd_items):
+                if j in used_cd:
+                    continue
+                cb = ci.get(bbox_key)
+                if not cb:
+                    continue
+                iou = _bbox_iou(bb, cb)
+                scores.append((iou, i, j))
+        scores.sort(reverse=True)
+        used_bl = set()
+        for iou, i, j in scores:
+            if i in used_bl or j in used_cd:
+                continue
+            if iou < 0.05 and abs(
+                    (bl_items[i][bbox_key][0] + bl_items[i][bbox_key][2]) / 2
+                    - (cd_items[j][bbox_key][0] + cd_items[j][bbox_key][2]) / 2) > 50:
+                # very weak match — skip pairing
+                continue
+            used_bl.add(i)
+            used_cd.add(j)
+            pairs.append((i, j, iou))
+        return pairs, used_bl, used_cd
+
+    def _bbox_dim_deltas(self, bl_bb, cd_bb, entry: Dict) -> bool:
+        has_diff = False
+        for dim, idx in [("X", 0), ("Y", 1), ("W", 2), ("H", 3)]:
+            if dim in ("W", "H"):
+                db = bl_bb[2] - bl_bb[0] if dim == "W" else bl_bb[3] - bl_bb[1]
+                dc = cd_bb[2] - cd_bb[0] if dim == "W" else cd_bb[3] - cd_bb[1]
+            else:
+                db = bl_bb[idx]
+                dc = cd_bb[idx]
+            if abs(db - dc) > self.tolerance:
+                entry["delta_" + dim.lower() + "_pt"] = round(db - dc, 3)
+                has_diff = True
+        return has_diff
+
     def _compare_spatial(self, bl_spatial: Dict, cd_spatial: Dict) -> List[Dict]:
-        """对比图片和矢量图形的位置和尺寸差异"""
+        """对比图片和矢量图形（IoU 贪心匹配）"""
         diffs = []
-                # 图片/图形对比：按序号直接匹配（PDF 元素排列顺序两方一致）
         bl_imgs = bl_spatial.get("images", [])
         cd_imgs = cd_spatial.get("images", [])
-        n = min(len(bl_imgs), len(cd_imgs))
-        for i in range(n):
-            entry = {"type": "IMAGE_DIFF", "element": "image",
-                     "baseline_bbox": bl_imgs[i]["bbox"],
-                     "candidate_bbox": cd_imgs[i]["bbox"]}
-            has_diff = False
-            for dim, idx in [("X", 0), ("Y", 1), ("W", 2), ("H", 3)]:
-                bl_bb = bl_imgs[i]["bbox"]; cd_bb = cd_imgs[i]["bbox"]
-                if dim in ("W", "H"):
-                    db = bl_bb[2]-bl_bb[0] if dim=="W" else bl_bb[3]-bl_bb[1]
-                    dc = cd_bb[2]-cd_bb[0] if dim=="W" else cd_bb[3]-cd_bb[1]
-                else:
-                    db = bl_bb[idx]; dc = cd_bb[idx]
-                if abs(db - dc) > self.tolerance:
-                    entry["delta_" + dim.lower() + "_pt"] = round(db - dc, 3)
-                    has_diff = True
-            if has_diff:
+        pairs, used_bl, used_cd = self._match_by_iou(bl_imgs, cd_imgs, "bbox")
+        for i, j, iou in pairs:
+            entry = {
+                "type": "IMAGE_DIFF", "element": "image",
+                "baseline_bbox": bl_imgs[i]["bbox"],
+                "candidate_bbox": cd_imgs[j]["bbox"],
+                "iou": round(iou, 4),
+            }
+            if self._bbox_dim_deltas(bl_imgs[i]["bbox"], cd_imgs[j]["bbox"], entry):
                 diffs.append(entry)
-        for i in range(n, len(bl_imgs)):
-            diffs.append({"type": "IMAGE_MISSING", "element": "image", "baseline_bbox": bl_imgs[i]["bbox"]})
-        for i in range(n, len(cd_imgs)):
-            diffs.append({"type": "IMAGE_EXTRA", "element": "image", "candidate_bbox": cd_imgs[i]["bbox"]})
+        for i in range(len(bl_imgs)):
+            if i not in used_bl:
+                diffs.append({"type": "IMAGE_MISSING", "element": "image",
+                              "baseline_bbox": bl_imgs[i]["bbox"]})
+        for j in range(len(cd_imgs)):
+            if j not in used_cd:
+                diffs.append({"type": "IMAGE_EXTRA", "element": "image",
+                              "candidate_bbox": cd_imgs[j]["bbox"]})
+
         bl_draws = bl_spatial.get("drawings", [])
         cd_draws = cd_spatial.get("drawings", [])
-        nd = min(len(bl_draws), len(cd_draws))
-        for i in range(nd):
-            entry = {"type": "DRAWING_DIFF", "element": "drawing",
-                     "baseline_rect": bl_draws[i]["rect"], "candidate_rect": cd_draws[i]["rect"]}
-            has_diff = False
-            for dim, idx in [("X", 0), ("Y", 1), ("W", 2), ("H", 3)]:
-                bl_r = bl_draws[i]["rect"]; cd_r = cd_draws[i]["rect"]
-                if dim in ("W", "H"):
-                    db = bl_r[2]-bl_r[0] if dim=="W" else bl_r[3]-bl_r[1]
-                    dc = cd_r[2]-cd_r[0] if dim=="W" else cd_r[3]-cd_r[1]
-                else:
-                    db = bl_r[idx]; dc = cd_r[idx]
-                if abs(db - dc) > self.tolerance:
-                    entry["delta_" + dim.lower() + "_pt"] = round(db - dc, 3)
-                    has_diff = True
-            if has_diff:
+        # normalize key to rect
+        pairs, used_bl, used_cd = self._match_by_iou(bl_draws, cd_draws, "rect")
+        for i, j, iou in pairs:
+            entry = {
+                "type": "DRAWING_DIFF", "element": "drawing",
+                "baseline_rect": bl_draws[i]["rect"],
+                "candidate_rect": cd_draws[j]["rect"],
+                "iou": round(iou, 4),
+            }
+            if self._bbox_dim_deltas(bl_draws[i]["rect"], cd_draws[j]["rect"], entry):
                 diffs.append(entry)
-        for i in range(nd, len(bl_draws)):
-            diffs.append({"type": "DRAWING_MISSING", "element": "drawing", "baseline_rect": bl_draws[i]["rect"]})
-        for i in range(nd, len(cd_draws)):
-            diffs.append({"type": "DRAWING_EXTRA", "element": "drawing", "candidate_rect": cd_draws[i]["rect"]})
-
+        for i in range(len(bl_draws)):
+            if i not in used_bl:
+                diffs.append({"type": "DRAWING_MISSING", "element": "drawing",
+                              "baseline_rect": bl_draws[i]["rect"]})
+        for j in range(len(cd_draws)):
+            if j not in used_cd:
+                diffs.append({"type": "DRAWING_EXTRA", "element": "drawing",
+                              "candidate_rect": cd_draws[j]["rect"]})
         return diffs
 
     # ---------- 向后兼容的扁平 API ----------
@@ -496,17 +735,26 @@ class GeometryDiffEngine:
                 for d in bd.line_diffs:
                     flat.append({"type": "LINE_GEOMETRY_DIFF", "page": bd.page,
                                  "block_id": bd.block_id, "block_text": bd.block_text,
-                                 **d})
+                                 "categories": bd.categories,
+                                 "severity": bd.severity, **d})
                 for m in bd.missing_lines:
                     flat.append({"type": "LINE_MISSING", "page": bd.page,
                                  "block_id": bd.block_id, "block_text": bd.block_text,
                                  "line_text": m["text"], "baseline_bbox": m["bbox"],
-                                 "severity": "HIGH"})
+                                 "severity": "HIGH", "categories": bd.categories})
                 for e in bd.extra_lines:
                     flat.append({"type": "LINE_EXTRA", "page": bd.page,
                                  "block_id": bd.block_id, "block_text": bd.block_text,
                                  "line_text": e["text"], "candidate_bbox": e["bbox"],
-                                 "severity": "MEDIUM"})
+                                 "severity": "MEDIUM", "categories": bd.categories})
+                if bd.block_role == "BLOCK_MISSING":
+                    flat.append({"type": "BLOCK_MISSING", "page": bd.page,
+                                 "block_id": bd.block_id, "block_text": bd.block_text,
+                                 "severity": bd.severity, "categories": bd.categories})
+                elif bd.block_role == "BLOCK_EXTRA":
+                    flat.append({"type": "BLOCK_EXTRA", "page": bd.page,
+                                 "block_id": bd.block_id, "block_text": bd.block_text,
+                                 "severity": bd.severity, "categories": bd.categories})
         return flat
 
 
@@ -613,14 +861,41 @@ table.summary td,table.summary th{padding:4px 16px;text-align:center}
                 for ld in bd.get("line_diffs", []):
                     for sub in ld.get("differences", []):
                         metric = sub.get("metric", "?")
-                        delta = sub["delta_pt"]
-                        d_sev = "CRITICAL" if abs(delta)>5 else "HIGH" if abs(delta)>2 else "MEDIUM" if abs(delta)>1 else "LOW"
+                        delta = sub.get("delta_pt", 0)
+                        try:
+                            d_abs = abs(float(delta))
+                        except (TypeError, ValueError):
+                            d_abs = 0
+                        d_sev = ("CRITICAL" if d_abs > 5 else "HIGH" if d_abs > 2
+                                 else "MEDIUM" if d_abs > 1 else "LOW")
+                        bl_v = sub.get("baseline", "?")
+                        cd_v = sub.get("candidate", "?")
+                        if metric in ("FONT_NAME", "TEXT_MISMATCH"):
+                            value_bit = f" MS={_escape(str(bl_v)[:60])} LO={_escape(str(cd_v)[:60])}"
+                            delta_label = metric
+                        else:
+                            value_bit = f" MS={bl_v} LO={cd_v}"
+                            delta_label = f"Δ={float(delta):+.2f}pt"
+                        cats = " ".join(bd.get("categories") or [])
                         html += (f'<div class="line-diff {metric}">'
-                                 f'<span class="delta-badge delta-{d_sev}">Δ={delta:+.2f}pt</span>'
-                                 f'{_escape(ld.get("line_text",""))}'
-                                 f' <small>(MS y={sub.get("baseline","?")}, LO y={sub.get("candidate","?")})</small>'
+                                 f'<span class="delta-badge delta-{d_sev}">{delta_label}</span>'
+                                 f'<b>{metric}</b> {_escape(ld.get("line_text",""))}'
+                                 f' <small>{value_bit}</small>'
+                                 f' <small>[{cats}]</small>'
                                  f'</div>')
+                if bd.get("ooxml"):
+                    html += f'<div class="block-meta">OOXML p#{bd["ooxml"].get("paragraph_index")}: '
+                    html += f'{_escape(str(bd["ooxml"].get("pPr", "")))}</div>'
+                if bd.get("suggested_lo_modules"):
+                    html += '<div class="block-meta">LO: ' + _escape(
+                        "; ".join(bd["suggested_lo_modules"][:2])) + '</div>'
                 html += '</div>'  # block
+
+            if pg.get("cumulative_y_drift"):
+                cyd = pg["cumulative_y_drift"]
+                html += (f'<div class="block-meta"><b>Cumulative Y drift:</b> '
+                         f'{cyd.get("first_delta_pt")} → {cyd.get("last_delta_pt")} pt '
+                         f'({cyd.get("hint")})</div>')
 
             # spatial_diffs
             sd_list = pg.get("spatial_diffs", [])
@@ -657,20 +932,22 @@ table.summary td,table.summary th{padding:4px 16px;text-align:center}
         import csv
         fieldnames = ["page", "block_id", "block_text", "type", "severity",
                       "metric", "delta_pt", "baseline_value", "candidate_value",
-                      "line_text"]
+                      "line_text", "categories", "block_role"]
         rows = []
         for pd in report.page_diffs.values():
             for bd in pd.block_diffs:
+                cats = "|".join(bd.categories or [])
                 for ld in bd.line_diffs:
                     for sub in ld.get("differences", []):
                         rows.append({
                             "page": bd.page, "block_id": bd.block_id,
                             "block_text": bd.block_text,
                             "type": "LINE_GEOMETRY_DIFF", "severity": bd.severity,
-                            "metric": sub["metric"], "delta_pt": sub["delta_pt"],
+                            "metric": sub["metric"], "delta_pt": sub.get("delta_pt", ""),
                             "baseline_value": sub.get("baseline", ""),
                             "candidate_value": sub.get("candidate", ""),
                             "line_text": ld.get("line_text", ""),
+                            "categories": cats, "block_role": bd.block_role,
                         })
                 for m in bd.missing_lines:
                     rows.append({
@@ -678,9 +955,10 @@ table.summary td,table.summary th{padding:4px 16px;text-align:center}
                         "block_text": bd.block_text,
                         "type": "LINE_MISSING", "severity": "HIGH",
                         "metric": "", "delta_pt": "",
-                        "baseline_value": str(m.get("bbox","")),
+                        "baseline_value": str(m.get("bbox", "")),
                         "candidate_value": "",
                         "line_text": m.get("text", ""),
+                        "categories": cats, "block_role": bd.block_role,
                     })
                 for e in bd.extra_lines:
                     rows.append({
@@ -689,18 +967,32 @@ table.summary td,table.summary th{padding:4px 16px;text-align:center}
                         "type": "LINE_EXTRA", "severity": "MEDIUM",
                         "metric": "", "delta_pt": "",
                         "baseline_value": "",
-                        "candidate_value": str(e.get("bbox","")),
+                        "candidate_value": str(e.get("bbox", "")),
                         "line_text": e.get("text", ""),
+                        "categories": cats, "block_role": bd.block_role,
                     })
-            # Spatial diffs per page (images + drawings)
+                if bd.block_role in ("BLOCK_MISSING", "BLOCK_EXTRA") and not bd.line_diffs:
+                    rows.append({
+                        "page": bd.page, "block_id": bd.block_id,
+                        "block_text": bd.block_text,
+                        "type": bd.block_role, "severity": bd.severity,
+                        "metric": "", "delta_pt": "",
+                        "baseline_value": str(bd.baseline_block_bbox or ""),
+                        "candidate_value": str(bd.candidate_block_bbox or ""),
+                        "line_text": "",
+                        "categories": cats, "block_role": bd.block_role,
+                    })
             for sd in pd.spatial_diffs:
                 rows.append({
                     "page": pd.page, "block_id": "", "block_text": sd.get("element", ""),
                     "type": sd["type"], "severity": "MEDIUM",
-                    "metric": sd.get("metric", ""), "delta_pt": sd.get("delta_y_pt", sd.get("delta_x_pt", "")),
+                    "metric": sd.get("metric", ""),
+                    "delta_pt": sd.get("delta_y_pt", sd.get("delta_x_pt", "")),
                     "baseline_value": str(sd.get("baseline_bbox", sd.get("baseline_rect", ""))),
                     "candidate_value": str(sd.get("candidate_bbox", sd.get("candidate_rect", ""))),
                     "line_text": sd.get("detail", ""),
+                    "categories": "|".join(sd.get("categories") or ["4E.1"]),
+                    "block_role": "",
                 })
         with open(output_path, "w", newline="", encoding="utf-8") as f:
             writer = csv.DictWriter(f, fieldnames=fieldnames)
@@ -738,14 +1030,20 @@ def main():
     parser.add_argument("--tolerance", type=float, default=0.5,
                         help="Tolerance in pt (default: 0.5)")
     parser.add_argument("--output", default="diff_report", help="Output base path")
+    parser.add_argument("--docx", default=None,
+                        help="Optional source DOCX for OOXML property attach")
     args = parser.parse_args()
 
     baseline_ext = PDFGeometryExtractor(args.baseline, label="MS_Word")
     candidate_ext = PDFGeometryExtractor(args.candidate, label="LO_Writer")
     print(f"Extracting: {args.baseline}")
     print(f"Extracting: {args.candidate}")
+    if args.docx:
+        print(f"OOXML attach: {args.docx}")
 
-    engine = GeometryDiffEngine(baseline_ext, candidate_ext, tolerance_pt=args.tolerance)
+    engine = GeometryDiffEngine(
+        baseline_ext, candidate_ext,
+        tolerance_pt=args.tolerance, docx_path=args.docx)
     report = engine.compare_structured()
 
     data = report.to_dict()

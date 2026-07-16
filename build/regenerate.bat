@@ -128,11 +128,21 @@ if not "%TARGET%"=="" (
     )
 
     echo [INFO] Comparing: %TARGET%
-    python "%LAYOUT_DIFF_ROOT%\src\pdf_geometry_extractor.py" ^
-        --baseline "!BASELINE!" ^
-        --candidate "!CANDIDATE!" ^
-        --tolerance 0.5 ^
-        --output "!REPORT!"
+    set "DOCX=%TEST_DOCS%\%TARGET%.docx"
+    if exist "!DOCX!" (
+        python "%LAYOUT_DIFF_ROOT%\src\pdf_geometry_extractor.py" ^
+            --baseline "!BASELINE!" ^
+            --candidate "!CANDIDATE!" ^
+            --tolerance 0.5 ^
+            --docx "!DOCX!" ^
+            --output "!REPORT!"
+    ) else (
+        python "%LAYOUT_DIFF_ROOT%\src\pdf_geometry_extractor.py" ^
+            --baseline "!BASELINE!" ^
+            --candidate "!CANDIDATE!" ^
+            --tolerance 0.5 ^
+            --output "!REPORT!"
+    )
     echo [OK] Reports: !REPORT!.json, !REPORT!.csv, !REPORT!.html
 ) else (
     for %%f in ("%TEST_DOCS%\tc*.docx") do (
@@ -140,6 +150,7 @@ if not "%TARGET%"=="" (
         set "BASELINE=%BASELINE_DIR%\!NAME!_ms.pdf"
         set "CANDIDATE=%LO_PDF_DIR%\!NAME!.pdf"
         set "REPORT=%REPORT_DIR%\!NAME!"
+        set "DOCX=%%f"
 
         if not exist "!BASELINE!" (
             echo [SKIP] !NAME!: no baseline
@@ -151,6 +162,7 @@ if not "%TARGET%"=="" (
                 --baseline "!BASELINE!" ^
                 --candidate "!CANDIDATE!" ^
                 --tolerance 0.5 ^
+                --docx "!DOCX!" ^
                 --output "!REPORT!"
             echo [OK] Reports: !REPORT!.json, !REPORT!.csv, !REPORT!.html
         )

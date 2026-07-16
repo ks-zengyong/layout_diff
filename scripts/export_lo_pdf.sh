@@ -1,11 +1,12 @@
 #!/bin/bash
 # export_lo_pdf.sh — 使用 LibreOffice 无头模式将 docx 转换为 PDF
 #
-# 用法: ./export_lo_pdf.sh <input.docx> [output_dir]
-# 示例: ./export_lo_pdf.sh test.docx /tmp/lo_output
+# 用法: ./scripts/export_lo_pdf.sh <input.docx> [output_dir]
+# 默认输出: tests/lo_pdf/
 
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 INPUT="${1:?Usage: $0 <input.docx> [output_dir]}"
-OUTDIR="${2:-./lo_pdf}"
+OUTDIR="${2:-$ROOT/tests/lo_pdf}"
 
 mkdir -p "$OUTDIR"
 
